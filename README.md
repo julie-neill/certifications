@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="15 credentials" src="https://img.shields.io/badge/credentials-15-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="16 credentials" src="https://img.shields.io/badge/credentials-16-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="5 issuers" src="https://img.shields.io/badge/issuers-5-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#anthropic-education">Anthropic Education</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#langchain-academy">LangChain Academy</a> (1) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (1)</p>
+<p align="center"><a href="#anthropic-education">Anthropic Education</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#langchain-academy">LangChain Academy</a> (2) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (1)</p>
 
 ---
 
@@ -167,6 +167,35 @@ Independent AI Consultant
 </tr>
 </table>
 
+## LangChain Academy
+
+<sub>2 credentials</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/gjgpziclhq"><img src="badges/langchain/gjgpziclhq.jpg" height="80" alt="Introduction to Deep Agents, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/gjgpziclhq">Introduction to Deep Agents</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/jqvifdq6t4"><img src="badges/langchain/langsmith-essentials.jpg" height="80" alt="Quickstart: LangSmith Essentials, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/jqvifdq6t4">Quickstart: LangSmith Essentials</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
+
 ## BlueDot Impact
 
 <sub>1 credential</sub>
@@ -178,24 +207,6 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://bluedot.org/certification?id=rec6HUrAMzd2KNDGL">The Future of AI</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-</table>
-
-## LangChain Academy
-
-<sub>1 credential</sub>
-
-<table>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/jqvifdq6t4"><img src="badges/langchain/langsmith-essentials.jpg" height="80" alt="Quickstart: LangSmith Essentials, LangChain Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/jqvifdq6t4">Quickstart: LangSmith Essentials</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
