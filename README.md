@@ -10,16 +10,89 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="14 credentials" src="https://img.shields.io/badge/credentials-14-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="15 credentials" src="https://img.shields.io/badge/credentials-15-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="5 issuers" src="https://img.shields.io/badge/issuers-5-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#anthropic-education">Anthropic Education</a> (5) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#langchain-academy">LangChain Academy</a> (1) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (1)</p>
+<p align="center"><a href="#anthropic-education">Anthropic Education</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#langchain-academy">LangChain Academy</a> (1) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (1)</p>
 
 ---
+
+## Anthropic Education
+
+<sub>6 credentials</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/rqzcani9avpr"><img src="badges/anthropic/ai-fluency-framework-foundations.png" height="80" alt="AI Fluency: Framework &amp; Foundations, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/rqzcani9avpr">AI Fluency: Framework &amp; Foundations</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/jb8m8i7dn9u4"><img src="badges/anthropic/claude-101.png" height="80" alt="Claude 101, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/jb8m8i7dn9u4">Claude 101</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/8nktgcwp3tjx"><img src="badges/anthropic/claude-code-101.png" height="80" alt="Claude Code 101, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/8nktgcwp3tjx">Claude Code 101</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/4pstek7evpce"><img src="badges/anthropic/claude-code-in-action.png" height="80" alt="Claude Code in Action, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/4pstek7evpce">Claude Code in Action</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/gkizdyzuoqv3"><img src="badges/anthropic/claude-platform-101.png" height="80" alt="Claude Platform 101, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/gkizdyzuoqv3">Claude Platform 101</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/8m4xvmh79sj3"><img src="badges/anthropic/introduction-to-claude-cowork.png" height="80" alt="Introduction to Claude Cowork, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/8m4xvmh79sj3">Introduction to Claude Cowork</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
 
 ## Ultralytics Academy
 
@@ -87,68 +160,6 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://academy.ultralytics.com/courses/yolo-in-production/certificate/3e877757-95bc-4178-9ec7-7bf6278f2e60">Ultralytics YOLO in Production</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-</table>
-
-## Anthropic Education
-
-<sub>5 credentials</sub>
-
-<table>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://verify.skilljar.com/c/jb8m8i7dn9u4"><img src="badges/anthropic/claude-101.png" height="80" alt="Claude 101, Anthropic Education certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://verify.skilljar.com/c/jb8m8i7dn9u4">Claude 101</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://verify.skilljar.com/c/8nktgcwp3tjx"><img src="badges/anthropic/claude-code-101.png" height="80" alt="Claude Code 101, Anthropic Education certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://verify.skilljar.com/c/8nktgcwp3tjx">Claude Code 101</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://verify.skilljar.com/c/4pstek7evpce"><img src="badges/anthropic/claude-code-in-action.png" height="80" alt="Claude Code in Action, Anthropic Education certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://verify.skilljar.com/c/4pstek7evpce">Claude Code in Action</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://verify.skilljar.com/c/gkizdyzuoqv3"><img src="badges/anthropic/claude-platform-101.png" height="80" alt="Claude Platform 101, Anthropic Education certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://verify.skilljar.com/c/gkizdyzuoqv3">Claude Platform 101</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://verify.skilljar.com/c/8m4xvmh79sj3"><img src="badges/anthropic/introduction-to-claude-cowork.png" height="80" alt="Introduction to Claude Cowork, Anthropic Education certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://verify.skilljar.com/c/8m4xvmh79sj3">Introduction to Claude Cowork</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
