@@ -10,20 +10,20 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="70 credentials" src="https://img.shields.io/badge/credentials-70-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="80 credentials" src="https://img.shields.io/badge/credentials-80-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="10 issuers" src="https://img.shields.io/badge/issuers-10-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#anthropic-education">Anthropic Education</a> (19) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#langchain-academy">LangChain Academy</a> (15) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (5) · <a href="#openai-academy">OpenAI Academy</a> (3) · <a href="#databricks-academy">Databricks Academy</a> (2) · <a href="#the-linux-foundation">The Linux Foundation</a> (2) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (2) · <a href="#bluedot-impact">BlueDot Impact</a> (1)</p>
+<p align="center"><a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (9) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#databricks-academy">Databricks Academy</a> (3) · <a href="#openai-academy">OpenAI Academy</a> (3) · <a href="#the-linux-foundation">The Linux Foundation</a> (3) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1)</p>
 
 ---
 
 ## Anthropic Education
 
-<sub>19 credentials</sub>
+<sub>21 credentials</sub>
 
 <table>
 <tr>
@@ -171,10 +171,32 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/bz2jpkat9wk4"><img src="badges/anthropic/claude-with-google-vertex.png" height="80" alt="Claude on Google Cloud, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/bz2jpkat9wk4">Claude on Google Cloud</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
 <a href="https://verify.skilljar.com/c/gkizdyzuoqv3"><img src="badges/anthropic/claude-platform-101.png" height="80" alt="Claude Platform 101, Anthropic Education certificate"></a>
 </td>
 <td valign="middle">
 <b><a href="https://verify.skilljar.com/c/gkizdyzuoqv3">Claude Platform 101</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/hp98m6ptv49a"><img src="badges/anthropic/claude-in-amazon-bedrock.png" height="80" alt="Claude with Amazon Bedrock, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/hp98m6ptv49a">Claude with Amazon Bedrock</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -230,6 +252,189 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://verify.skilljar.com/c/7qxac325ucpn">Teaching AI Fluency</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
+
+## LangChain Academy
+
+<sub>16 credentials</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/gvojq44ppc"><img src="badges/langchain/gvojq44ppc.jpg" height="80" alt="Autonomous Agent Improvement with LangSmith Engine, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/gvojq44ppc">Autonomous Agent Improvement with LangSmith Engine</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/gvesj1gsy3"><img src="badges/langchain/gvesj1gsy3.jpg" height="80" alt="Building Reliable Agents with LangSmith, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/gvesj1gsy3">Building Reliable Agents with LangSmith</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/cwvnzniugz"><img src="badges/langchain/cwvnzniugz.jpg" height="80" alt="dcode Essentials, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/cwvnzniugz">dcode Essentials</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/k1fuxu27mm"><img src="badges/langchain/k1fuxu27mm.jpg" height="80" alt="Introduction to Agent Observability &amp; Evaluations, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/k1fuxu27mm">Introduction to Agent Observability &amp; Evaluations</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/gjgpziclhq"><img src="badges/langchain/gjgpziclhq.jpg" height="80" alt="Introduction to Deep Agents, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/gjgpziclhq">Introduction to Deep Agents</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/lblzlgtbon"><img src="badges/langchain/lblzlgtbon.jpg" height="80" alt="Introduction to LangChain - Python, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/lblzlgtbon">Introduction to LangChain - Python</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/jodsma2grf"><img src="badges/langchain/jodsma2grf.jpg" height="80" alt="Introduction to LangGraph - Python, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/jodsma2grf">Introduction to LangGraph - Python</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/dxlm9igsde"><img src="badges/langchain/dxlm9igsde.jpg" height="80" alt="Introduction to LangSmith Agent Server, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/dxlm9igsde">Introduction to LangSmith Agent Server</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/2oqptgfmcu"><img src="badges/langchain/2oqptgfmcu.jpg" height="80" alt="Monitoring Production Agents, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/2oqptgfmcu">Monitoring Production Agents</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/mwq37uczng"><img src="badges/langchain/mwq37uczng.jpg" height="80" alt="Project: Ambient Agents with LangGraph, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/mwq37uczng">Project: Ambient Agents with LangGraph</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/fbf1uuhy7i"><img src="badges/langchain/fbf1uuhy7i.jpg" height="80" alt="Project: Deep Research with LangGraph, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/fbf1uuhy7i">Project: Deep Research with LangGraph</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/ip0hqlhauo"><img src="badges/langchain/ip0hqlhauo.jpg" height="80" alt="Quickstart: LangChain Essentials - Python, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/ip0hqlhauo">Quickstart: LangChain Essentials - Python</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/fpqtreixfi"><img src="badges/langchain/fpqtreixfi.jpg" height="80" alt="Quickstart: LangChain Essentials - TypeScript, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/fpqtreixfi">Quickstart: LangChain Essentials - TypeScript</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/axhicnps8h"><img src="badges/langchain/axhicnps8h.jpg" height="80" alt="Quickstart: LangGraph Essentials - Python, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/axhicnps8h">Quickstart: LangGraph Essentials - Python</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/rxhqmmvymk"><img src="badges/langchain/rxhqmmvymk.jpg" height="80" alt="Quickstart: LangGraph Essentials - TypeScript, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/rxhqmmvymk">Quickstart: LangGraph Essentials - TypeScript</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/jqvifdq6t4"><img src="badges/langchain/langsmith-essentials.jpg" height="80" alt="Quickstart: LangSmith Essentials, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/jqvifdq6t4">Quickstart: LangSmith Essentials</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -409,17 +614,17 @@ Independent AI Consultant
 </tr>
 </table>
 
-## LangChain Academy
+## Neo4j GraphAcademy
 
-<sub>15 credentials</sub>
+<sub>9 credentials</sub>
 
 <table>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/gvojq44ppc"><img src="badges/langchain/gvojq44ppc.jpg" height="80" alt="Autonomous Agent Improvement with LangSmith Engine, LangChain Academy certificate"></a>
+<a href="https://graphacademy.neo4j.com/c/7aa37ef1-c592-4817-8e7b-7c4398c8a962/"><img src="badges/neo4j/aura-agents.png" height="80" alt="Building Agents in Neo4j Aura, Neo4j GraphAcademy certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/gvojq44ppc">Autonomous Agent Improvement with LangSmith Engine</a></b><br>
+<b><a href="https://graphacademy.neo4j.com/c/7aa37ef1-c592-4817-8e7b-7c4398c8a962/">Building Agents in Neo4j Aura</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -427,10 +632,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/gvesj1gsy3"><img src="badges/langchain/gvesj1gsy3.jpg" height="80" alt="Building Reliable Agents with LangSmith, LangChain Academy certificate"></a>
+<a href="https://graphacademy.neo4j.com/c/3ab34192-6d1f-43af-b3ca-50059b322907/"><img src="badges/neo4j/llm-knowledge-graph-construction.png" height="80" alt="Building Knowledge Graphs with LLMs, Neo4j GraphAcademy certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/gvesj1gsy3">Building Reliable Agents with LangSmith</a></b><br>
+<b><a href="https://graphacademy.neo4j.com/c/3ab34192-6d1f-43af-b3ca-50059b322907/">Building Knowledge Graphs with LLMs</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -438,10 +643,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/cwvnzniugz"><img src="badges/langchain/cwvnzniugz.jpg" height="80" alt="dcode Essentials, LangChain Academy certificate"></a>
+<a href="https://graphacademy.neo4j.com/c/a219e19c-b661-44df-991d-bf773ea6a378/"><img src="badges/neo4j/genai-graphrag-python.png" height="80" alt="Constructing Knowledge Graphs with Neo4j GraphRAG for Python, Neo4j GraphAcademy certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/cwvnzniugz">dcode Essentials</a></b><br>
+<b><a href="https://graphacademy.neo4j.com/c/a219e19c-b661-44df-991d-bf773ea6a378/">Constructing Knowledge Graphs with Neo4j GraphRAG for Python</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -449,10 +654,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/k1fuxu27mm"><img src="badges/langchain/k1fuxu27mm.jpg" height="80" alt="Introduction to Agent Observability &amp; Evaluations, LangChain Academy certificate"></a>
+<a href="https://graphacademy.neo4j.com/c/ac513c29-81dc-4d5e-838b-86390856af77/"><img src="badges/neo4j/genai-mcp-neo4j-tools.png" height="80" alt="Developing with the Neo4j MCP Server, Neo4j GraphAcademy certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/k1fuxu27mm">Introduction to Agent Observability &amp; Evaluations</a></b><br>
+<b><a href="https://graphacademy.neo4j.com/c/ac513c29-81dc-4d5e-838b-86390856af77/">Developing with the Neo4j MCP Server</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -460,10 +665,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/gjgpziclhq"><img src="badges/langchain/gjgpziclhq.jpg" height="80" alt="Introduction to Deep Agents, LangChain Academy certificate"></a>
+<a href="https://graphacademy.neo4j.com/c/aefa20ed-d2c9-41c5-94e3-91495870da97/"><img src="badges/neo4j/relate-get-started.png" height="80" alt="Get Started with Relate, Neo4j GraphAcademy certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/gjgpziclhq">Introduction to Deep Agents</a></b><br>
+<b><a href="https://graphacademy.neo4j.com/c/aefa20ed-d2c9-41c5-94e3-91495870da97/">Get Started with Relate</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -471,10 +676,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/lblzlgtbon"><img src="badges/langchain/lblzlgtbon.jpg" height="80" alt="Introduction to LangChain - Python, LangChain Academy certificate"></a>
+<a href="https://graphacademy.neo4j.com/c/b7164b51-234f-4856-bd80-726766a9beec/"><img src="badges/neo4j/relate-get-started-python.png" height="80" alt="Get Started with Relate in Python, Neo4j GraphAcademy certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/lblzlgtbon">Introduction to LangChain - Python</a></b><br>
+<b><a href="https://graphacademy.neo4j.com/c/b7164b51-234f-4856-bd80-726766a9beec/">Get Started with Relate in Python</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -482,10 +687,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/jodsma2grf"><img src="badges/langchain/jodsma2grf.jpg" height="80" alt="Introduction to LangGraph - Python, LangChain Academy certificate"></a>
+<a href="https://graphacademy.neo4j.com/c/07685711-324b-479f-b6f8-25c4d944fb8a/"><img src="badges/neo4j/llm-vectors-unstructured.png" height="80" alt="Introduction to Vector Indexes and Unstructured Data, Neo4j GraphAcademy certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/jodsma2grf">Introduction to LangGraph - Python</a></b><br>
+<b><a href="https://graphacademy.neo4j.com/c/07685711-324b-479f-b6f8-25c4d944fb8a/">Introduction to Vector Indexes and Unstructured Data</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -493,10 +698,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/dxlm9igsde"><img src="badges/langchain/dxlm9igsde.jpg" height="80" alt="Introduction to LangSmith Agent Server, LangChain Academy certificate"></a>
+<a href="https://graphacademy.neo4j.com/c/b8b4847b-ac63-40c6-bf16-d0db280c3cae/"><img src="badges/neo4j/genai-fundamentals.png" height="80" alt="Neo4j &amp; GenerativeAI Fundamentals, Neo4j GraphAcademy certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/dxlm9igsde">Introduction to LangSmith Agent Server</a></b><br>
+<b><a href="https://graphacademy.neo4j.com/c/b8b4847b-ac63-40c6-bf16-d0db280c3cae/">Neo4j &amp; GenerativeAI Fundamentals</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -504,76 +709,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/mwq37uczng"><img src="badges/langchain/mwq37uczng.jpg" height="80" alt="Project: Ambient Agents with LangGraph, LangChain Academy certificate"></a>
+<a href="https://graphacademy.neo4j.com/c/c78c3dae-7b28-4b1d-8001-7ba162281989/"><img src="badges/neo4j/genai-integration-langchain.png" height="80" alt="Using Neo4j with LangChain, Neo4j GraphAcademy certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/mwq37uczng">Project: Ambient Agents with LangGraph</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/fbf1uuhy7i"><img src="badges/langchain/fbf1uuhy7i.jpg" height="80" alt="Project: Deep Research with LangGraph, LangChain Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/fbf1uuhy7i">Project: Deep Research with LangGraph</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/ip0hqlhauo"><img src="badges/langchain/ip0hqlhauo.jpg" height="80" alt="Quickstart: LangChain Essentials - Python, LangChain Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/ip0hqlhauo">Quickstart: LangChain Essentials - Python</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/fpqtreixfi"><img src="badges/langchain/fpqtreixfi.jpg" height="80" alt="Quickstart: LangChain Essentials - TypeScript, LangChain Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/fpqtreixfi">Quickstart: LangChain Essentials - TypeScript</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/axhicnps8h"><img src="badges/langchain/axhicnps8h.jpg" height="80" alt="Quickstart: LangGraph Essentials - Python, LangChain Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/axhicnps8h">Quickstart: LangGraph Essentials - Python</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/rxhqmmvymk"><img src="badges/langchain/rxhqmmvymk.jpg" height="80" alt="Quickstart: LangGraph Essentials - TypeScript, LangChain Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/rxhqmmvymk">Quickstart: LangGraph Essentials - TypeScript</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://academy.langchain.com/certificates/jqvifdq6t4"><img src="badges/langchain/langsmith-essentials.jpg" height="80" alt="Quickstart: LangSmith Essentials, LangChain Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://academy.langchain.com/certificates/jqvifdq6t4">Quickstart: LangSmith Essentials</a></b><br>
+<b><a href="https://graphacademy.neo4j.com/c/c78c3dae-7b28-4b1d-8001-7ba162281989/">Using Neo4j with LangChain</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -654,111 +793,9 @@ Independent AI Consultant
 </tr>
 </table>
 
-## Neo4j GraphAcademy
-
-<sub>5 credentials</sub>
-
-<table>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://graphacademy.neo4j.com/c/7aa37ef1-c592-4817-8e7b-7c4398c8a962/"><img src="badges/neo4j/aura-agents.png" height="80" alt="Building Agents in Neo4j Aura, Neo4j GraphAcademy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://graphacademy.neo4j.com/c/7aa37ef1-c592-4817-8e7b-7c4398c8a962/">Building Agents in Neo4j Aura</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://graphacademy.neo4j.com/c/ac513c29-81dc-4d5e-838b-86390856af77/"><img src="badges/neo4j/genai-mcp-neo4j-tools.png" height="80" alt="Developing with the Neo4j MCP Server, Neo4j GraphAcademy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://graphacademy.neo4j.com/c/ac513c29-81dc-4d5e-838b-86390856af77/">Developing with the Neo4j MCP Server</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://graphacademy.neo4j.com/c/07685711-324b-479f-b6f8-25c4d944fb8a/"><img src="badges/neo4j/llm-vectors-unstructured.png" height="80" alt="Introduction to Vector Indexes and Unstructured Data, Neo4j GraphAcademy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://graphacademy.neo4j.com/c/07685711-324b-479f-b6f8-25c4d944fb8a/">Introduction to Vector Indexes and Unstructured Data</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://graphacademy.neo4j.com/c/b8b4847b-ac63-40c6-bf16-d0db280c3cae/"><img src="badges/neo4j/genai-fundamentals.png" height="80" alt="Neo4j &amp; GenerativeAI Fundamentals, Neo4j GraphAcademy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://graphacademy.neo4j.com/c/b8b4847b-ac63-40c6-bf16-d0db280c3cae/">Neo4j &amp; GenerativeAI Fundamentals</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://graphacademy.neo4j.com/c/c78c3dae-7b28-4b1d-8001-7ba162281989/"><img src="badges/neo4j/genai-integration-langchain.png" height="80" alt="Using Neo4j with LangChain, Neo4j GraphAcademy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://graphacademy.neo4j.com/c/c78c3dae-7b28-4b1d-8001-7ba162281989/">Using Neo4j with LangChain</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-</table>
-
-## OpenAI Academy
-
-<sub>3 credentials</sub>
-
-<table>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://oaiacademy.credential.net/34fd8eb9-6114-45ec-bad9-44af5272c4c2"><img src="badges/openai/ai-foundations-credential.png" height="80" alt="AI Foundations, OpenAI Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://oaiacademy.credential.net/34fd8eb9-6114-45ec-bad9-44af5272c4c2">AI Foundations</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://oaiacademy.credential.net/723fa752-81b8-4caa-a749-037d92493849"><img src="badges/openai/evaluate-ai-applications-credential.png" height="80" alt="Evaluate AI Applications, OpenAI Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://oaiacademy.credential.net/723fa752-81b8-4caa-a749-037d92493849">Evaluate AI Applications</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://oaiacademy.credential.net/202e6b1c-0744-4ba3-9e2c-9ad78b18b7e2"><img src="badges/openai/scope-ai-solutions-credential.png" height="80" alt="Scope AI Solutions, OpenAI Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://oaiacademy.credential.net/202e6b1c-0744-4ba3-9e2c-9ad78b18b7e2">Scope AI Solutions</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-</table>
-
 ## Databricks Academy
 
-<sub>2 credentials</sub>
+<sub>3 credentials</sub>
 
 <table>
 <tr>
@@ -783,11 +820,62 @@ Independent AI Consultant
 <!-- cert -->
 </td>
 </tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/f45e0c83-064d-492e-9247-677731d83af5"><img src="badges/databricks/get-started-generative-ai.png" height="80" alt="Get Started with Databricks for Generative AI, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/f45e0c83-064d-492e-9247-677731d83af5">Get Started with Databricks for Generative AI</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
+
+## OpenAI Academy
+
+<sub>3 credentials</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://oaiacademy.credential.net/34fd8eb9-6114-45ec-bad9-44af5272c4c2"><img src="badges/openai/ai-foundations-badge.png" height="80" alt="AI Foundations, OpenAI Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://oaiacademy.credential.net/34fd8eb9-6114-45ec-bad9-44af5272c4c2">AI Foundations</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://oaiacademy.credential.net/723fa752-81b8-4caa-a749-037d92493849"><img src="badges/openai/evaluate-ai-applications-badge.png" height="80" alt="Evaluate AI Applications, OpenAI Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://oaiacademy.credential.net/723fa752-81b8-4caa-a749-037d92493849">Evaluate AI Applications</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://oaiacademy.credential.net/202e6b1c-0744-4ba3-9e2c-9ad78b18b7e2"><img src="badges/openai/scope-ai-solutions-badge.png" height="80" alt="Scope AI Solutions, OpenAI Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://oaiacademy.credential.net/202e6b1c-0744-4ba3-9e2c-9ad78b18b7e2">Scope AI Solutions</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
 </table>
 
 ## The Linux Foundation
 
-<sub>2 credentials</sub>
+<sub>3 credentials</sub>
 
 <table>
 <tr>
@@ -796,6 +884,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-a121024f-d2cd-42ea-85b3-6e08706122ec-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261128T223720Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=7214642402d3e16803cfc51a81ed1784a1ccc2fdfc43513fbcbc0bc617d16033&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject">Conversational AI: Ensuring Compliance and Mitigating Risks (LFS120)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-1ce30ce9-1c1f-4d85-8984-3b8b23f81cab-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261128T224956Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=6adcd1a4bd6e7a36b2baac171ea615801057c4ae95cd4d48e470d4a16b632607&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject"><img src="badges/linuxfoundation/lfs118-certificate.png" height="80" alt="Ethical Principles for Conversational AI (LFS118), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-1ce30ce9-1c1f-4d85-8984-3b8b23f81cab-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261128T224956Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=6adcd1a4bd6e7a36b2baac171ea615801057c4ae95cd4d48e470d4a16b632607&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject">Ethical Principles for Conversational AI (LFS118)</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -816,9 +915,20 @@ Independent AI Consultant
 
 ## Yoast SEO Academy
 
-<sub>2 credentials</sub>
+<sub>3 credentials</sub>
 
 <table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.yoast.com/certificate/13150/2008519/2ae68e0f948b3315bf759e87ca8f11e7/1/"><img src="badges/seo-geo-aeo/yoast-block-editor.png" height="80" alt="Block editor training, Yoast SEO Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.yoast.com/certificate/13150/2008519/2ae68e0f948b3315bf759e87ca8f11e7/1/">Block editor training</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://academy.yoast.com/certificate/2558/2008519/ded5d62d78e198ba32e2d050ddd625bb/1/"><img src="badges/seo-geo-aeo/yoast-seo-for-beginners.png" height="80" alt="SEO for beginners, Yoast SEO Academy certificate"></a>
