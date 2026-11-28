@@ -31,8 +31,8 @@ SKIP_DIRS = {"work", "tasks"}
 OWNER = "Julie Neill"
 ROLE = "Independent AI Consultant"
 MARKER = "<!-- cert -->"
-THUMB_HEIGHT = 110
-THUMB_CELL = 190
+THUMB_HEIGHT = 80
+THUMB_CELL = 120
 TEXT_CELL = 760  # spacer width: makes every issuer table fill the page the same way
 PLACEHOLDER = "assets/certificate.svg"
 SPACER = "assets/spacer.svg"
@@ -246,8 +246,6 @@ def row(entry, issuer):
     issued = fmt_day(entry.get("issued"))
     if issued:
         lines.append(f"<sub>Issued {esc(issued)}</sub>")
-    if url:
-        lines.append(f'<a href="{esc(url)}">Verify certificate</a>')
     lines.append(f'<img src="{SPACER}" width="{TEXT_CELL}" height="1" alt="">')
     inner = "<br>\n".join(lines)
     return (f'<tr>\n<td align="center" valign="middle" width="{THUMB_CELL}">\n{thumb}\n</td>\n'
@@ -272,8 +270,8 @@ def render_readme(found):
     out = [
         '<p align="center">',
         '  <picture>',
-        '    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">',
-        f'    <img src="assets/header-light.svg" alt="" width="100%">',
+        '    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark-v2.svg">',
+        f'    <img src="assets/header-light-v2.svg" alt="" width="100%">',
         '  </picture>',
         '</p>',
         '',
@@ -412,8 +410,11 @@ def build(root=DEFAULT_ROOT, out=None, write=True):
 
     assets = out / "assets"
     assets.mkdir(parents=True, exist_ok=True)
+    for old in assets.glob("header-*.svg"):
+        if not old.name.endswith("-v2.svg"):
+            old.unlink()  # v2 filenames dodge GitHub's image proxy cache
     for mode in PALETTES:
-        (assets / f"header-{mode}.svg").write_text(header_svg(mode), encoding="utf-8")
+        (assets / f"header-{mode}-v2.svg").write_text(header_svg(mode), encoding="utf-8")
     (assets / "certificate.svg").write_text(PLACEHOLDER_SVG, encoding="utf-8")
     (assets / "spacer.svg").write_text(SPACER_SVG, encoding="utf-8")
     (out / "README.md").write_text(readme, encoding="utf-8", newline="\n")
