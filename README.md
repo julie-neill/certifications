@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="7 credentials" src="https://img.shields.io/badge/credentials-7-0F8B8D?style=for-the-badge&labelColor=14213D">
-  <img alt="4 issuers" src="https://img.shields.io/badge/issuers-4-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="9 credentials" src="https://img.shields.io/badge/credentials-9-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="5 issuers" src="https://img.shields.io/badge/issuers-5-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#ultralytics-academy">Ultralytics Academy</a> (4) · <a href="#anthropic-education">Anthropic Education</a> (1) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#langchain-academy">LangChain Academy</a> (1)</p>
+<p align="center"><a href="#ultralytics-academy">Ultralytics Academy</a> (4) · <a href="#anthropic-education">Anthropic Education</a> (2) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#langchain-academy">LangChain Academy</a> (1) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (1)</p>
 
 ---
 
@@ -78,7 +78,7 @@ Independent AI Consultant
 
 ## Anthropic Education
 
-<sub>1 credential</sub>
+<sub>2 credentials</sub>
 
 <table>
 <tr>
@@ -89,6 +89,18 @@ Independent AI Consultant
 <b><a href="https://verify.skilljar.com/c/jb8m8i7dn9u4">Claude 101</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <a href="https://verify.skilljar.com/c/jb8m8i7dn9u4">Verify certificate</a><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="190">
+<a href="https://verify.skilljar.com/c/8nktgcwp3tjx"><img src="badges/anthropic/claude-code-101.png" height="110" alt="Claude Code 101, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/8nktgcwp3tjx">Claude Code 101</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<a href="https://verify.skilljar.com/c/8nktgcwp3tjx">Verify certificate</a><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
 </td>
@@ -127,6 +139,25 @@ Independent AI Consultant
 <b><a href="https://academy.langchain.com/certificates/jqvifdq6t4">Quickstart: LangSmith Essentials</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <a href="https://academy.langchain.com/certificates/jqvifdq6t4">Verify certificate</a><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
+
+## Neo4j GraphAcademy
+
+<sub>1 credential</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="190">
+<a href="https://graphacademy.neo4j.com/c/b8b4847b-ac63-40c6-bf16-d0db280c3cae/"><img src="badges/neo4j/genai-fundamentals.png" height="110" alt="Neo4j &amp; GenerativeAI Fundamentals, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/b8b4847b-ac63-40c6-bf16-d0db280c3cae/">Neo4j &amp; GenerativeAI Fundamentals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<a href="https://graphacademy.neo4j.com/c/b8b4847b-ac63-40c6-bf16-d0db280c3cae/">Verify certificate</a><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
 </td>
