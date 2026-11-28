@@ -10,28 +10,83 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="24 credentials" src="https://img.shields.io/badge/credentials-24-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="37 credentials" src="https://img.shields.io/badge/credentials-37-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="8 issuers" src="https://img.shields.io/badge/issuers-8-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#anthropic-education">Anthropic Education</a> (9) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#langchain-academy">LangChain Academy</a> (3) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (2) · <a href="#analytics-vidhya">Analytics Vidhya</a> (1) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#databricks-academy">Databricks Academy</a> (1) · <a href="#openai-academy">OpenAI Academy</a> (1)</p>
+<p align="center"><a href="#anthropic-education">Anthropic Education</a> (15) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#langchain-academy">LangChain Academy</a> (5) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (4) · <a href="#analytics-vidhya">Analytics Vidhya</a> (3) · <a href="#openai-academy">OpenAI Academy</a> (2) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#databricks-academy">Databricks Academy</a> (1)</p>
 
 ---
 
 ## Anthropic Education
 
-<sub>9 credentials</sub>
+<sub>15 credentials</sub>
 
 <table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/yqoy2fm3wckd"><img src="badges/anthropic/ai-fluency-for-builders.png" height="80" alt="AI Fluency for Builders, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/yqoy2fm3wckd">AI Fluency for Builders</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/3my3x8q9fhio"><img src="badges/anthropic/ai-fluency-for-creative-work.png" height="80" alt="AI Fluency for Creative Work, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/3my3x8q9fhio">AI Fluency for Creative Work</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://verify.skilljar.com/c/b4r7hhgx73ss"><img src="badges/anthropic/ai-fluency-for-educators.png" height="80" alt="AI Fluency for educators, Anthropic Education certificate"></a>
 </td>
 <td valign="middle">
 <b><a href="https://verify.skilljar.com/c/b4r7hhgx73ss">AI Fluency for educators</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/btrkpd2rt6xh"><img src="badges/anthropic/ai-fluency-for-nonprofits.png" height="80" alt="AI Fluency for nonprofits, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/btrkpd2rt6xh">AI Fluency for nonprofits</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/idjfdmpp7g4q"><img src="badges/anthropic/ai-fluency-for-small-businesses.png" height="80" alt="AI Fluency for Small Businesses, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/idjfdmpp7g4q">AI Fluency for Small Businesses</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/dfia3fchaby2"><img src="badges/anthropic/ai-fluency-for-students.png" height="80" alt="AI Fluency for students, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/dfia3fchaby2">AI Fluency for students</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -125,6 +180,17 @@ Independent AI Consultant
 <!-- cert -->
 </td>
 </tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/7qxac325ucpn"><img src="badges/anthropic/teaching-ai-fluency.png" height="80" alt="Teaching AI Fluency, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/7qxac325ucpn">Teaching AI Fluency</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
 </table>
 
 ## Ultralytics Academy
@@ -202,7 +268,7 @@ Independent AI Consultant
 
 ## LangChain Academy
 
-<sub>3 credentials</sub>
+<sub>5 credentials</sub>
 
 <table>
 <tr>
@@ -229,6 +295,28 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/lblzlgtbon"><img src="badges/langchain/lblzlgtbon.jpg" height="80" alt="Introduction to LangChain - Python, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/lblzlgtbon">Introduction to LangChain - Python</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.langchain.com/certificates/jodsma2grf"><img src="badges/langchain/jodsma2grf.jpg" height="80" alt="Introduction to LangGraph - Python, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/jodsma2grf">Introduction to LangGraph - Python</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
 <a href="https://academy.langchain.com/certificates/jqvifdq6t4"><img src="badges/langchain/langsmith-essentials.jpg" height="80" alt="Quickstart: LangSmith Essentials, LangChain Academy certificate"></a>
 </td>
 <td valign="middle">
@@ -242,9 +330,31 @@ Independent AI Consultant
 
 ## Neo4j GraphAcademy
 
-<sub>2 credentials</sub>
+<sub>4 credentials</sub>
 
 <table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/ac513c29-81dc-4d5e-838b-86390856af77/"><img src="badges/neo4j/genai-mcp-neo4j-tools.png" height="80" alt="Developing with the Neo4j MCP Server, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/ac513c29-81dc-4d5e-838b-86390856af77/">Developing with the Neo4j MCP Server</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/07685711-324b-479f-b6f8-25c4d944fb8a/"><img src="badges/neo4j/llm-vectors-unstructured.png" height="80" alt="Introduction to Vector Indexes and Unstructured Data, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/07685711-324b-479f-b6f8-25c4d944fb8a/">Introduction to Vector Indexes and Unstructured Data</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://graphacademy.neo4j.com/c/b8b4847b-ac63-40c6-bf16-d0db280c3cae/"><img src="badges/neo4j/genai-fundamentals.png" height="80" alt="Neo4j &amp; GenerativeAI Fundamentals, Neo4j GraphAcademy certificate"></a>
@@ -271,15 +381,66 @@ Independent AI Consultant
 
 ## Analytics Vidhya
 
-<sub>1 credential</sub>
+<sub>3 credentials</sub>
 
 <table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/xxcygiw4ar"><img src="badges/analyticsvidhya/foundations-of-langgraph.png" height="80" alt="Foundations of LangGraph, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/xxcygiw4ar">Foundations of LangGraph</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://courses.analyticsvidhya.com/certificates/sdc4z7i52i"><img src="badges/analyticsvidhya/foundations-of-model-context-protocol.png" height="80" alt="Foundations of Model Context Protocol, Analytics Vidhya certificate"></a>
 </td>
 <td valign="middle">
 <b><a href="https://courses.analyticsvidhya.com/certificates/sdc4z7i52i">Foundations of Model Context Protocol</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/3pkkhe245z"><img src="badges/analyticsvidhya/foundations-of-vector-database.png" height="80" alt="Foundations of Vector Database, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/3pkkhe245z">Foundations of Vector Database</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
+
+## OpenAI Academy
+
+<sub>2 credentials</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://oaiacademy.credential.net/34fd8eb9-6114-45ec-bad9-44af5272c4c2"><img src="badges/openai/ai-foundations-credential.png" height="80" alt="AI Foundations, OpenAI Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://oaiacademy.credential.net/34fd8eb9-6114-45ec-bad9-44af5272c4c2">AI Foundations</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://oaiacademy.credential.net/202e6b1c-0744-4ba3-9e2c-9ad78b18b7e2"><img src="badges/openai/scope-ai-solutions-credential.png" height="80" alt="Scope AI Solutions, OpenAI Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://oaiacademy.credential.net/202e6b1c-0744-4ba3-9e2c-9ad78b18b7e2">Scope AI Solutions</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -316,24 +477,6 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb">Generative AI Fundamentals Accreditation</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-</table>
-
-## OpenAI Academy
-
-<sub>1 credential</sub>
-
-<table>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://oaiacademy.credential.net/34fd8eb9-6114-45ec-bad9-44af5272c4c2"><img src="badges/openai/ai-foundations-credential.png" height="80" alt="AI Foundations, OpenAI Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://oaiacademy.credential.net/34fd8eb9-6114-45ec-bad9-44af5272c4c2">AI Foundations</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
