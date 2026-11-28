@@ -31,8 +31,11 @@ SKIP_DIRS = {"work", "tasks"}
 OWNER = "Julie Neill"
 ROLE = "Independent AI Consultant"
 MARKER = "<!-- cert -->"
-COLUMNS = 3
-BADGE_WIDTH = 150
+THUMB_HEIGHT = 110
+THUMB_CELL = 190
+TEXT_CELL = 760  # spacer width: makes every issuer table fill the page the same way
+PLACEHOLDER = "assets/certificate.svg"
+SPACER = "assets/spacer.svg"
 RASTER = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
 
 ISSUERS = {
@@ -227,34 +230,32 @@ def esc(s):
     return html.escape(str(s), quote=True)
 
 
-def cell(entry, issuer):
+def row(entry, issuer):
     course = esc(entry["course"])
     url = safe_url(entry.get("url"))
     rel = entry.get("_badge")
-    parts = []
     if rel:
-        img = (f'<img src="{esc(quote(rel))}" width="{BADGE_WIDTH}" '
-               f'alt="{course}, {esc(issuer)} badge">')
-        parts.append(f'<a href="{esc(url)}">{img}</a>' if url else img)
-    parts.append(f"<b>{course}</b>")
+        img = (f'<img src="{esc(quote(rel))}" height="{THUMB_HEIGHT}" '
+               f'alt="{course}, {esc(issuer)} certificate">')
+    else:
+        img = (f'<img src="{PLACEHOLDER}" width="{round(THUMB_HEIGHT * 1.41)}" height="{THUMB_HEIGHT}" '
+               f'alt="Certificate">')
+    thumb = f'<a href="{esc(url)}">{img}</a>' if url else img
+    title = f'<a href="{esc(url)}">{course}</a>' if url else course
+    lines = [f"<b>{title}</b>"]
     issued = fmt_day(entry.get("issued"))
     if issued:
-        parts.append(f"<sub>Issued {esc(issued)}</sub>")
+        lines.append(f"<sub>Issued {esc(issued)}</sub>")
     if url:
-        parts.append(f'<a href="{esc(url)}">Verify</a>')
-    inner = "<br>\n".join(parts)
-    width = 100 // COLUMNS
-    return f'<td align="center" valign="top" width="{width}%">\n{inner}\n{MARKER}\n</td>'
+        lines.append(f'<a href="{esc(url)}">Verify certificate</a>')
+    lines.append(f'<img src="{SPACER}" width="{TEXT_CELL}" height="1" alt="">')
+    inner = "<br>\n".join(lines)
+    return (f'<tr>\n<td align="center" valign="middle" width="{THUMB_CELL}">\n{thumb}\n</td>\n'
+            f'<td valign="middle">\n{inner}\n{MARKER}\n</td>\n</tr>')
 
 
 def issuer_table(entries, issuer):
-    rows = []
-    for i in range(0, len(entries), COLUMNS):
-        chunk = entries[i:i + COLUMNS]
-        cells = [cell(e, issuer) for e in chunk]
-        cells += [f'<td width="{100 // COLUMNS}%"></td>'] * (COLUMNS - len(chunk))
-        rows.append("<tr>\n" + "\n".join(cells) + "\n</tr>")
-    return "<table>\n" + "\n".join(rows) + "\n</table>"
+    return "<table>\n" + "\n".join(row(e, issuer) for e in entries) + "\n</table>"
 
 
 def plural(n, word):
@@ -272,9 +273,13 @@ def render_readme(found):
         '<p align="center">',
         '  <picture>',
         '    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">',
-        f'    <img src="assets/header-light.svg" alt="{OWNER}, {ROLE}: certifications" width="100%">',
+        f'    <img src="assets/header-light.svg" alt="" width="100%">',
         '  </picture>',
         '</p>',
+        '',
+        f'# {OWNER}',
+        '',
+        ROLE,
         '',
     ]
 
@@ -299,15 +304,17 @@ def render_readme(found):
         '<p align="center">',
         f'  <img alt="{plural(total, "credential")}" src="{shield("credentials", str(total))}">',
         f'  <img alt="{plural(len(order), "issuer")}" src="{shield("issuers", str(len(order)))}">',
-        f'  <img alt="Last updated {updated}" src="{shield("last updated", updated)}">',
+        f'  <img alt="Latest earned {updated}" src="{shield("latest earned", updated)}">',
         '</p>',
         '',
     ]
     names = {k: group_name(k, found[k]) for k in order}
-    nav = " · ".join(
-        f'<a href="#{slugify(names[k])}">{esc(names[k])}</a> ({len(found[k])})' for k in order)
-    out += [f'<p align="center">AI credentials earned by {OWNER}, {ROLE}, each one verified by its issuer.</p>',
-            '', f'<p align="center">{nav}</p>', '', '---', '']
+    out += ['<p align="center">Free AI course certificates and badges, with issuer verification links.</p>', '']
+    if len(order) > 1:
+        nav = " · ".join(
+            f'<a href="#{slugify(names[k])}">{esc(names[k])}</a> ({len(found[k])})' for k in order)
+        out += [f'<p align="center">{nav}</p>', '']
+    out += ['---', '']
 
     for key in order:
         name = names[key]
@@ -318,11 +325,6 @@ def render_readme(found):
             meta += f' · <a href="{esc(site)}">{esc(re.sub(r"^https?://", "", site))}</a>'
         out += [f"## {name}", '', f"<sub>{meta}</sub>", '', issuer_table(entries, name), '']
 
-    out += [
-        '---', '',
-        '<p align="center"><sub>Every badge links to the issuer\'s own verification page, '
-        'so each credential can be checked at the source.</sub></p>',
-    ]
     return "\n".join(out).rstrip() + "\n"
 
 
@@ -344,38 +346,45 @@ def _rosette(cx, cy, scale, R, r, d, turns, rot):
 
 def header_svg(mode):
     p = PALETTES[mode]
-    w, h = 1280, 300
-    cx, cy = 1130, 150
+    w, h = 1280, 220
+    cx, cy, k = 1140, 108, 0.78
     rosettes = []
     for i, (R, r, d, turns, op) in enumerate(
             [(100, 37, 62, 37, .95), (100, 29, 48, 29, .55), (100, 13, 22, 13, .4)]):
-        path = _rosette(cx, cy, 1.0 - i * .17, R, r, d, turns, i * .21)
+        path = _rosette(cx, cy, (1.0 - i * .17) * k, R, r, d, turns, i * .21)
         rosettes.append(f'<path d="{path}" fill="none" stroke="{p["seal"]}" '
                         f'stroke-width=".7" opacity="{op}"/>')
     waves = []
     for i in range(8):
-        amp = 9 + i * 1.6
+        amp = 8 + i * 1.4
         ph = i * .55
         pts = " L".join(
-            f"{x},{278 + amp * math.sin(x / 74 + ph) + 3 * math.sin(x / 23 + ph * 2):.1f}"
+            f"{x},{200 + amp * math.sin(x / 74 + ph) + 3 * math.sin(x / 23 + ph * 2):.1f}"
             for x in range(0, w + 1, 8))
         waves.append(f'<path d="M{pts}" fill="none" stroke="{p["line"]}" '
                      f'stroke-width=".8" opacity="{.9 - i * .07:.2f}"/>')
-    serif = "Georgia, 'Times New Roman', serif"
     sans = "-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{OWNER}, {ROLE}: certifications">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Certifications">
 <defs><clipPath id="c"><rect width="{w}" height="{h}" rx="16"/></clipPath></defs>
 <g clip-path="url(#c)">
 <rect width="{w}" height="{h}" fill="{p["bg"]}"/>
 {chr(10).join(waves)}
 {chr(10).join(rosettes)}
-<circle cx="{cx}" cy="{cy}" r="9" fill="{p["seal"]}"/>
-<rect x="64" y="72" width="64" height="6" rx="3" fill="{p["rule"]}"/>
-<text x="64" y="128" font-family="{sans}" font-size="26" letter-spacing="6" fill="{p["sub"]}">CERTIFICATIONS  ·  {ROLE.upper()}</text>
-<text x="60" y="224" font-family="{serif}" font-size="104" font-weight="700" fill="{p["ink"]}">{OWNER}</text>
+<circle cx="{cx}" cy="{cy}" r="7" fill="{p["seal"]}"/>
+<rect x="64" y="64" width="64" height="6" rx="3" fill="{p["rule"]}"/>
+<text x="62" y="140" font-family="{sans}" font-size="56" letter-spacing="14" fill="{p["ink"]}">CERTIFICATIONS</text>
 </g>
 </svg>
 '''
+
+
+PLACEHOLDER_SVG = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 155 110" role="img" aria-label="Certificate">
+<rect x="1.5" y="1.5" width="152" height="107" rx="8" fill="#8B9BB4" fill-opacity=".14" stroke="#8B9BB4" stroke-opacity=".6" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="77.5" cy="46" r="17" fill="none" stroke="#8B9BB4" stroke-opacity=".85" stroke-width="3"/>
+<path d="M68 58 L63 84 L77.5 76 L92 84 L87 58" fill="none" stroke="#8B9BB4" stroke-opacity=".85" stroke-width="3" stroke-linejoin="round"/>
+</svg>
+'''
+SPACER_SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1"/>\n'
 
 
 # ----------------------------------------------------------------- main
@@ -405,6 +414,8 @@ def build(root=DEFAULT_ROOT, out=None, write=True):
     assets.mkdir(parents=True, exist_ok=True)
     for mode in PALETTES:
         (assets / f"header-{mode}.svg").write_text(header_svg(mode), encoding="utf-8")
+    (assets / "certificate.svg").write_text(PLACEHOLDER_SVG, encoding="utf-8")
+    (assets / "spacer.svg").write_text(SPACER_SVG, encoding="utf-8")
     (out / "README.md").write_text(readme, encoding="utf-8", newline="\n")
     return found, readme
 

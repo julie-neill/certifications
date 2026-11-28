@@ -1,43 +1,85 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" alt="Julie Neill, Independent AI Consultant: certifications" width="100%">
+    <img src="assets/header-light.svg" alt="" width="100%">
   </picture>
 </p>
 
+# Julie Neill
+
+Independent AI Consultant
+
 <p align="center">
-  <img alt="3 credentials" src="https://img.shields.io/badge/credentials-3-0F8B8D?style=for-the-badge&labelColor=14213D">
-  <img alt="2 issuers" src="https://img.shields.io/badge/issuers-2-0F8B8D?style=for-the-badge&labelColor=14213D">
-  <img alt="Last updated Nov 2026" src="https://img.shields.io/badge/last%20updated-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="6 credentials" src="https://img.shields.io/badge/credentials-6-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="4 issuers" src="https://img.shields.io/badge/issuers-4-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
-<p align="center">AI credentials earned by Julie Neill, Independent AI Consultant, each one verified by its issuer.</p>
+<p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#ultralytics-academy">Ultralytics Academy</a> (2) · <a href="#bluedot-impact">BlueDot Impact</a> (1)</p>
+<p align="center"><a href="#ultralytics-academy">Ultralytics Academy</a> (3) · <a href="#anthropic-education">Anthropic Education</a> (1) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#langchain-academy">LangChain Academy</a> (1)</p>
 
 ---
 
 ## Ultralytics Academy
 
-<sub>2 credentials</sub>
+<sub>3 credentials</sub>
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%">
-<a href="https://academy.ultralytics.com/courses/dataset-readiness-for-yolo/certificate/0db24ffe-4996-4348-8e7f-b3c7481b534c"><img src="badges/ultralytics/dataset-readiness-for-yolo.png" width="150" alt="Building High-Performance YOLO Datasets, Ultralytics Academy badge"></a><br>
-<b>Building High-Performance YOLO Datasets</b><br>
+<td align="center" valign="middle" width="190">
+<a href="https://academy.ultralytics.com/courses/dataset-readiness-for-yolo/certificate/0db24ffe-4996-4348-8e7f-b3c7481b534c"><img src="badges/ultralytics/dataset-readiness-for-yolo.png" height="110" alt="Building High-Performance YOLO Datasets, Ultralytics Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.ultralytics.com/courses/dataset-readiness-for-yolo/certificate/0db24ffe-4996-4348-8e7f-b3c7481b534c">Building High-Performance YOLO Datasets</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
-<a href="https://academy.ultralytics.com/courses/dataset-readiness-for-yolo/certificate/0db24ffe-4996-4348-8e7f-b3c7481b534c">Verify</a>
+<a href="https://academy.ultralytics.com/courses/dataset-readiness-for-yolo/certificate/0db24ffe-4996-4348-8e7f-b3c7481b534c">Verify certificate</a><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
 </td>
-<td align="center" valign="top" width="33%">
-<a href="https://academy.ultralytics.com/courses/computer-vision-foundations/certificate/ac188d10-c035-4006-8e7d-17a4a5853b91"><img src="badges/ultralytics/computer-vision-foundations.png" width="150" alt="Computer Vision Foundations, Ultralytics Academy badge"></a><br>
-<b>Computer Vision Foundations</b><br>
+</tr>
+<tr>
+<td align="center" valign="middle" width="190">
+<a href="https://academy.ultralytics.com/courses/computer-vision-foundations/certificate/ac188d10-c035-4006-8e7d-17a4a5853b91"><img src="badges/ultralytics/computer-vision-foundations.png" height="110" alt="Computer Vision Foundations, Ultralytics Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.ultralytics.com/courses/computer-vision-foundations/certificate/ac188d10-c035-4006-8e7d-17a4a5853b91">Computer Vision Foundations</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
-<a href="https://academy.ultralytics.com/courses/computer-vision-foundations/certificate/ac188d10-c035-4006-8e7d-17a4a5853b91">Verify</a>
+<a href="https://academy.ultralytics.com/courses/computer-vision-foundations/certificate/ac188d10-c035-4006-8e7d-17a4a5853b91">Verify certificate</a><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
 </td>
-<td width="33%"></td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="190">
+<a href="https://academy.ultralytics.com/courses/train-your-first-yolo/certificate/35cebd69-1baa-4acf-9ca1-999d9f0a435e"><img src="badges/ultralytics/train-your-first-yolo.png" height="110" alt="Train your first YOLO model, Ultralytics Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.ultralytics.com/courses/train-your-first-yolo/certificate/35cebd69-1baa-4acf-9ca1-999d9f0a435e">Train your first YOLO model</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<a href="https://academy.ultralytics.com/courses/train-your-first-yolo/certificate/35cebd69-1baa-4acf-9ca1-999d9f0a435e">Verify certificate</a><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
+
+## Anthropic Education
+
+<sub>1 credential</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="190">
+<a href="https://verify.skilljar.com/c/jb8m8i7dn9u4"><img src="badges/anthropic/claude-101.png" height="110" alt="Claude 101, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/jb8m8i7dn9u4">Claude 101</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<a href="https://verify.skilljar.com/c/jb8m8i7dn9u4">Verify certificate</a><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
 </tr>
 </table>
 
@@ -47,18 +89,34 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%">
-<a href="https://bluedot.org/certification?id=rec6HUrAMzd2KNDGL"><img src="badges/bluedot/future-of-ai.png" width="150" alt="The Future of AI, BlueDot Impact badge"></a><br>
-<b>The Future of AI</b><br>
+<td align="center" valign="middle" width="190">
+<a href="https://bluedot.org/certification?id=rec6HUrAMzd2KNDGL"><img src="badges/bluedot/future-of-ai.png" height="110" alt="The Future of AI, BlueDot Impact certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://bluedot.org/certification?id=rec6HUrAMzd2KNDGL">The Future of AI</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
-<a href="https://bluedot.org/certification?id=rec6HUrAMzd2KNDGL">Verify</a>
+<a href="https://bluedot.org/certification?id=rec6HUrAMzd2KNDGL">Verify certificate</a><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
 </tr>
 </table>
 
----
+## LangChain Academy
 
-<p align="center"><sub>Every badge links to the issuer's own verification page, so each credential can be checked at the source.</sub></p>
+<sub>1 credential</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="190">
+<a href="https://academy.langchain.com/certificates/jqvifdq6t4"><img src="badges/langchain/langsmith-essentials.jpg" height="110" alt="Quickstart: LangSmith Essentials, LangChain Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.langchain.com/certificates/jqvifdq6t4">Quickstart: LangSmith Essentials</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<a href="https://academy.langchain.com/certificates/jqvifdq6t4">Verify certificate</a><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
