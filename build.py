@@ -1,126 +1,168 @@
 #!/usr/bin/env python3
-"""Generate README.md (and its banner art) from the per-platform certs.json files.
+"""Build README.md, assets/ and badges/ from per-platform certs.json files.
 
-    python3 build.py                 build README.md, assets/, badges/
-    python3 build.py --check         exit 1 if README.md would change
-    python3 build.py --root DIR      read platforms from DIR (default: the real run folder)
-    python3 build.py --repo DIR      write into DIR (default: the folder holding this script)
+Usage:
+    python3 build.py [--root DIR] [--out DIR] [--check]
 
-Only rows with "public": true are published. Every published entry is one cell
-carrying the marker <!-- cert -->, so `grep -c '<!-- cert -->' README.md`
-equals the number of public rows.
+ROOT holds one folder per platform, each with certs.json (array of
+{course, url, issued, image, public, issuer?}) and the badge images it names.
+OUT is the repository checkout (default: the folder holding this script).
+Only entries with public == true are published. Output is a pure function of
+the input data, so a second run on the same data rewrites identical files.
+--check writes nothing and exits 1 if README.md would change.
+
+Every published entry is one table cell carrying the marker <!-- cert -->,
+so `grep -c '<!-- cert -->' README.md` equals the number of public rows.
 """
 import argparse
 import hashlib
 import html
 import json
+import math
 import re
 import shutil
 import sys
-from collections import defaultdict
+from datetime import date
 from pathlib import Path
+from urllib.parse import quote
 
-DEFAULT_ROOT = Path("/data/Projects/cert-runs/julieneill")
+DEFAULT_ROOT = "/data/Projects/cert-runs/julieneill"
 SKIP_DIRS = {"work", "tasks"}
-MARKER = "<!-- cert -->"
-PER_ROW = 4
-BADGE_WIDTH = 120
-
 OWNER = "Julie Neill"
 ROLE = "Independent AI Consultant"
+MARKER = "<!-- cert -->"
+COLUMNS = 3
+BADGE_WIDTH = 150
+RASTER = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
 
 ISSUERS = {
-    "amd": "AMD",
-    "analyticsvidhya": "Analytics Vidhya",
-    "anthropic": "Anthropic",
-    "aws": "AWS",
-    "bluedot": "BlueDot Impact",
-    "cognitiveclass": "Cognitive Class",
-    "cs50ai": "Harvard CS50 AI",
-    "databricks": "Databricks",
-    "deeplearning-ai": "DeepLearning.AI",
-    "elastic": "Elastic",
-    "elementsofai": "Elements of AI",
-    "freecodecamp": "freeCodeCamp",
-    "google": "Google",
-    "hplife": "HP LIFE",
-    "huggingface": "Hugging Face",
-    "ibm": "IBM",
-    "kaggle": "Kaggle",
-    "langchain": "LangChain",
-    "linuxfoundation": "Linux Foundation",
-    "microsoft": "Microsoft",
-    "mongodb": "MongoDB",
-    "neo4j": "Neo4j",
-    "nvidia": "NVIDIA",
-    "openai": "OpenAI",
-    "sap": "SAP",
-    "seo-geo-aeo": "SEO, GEO and AEO",
-    "snowflake": "Snowflake",
-    "trailhead": "Salesforce Trailhead",
-    "ultralytics": "Ultralytics",
+    "anthropic": ("Anthropic Academy", "https://anthropic.skilljar.com"),
+    "openai": ("OpenAI Academy", "https://academy.openai.com"),
+    "huggingface": ("Hugging Face Learn", "https://huggingface.co/learn"),
+    "langchain": ("LangChain Academy", "https://academy.langchain.com"),
+    "neo4j": ("Neo4j GraphAcademy", "https://graphacademy.neo4j.com"),
+    "amd": ("AMD AI Academy", "https://academy.amd.com"),
+    "analyticsvidhya": ("Analytics Vidhya", "https://courses.analyticsvidhya.com"),
+    "microsoft": ("Microsoft Learn", "https://learn.microsoft.com/training"),
+    "databricks": ("Databricks Academy", "https://customer-academy.databricks.com"),
+    "ibm": ("IBM SkillsBuild", "https://skillsbuild.org"),
+    "trailhead": ("Salesforce Trailhead", "https://trailhead.salesforce.com"),
+    "sap": ("SAP Learning", "https://learning.sap.com"),
+    "snowflake": ("Snowflake", "https://training.snowflake.com"),
+    "hplife": ("HP LIFE", "https://www.life-global.org"),
+    "bluedot": ("BlueDot Impact", "https://bluedot.org"),
+    "elastic": ("Elastic", "https://learn.elastic.co"),
+    "linuxfoundation": ("Linux Foundation", "https://training.linuxfoundation.org"),
+    "kaggle": ("Kaggle Learn", "https://www.kaggle.com/learn"),
+    "google": ("Google Skills", "https://www.cloudskillsboost.google"),
+    "nvidia": ("NVIDIA Deep Learning Institute", "https://learn.nvidia.com"),
+    "ultralytics": ("Ultralytics", "https://www.ultralytics.com"),
+    "deeplearning-ai": ("DeepLearning.AI", "https://www.deeplearning.ai"),
+    "elementsofai": ("Elements of AI", "https://www.elementsofai.com"),
+    "cs50ai": ("Harvard CS50 AI", "https://cs50.harvard.edu/ai"),
+    "mongodb": ("MongoDB University", "https://learn.mongodb.com"),
+    "aws": ("AWS Skill Builder", "https://skillbuilder.aws"),
+    "freecodecamp": ("freeCodeCamp", "https://www.freecodecamp.org"),
+    "cognitiveclass": ("Cognitive Class", "https://cognitiveclass.ai"),
+    "seo-geo-aeo": ("SEO, GEO and AEO", None),
 }
 
-MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
-          "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-RASTER = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
-PLACEHOLDER = "badges/placeholder.svg"
-CELL_WIDTH = 205  # GitHub shrink-wraps tables; a spacer in every cell keeps all grids the same width
-SPACER = f'<img src="assets/spacer.svg" width="{CELL_WIDTH}" height="1" alt="">'
+PALETTES = {
+    "light": {"bg": "#EEF2F6", "ink": "#14213D", "sub": "#4A5A73",
+              "line": "#9DB0C8", "seal": "#0F8B8D", "rule": "#0F8B8D"},
+    "dark": {"bg": "#111A2E", "ink": "#EAF0F8", "sub": "#9FB1C9",
+             "line": "#2B3F5C", "seal": "#35C4C0", "rule": "#35C4C0"},
+}
 
 
 # ---------------------------------------------------------------- data
 
-
 def issuer_name(slug):
-    return ISSUERS.get(slug) or slug.replace("-", " ").replace("_", " ").title()
+    if slug in ISSUERS:
+        return ISSUERS[slug][0]
+    return slug.replace("-", " ").replace("_", " ").title()
 
 
-def pretty_date(iso):
-    m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", iso or "")
-    if not m or not 1 <= int(m[2]) <= 12:
-        return iso or ""
-    return f"{MONTHS[int(m[2]) - 1]} {int(m[3])}, {m[1]}"
+def issuer_site(slug):
+    return ISSUERS.get(slug, (None, None))[1]
+
+
+def parse_date(value):
+    """Return a date for ISO-ish strings, else None."""
+    if not isinstance(value, str):
+        return None
+    m = re.match(r"\s*(\d{4})-(\d{2})-(\d{2})", value)
+    if not m:
+        return None
+    try:
+        return date(int(m[1]), int(m[2]), int(m[3]))
+    except ValueError:
+        return None
+
+
+def _neg_ordinal(issued):
+    d = parse_date(issued)
+    return -d.toordinal() if d else 0
 
 
 def warn(msg):
     print(f"warning: {msg}", file=sys.stderr)
 
 
-def load_entries(root):
-    entries = []
+def load_public(root):
+    """Return {group: [entry, ...]} holding only public entries.
+
+    A group is the entry's own `issuer` when set, else the platform slug.
+    Entries are sorted newest first, then by course name."""
+    root = Path(root)
+    found = {}
     for folder in sorted(p for p in root.iterdir() if p.is_dir()):
-        if folder.name.startswith("_") or folder.name in SKIP_DIRS:
+        slug = folder.name
+        if slug.startswith("_") or slug in SKIP_DIRS:
             continue
-        f = folder / "certs.json"
-        if not f.is_file() or not f.read_text().strip():
+        certs_file = folder / "certs.json"
+        if not certs_file.is_file():
+            continue
+        text = certs_file.read_text(encoding="utf-8").strip()
+        if not text:
             continue
         try:
-            rows = json.loads(f.read_text())
-        except json.JSONDecodeError as e:
-            warn(f"{f}: invalid JSON ({e}); skipped")
+            rows = json.loads(text)
+        except ValueError as e:
+            warn(f"{certs_file}: invalid JSON ({e}); skipped")
             continue
         if not isinstance(rows, list):
-            warn(f"{f}: expected a JSON array; skipped")
+            warn(f"{certs_file}: expected a JSON array; skipped")
             continue
-        for i, row in enumerate(rows):
+        for row in rows:
             if not isinstance(row, dict) or row.get("public") is not True:
                 continue
-            course, url = str(row.get("course") or "").strip(), str(row.get("url") or "").strip()
-            if not course or not url:
-                warn(f"{f} row {i}: public but missing course or url; skipped")
+            if not str(row.get("course", "")).strip():
                 continue
-            entries.append({
-                "slug": folder.name,
-                "issuer": str(row.get("issuer") or "").strip() or issuer_name(folder.name),
-                "course": course,
-                "url": url,
-                "issued": str(row.get("issued") or "").strip(),
-                "image": str(row.get("image") or "").strip(),
-                "folder": folder,
-            })
-    return entries
+            own = str(row.get("issuer") or "").strip()
+            key = own or slug
+            found.setdefault(key, []).append(
+                dict(row, _src=folder, _slug=slug, _own_issuer=bool(own)))
+    for entries in found.values():
+        entries.sort(key=lambda r: (_neg_ordinal(r.get("issued")),
+                                    str(r["course"]).casefold(), str(r.get("url", ""))))
+    return found
 
+
+def group_name(key, entries):
+    return key if entries[0]["_own_issuer"] else issuer_name(key)
+
+
+def group_site(key, entries):
+    return None if entries[0]["_own_issuer"] else issuer_site(key)
+
+
+def sorted_issuers(found):
+    """Most credentials first, then pretty name."""
+    return sorted(found, key=lambda k: (-len(found[k]), group_name(k, found[k]).casefold(), k))
+
+
+# -------------------------------------------------------------- badges
 
 def safe_name(rel):
     p = Path(rel)
@@ -128,253 +170,264 @@ def safe_name(rel):
     return stem + p.suffix.lower()
 
 
-def resolve_images(entries):
-    """Pick the thumbnail for each entry. Sets e['src'] (source file or None)
-    and e['dest'] (repo-relative path, or the placeholder)."""
+def plan_badges(found):
+    """Set e['_badge'] (repo-relative path or None) and e['_badge_src'] on each
+    entry. PDFs use a sibling .png of the same stem; otherwise no thumbnail."""
     used = {}
-    for e in sorted(entries, key=lambda e: (e["slug"], e["image"], e["course"])):
-        src = None
-        if e["image"]:
-            cand = e["folder"] / e["image"]
-            if cand.suffix.lower() == ".pdf":
-                cand = cand.with_suffix(".png")
-            if cand.is_file() and cand.suffix.lower() in RASTER:
-                src = cand
-        e["src"] = src
-        if not src:
-            e["dest"] = PLACEHOLDER
+    flat = [e for k in sorted(found) for e in found[k]]
+    for e in sorted(flat, key=lambda e: (e["_slug"], str(e.get("image", "")), str(e["course"]))):
+        e["_badge"] = e["_badge_src"] = None
+        img = str(e.get("image") or "").strip()
+        if not img:
             continue
-        name = safe_name(src.name)
-        key = (e["slug"], name)
-        digest = hashlib.sha1(src.read_bytes()).hexdigest()
-        if used.get(key, digest) != digest:
+        cand = e["_src"] / img
+        if cand.suffix.lower() == ".pdf":
+            cand = cand.with_suffix(".png")
+        if not cand.is_file() or cand.suffix.lower() not in RASTER:
+            continue
+        name = safe_name(cand.name)
+        digest = hashlib.sha1(cand.read_bytes()).hexdigest()
+        if used.get((e["_slug"], name), digest) != digest:
             name = f"{Path(name).stem}-{digest[:8]}{Path(name).suffix}"
-            key = (e["slug"], name)
-        used[key] = digest
-        e["dest"] = f"badges/{e['slug']}/{name}"
+        used[(e["_slug"], name)] = digest
+        e["_badge"] = f"badges/{e['_slug']}/{name}"
+        e["_badge_src"] = cand
 
 
-def sort_entries(entries):
-    entries.sort(key=lambda e: (e["issued"] or "0000", e["course"].lower(), e["url"]))
-    entries.sort(key=lambda e: e["issued"] or "0000", reverse=True)
+# ------------------------------------------------------------ rendering
+
+def fmt_day(issued):
+    d = parse_date(issued)
+    if d:
+        return f"{d.day} {d.strftime('%b %Y')}"
+    return str(issued).strip() if issued else ""
 
 
-# ---------------------------------------------------------------- art
-
-PALETTES = {
-    "light": dict(bg1="#F6F7FF", bg2="#E9ECFF", line="#C9CFF2", ink="#161A3A", muted="#565C85",
-                  accent="#3B40D9", amber="#B7791F", tile="#FFFFFF", tilebd="#D5D9F3"),
-    "dark": dict(bg1="#0D1117", bg2="#161B33", line="#2C3260", ink="#EEF0FF", muted="#9AA1CF",
-                 accent="#A5ABFF", amber="#F2B84B", tile="#12172A", tilebd="#2B3158"),
-}
-SERIF = "ui-serif, Georgia, Cambria, 'Times New Roman', serif"
-SANS = "-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+def fmt_month(d):
+    return d.strftime("%b %Y")
 
 
-def banner_svg(mode, total):
-    c = PALETTES[mode]
-    ticks = "".join(
-        f'<line x1="770" y1="42" x2="770" y2="{48 if n % 5 else 54}" transform="rotate({n * 6} 770 120)"/>'
-        for n in range(60))
-    if total:
-        seal_text = (f'<text x="770" y="132" text-anchor="middle" font-family="{SERIF}" font-size="52" '
-                     f'font-weight="700" fill="{c["ink"]}">{total}</text>'
-                     f'<text x="770" y="154" text-anchor="middle" font-family="{SANS}" font-size="11" '
-                     f'font-weight="700" letter-spacing="2.2" fill="{c["amber"]}">VERIFIED</text>')
-    else:
-        seal_text = (f'<text x="770" y="126" text-anchor="middle" font-family="{SANS}" font-size="12" '
-                     f'font-weight="700" letter-spacing="2.4" fill="{c["amber"]}">IN</text>'
-                     f'<text x="770" y="146" text-anchor="middle" font-family="{SANS}" font-size="12" '
-                     f'font-weight="700" letter-spacing="2.4" fill="{c["amber"]}">PROGRESS</text>')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" role="img" aria-label="{OWNER}, {ROLE}: certifications and badges">
-<defs>
-<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c["bg1"]}"/><stop offset="1" stop-color="{c["bg2"]}"/></linearGradient>
-<pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="{c["line"]}" opacity=".55"/></pattern>
-</defs>
-<rect x=".5" y=".5" width="899" height="239" rx="18" fill="url(#g)" stroke="{c["line"]}"/>
-<rect x=".5" y=".5" width="899" height="239" rx="18" fill="url(#d)"/>
-<path d="M0 196 C 180 150, 330 232, 520 190 S 780 170, 900 205" fill="none" stroke="{c["amber"]}" stroke-width="1.5" opacity=".55"/>
-<path d="M0 210 C 190 168, 340 244, 530 204 S 790 186, 900 219" fill="none" stroke="{c["accent"]}" stroke-width="1.5" opacity=".4"/>
-<text x="56" y="74" font-family="{SANS}" font-size="13" font-weight="700" letter-spacing="3.4" fill="{c["accent"]}">CERTIFICATIONS &amp; BADGES</text>
-<text x="54" y="136" font-family="{SERIF}" font-size="68" font-weight="700" letter-spacing="-1.5" fill="{c["ink"]}">{OWNER}</text>
-<text x="56" y="172" font-family="{SANS}" font-size="24" font-weight="500" fill="{c["muted"]}">{ROLE}</text>
-<g fill="{c["tile"]}" stroke="{c["amber"]}" stroke-width="1.5"><circle cx="770" cy="120" r="84"/></g>
-<circle cx="770" cy="120" r="64" fill="none" stroke="{c["accent"]}" stroke-width="1.5" opacity=".55"/>
-<g stroke="{c["amber"]}" stroke-width="1.5" opacity=".8">{ticks}</g>
-{seal_text}
-</svg>
-'''
+def shield(label, message, color="0F8B8D"):
+    def enc(s):
+        return quote(s.replace("-", "--").replace("_", "__"), safe="")
+    return (f"https://img.shields.io/badge/{enc(label)}-{enc(message)}-{color}"
+            f"?style=for-the-badge&labelColor=14213D")
 
 
-def stats_svg(mode, total, issuers, latest):
-    c = PALETTES[mode]
-    cells = [(str(total), "CREDENTIALS"), (str(issuers), "ISSUERS"),
-             (pretty_date(latest) if latest else "Soon", "LATEST EARNED")]
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 104" role="img" '
-           f'aria-label="{total} credentials from {issuers} issuers, latest earned {pretty_date(latest) or "not yet"}">']
-    for i, (big, label) in enumerate(cells):
-        x = 0.5 + i * 303
-        size = 40 if i < 2 else 30
-        out.append(
-            f'<rect x="{x}" y=".5" width="293" height="103" rx="14" fill="{c["tile"]}" stroke="{c["tilebd"]}"/>'
-            f'<rect x="{x + 22}" y="22" width="26" height="3" rx="1.5" fill="{c["amber"]}"/>'
-            f'<text x="{x + 22}" y="66" font-family="{SERIF}" font-size="{size}" font-weight="700" fill="{c["ink"]}">{html.escape(big)}</text>'
-            f'<text x="{x + 22}" y="90" font-family="{SANS}" font-size="11" font-weight="700" letter-spacing="2.2" fill="{c["muted"]}">{label}</text>')
-    out.append("</svg>\n")
-    return "\n".join(out)
+def slugify(heading):
+    s = re.sub(r"[^\w\- ]", "", heading.lower())
+    return s.replace(" ", "-")
 
 
-def placeholder_svg():
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170" role="img" aria-label="Certificate">
-<rect x="1.5" y="1.5" width="237" height="167" rx="12" fill="#8B93C9" fill-opacity=".12" stroke="#8B93C9" stroke-opacity=".55" stroke-width="3" stroke-dasharray="9 7"/>
-<circle cx="120" cy="72" r="26" fill="none" stroke="#8B93C9" stroke-opacity=".8" stroke-width="4"/>
-<path d="M105 92 L98 128 L120 116 L142 128 L135 92" fill="none" stroke="#8B93C9" stroke-opacity=".8" stroke-width="4" stroke-linejoin="round"/>
-</svg>
-'''
+def safe_url(url):
+    return url.strip() if isinstance(url, str) and re.match(r"https?://", url.strip()) else None
 
 
-def picture(name, alt, width="100%"):
-    return (f'<picture>\n'
-            f'  <source media="(prefers-color-scheme: dark)" srcset="assets/{name}-dark.svg">\n'
-            f'  <img src="assets/{name}-light.svg" alt="{html.escape(alt, quote=True)}" width="{width}">\n'
-            f'</picture>')
+def esc(s):
+    return html.escape(str(s), quote=True)
 
 
-# ---------------------------------------------------------------- readme
+def cell(entry, issuer):
+    course = esc(entry["course"])
+    url = safe_url(entry.get("url"))
+    rel = entry.get("_badge")
+    parts = []
+    if rel:
+        img = (f'<img src="{esc(quote(rel))}" width="{BADGE_WIDTH}" '
+               f'alt="{course}, {esc(issuer)} badge">')
+        parts.append(f'<a href="{esc(url)}">{img}</a>' if url else img)
+    parts.append(f"<b>{course}</b>")
+    issued = fmt_day(entry.get("issued"))
+    if issued:
+        parts.append(f"<sub>Issued {esc(issued)}</sub>")
+    if url:
+        parts.append(f'<a href="{esc(url)}">Verify</a>')
+    inner = "<br>\n".join(parts)
+    width = 100 // COLUMNS
+    return f'<td align="center" valign="top" width="{width}%">\n{inner}\n{MARKER}\n</td>'
 
 
-def gh_anchor(text):
-    t = re.sub(r"[^\w\- ]", "", text.lower())
-    return t.replace(" ", "-")
-
-
-def cell(e):
-    esc = html.escape
-    url = esc(e["url"], quote=True)
-    course = esc(e["course"])
-    alt = esc(f'{e["course"]} badge', quote=True)
-    date = pretty_date(e["issued"])
-    date_html = f"<br><sub>Issued {esc(date)}</sub>" if date else ""
-    return (f'<td align="center" valign="top" width="{100 // PER_ROW}%">'
-            f'<a href="{url}"><img src="{e["dest"]}" width="{BADGE_WIDTH}" alt="{alt}"><br>'
-            f'<sub><b>{course}</b></sub></a>{date_html}<br>{SPACER} {MARKER}</td>')
-
-
-def section(issuer, items):
-    n = len(items)
+def issuer_table(entries, issuer):
     rows = []
-    for i in range(0, n, PER_ROW):
-        chunk = [cell(e) for e in items[i:i + PER_ROW]]
-        chunk += [f'<td width="{100 // PER_ROW}%">{SPACER}</td>'] * (PER_ROW - len(chunk))
-        rows.append("<tr>\n" + "\n".join(chunk) + "\n</tr>")
-    latest = pretty_date(items[0]["issued"])
-    meta = f'{n} credential{"s" if n != 1 else ""}' + (f" · latest {latest}" if latest else "")
-    return (f"## {issuer}\n\n<sub>{meta}</sub>\n\n"
-            f'<table width="100%">\n' + "\n".join(rows) + "\n</table>\n")
+    for i in range(0, len(entries), COLUMNS):
+        chunk = entries[i:i + COLUMNS]
+        cells = [cell(e, issuer) for e in chunk]
+        cells += [f'<td width="{100 // COLUMNS}%"></td>'] * (COLUMNS - len(chunk))
+        rows.append("<tr>\n" + "\n".join(cells) + "\n</tr>")
+    return "<table>\n" + "\n".join(rows) + "\n</table>"
 
 
-def build_readme(entries):
-    groups = defaultdict(list)
-    for e in entries:
-        groups[e["issuer"]].append(e)
-    order = sorted(groups, key=lambda k: (-len(groups[k]), k.lower()))
-    total, issuers = len(entries), len(order)
-    latest = max((e["issued"] for e in entries if e["issued"]), default="")
+def plural(n, word):
+    return f"{n} {word}" + ("" if n == 1 else "s")
 
-    stats_alt = (f"{total} credentials from {issuers} issuers, latest earned {pretty_date(latest)}"
-                 if total else "No credentials published yet")
+
+def render_readme(found):
+    order = sorted_issuers(found)
+    total = sum(len(v) for v in found.values())
+    dates = [d for v in found.values() for e in v
+             if (d := parse_date(e.get("issued")))]
+    updated = fmt_month(max(dates)) if dates else "soon"
+
     out = [
-        '<div align="center">\n',
-        picture("banner", f"{OWNER}, {ROLE}: certifications and badges"),
-        "\n<br><br>\n",
-        picture("stats", stats_alt),
-        "\n</div>\n",
+        '<p align="center">',
+        '  <picture>',
+        '    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">',
+        f'    <img src="assets/header-light.svg" alt="{OWNER}, {ROLE}: certifications" width="100%">',
+        '  </picture>',
+        '</p>',
+        '',
     ]
-    if total:
-        nav = " · ".join(f"[{k}](#{gh_anchor(k)}) <sub>{len(groups[k])}</sub>" for k in order)
-        out.append(f'\n<p align="center"><sub>JUMP TO</sub><br>\n\n{nav}\n\n</p>\n')
-        out.append(f"\nEvery credential below links to its public verification page. "
-                   f"Select a badge to confirm it at the source.\n")
-        for k in order:
-            out.append("\n" + section(k, groups[k]))
-        foot = f"Last updated with the most recent credential, earned {pretty_date(latest)}." if latest else ""
-    else:
-        out.append(
-            "\n<br>\n\n> [!NOTE]\n"
-            "> **Collection in progress.** Free AI course certificates and badges are being earned "
-            "and added here as each public verification link goes live. Check back soon.\n")
-        foot = "Last updated: no credentials published yet."
-    out.append(
-        '\n---\n\n<p align="center"><sub>'
-        f"{foot}<br>Generated by <code>build.py</code>; only credentials with a public verification link are listed."
-        "</sub></p>\n")
-    return "".join(out)
+
+    if total == 0:
+        out += [
+            '<p align="center">',
+            f'  <img alt="0 credentials" src="{shield("credentials", "0")}">',
+            f'  <img alt="Status: on the way" src="{shield("status", "on the way", "4A5A73")}">',
+            '</p>',
+            '',
+            '<h2 align="center">Certificates are on the way</h2>',
+            '',
+            '<p align="center">',
+            '  Courses are in progress. Each finished credential will appear here with its badge,',
+            '  the date it was issued, and a link to the issuer\'s public verification page.',
+            '</p>',
+            '',
+        ]
+        return "\n".join(out).rstrip() + "\n"
+
+    out += [
+        '<p align="center">',
+        f'  <img alt="{plural(total, "credential")}" src="{shield("credentials", str(total))}">',
+        f'  <img alt="{plural(len(order), "issuer")}" src="{shield("issuers", str(len(order)))}">',
+        f'  <img alt="Last updated {updated}" src="{shield("last updated", updated)}">',
+        '</p>',
+        '',
+    ]
+    names = {k: group_name(k, found[k]) for k in order}
+    nav = " · ".join(
+        f'<a href="#{slugify(names[k])}">{esc(names[k])}</a> ({len(found[k])})' for k in order)
+    out += [f'<p align="center">AI credentials earned by {OWNER}, {ROLE}, each one verified by its issuer.</p>',
+            '', f'<p align="center">{nav}</p>', '', '---', '']
+
+    for key in order:
+        name = names[key]
+        entries = found[key]
+        site = group_site(key, entries)
+        meta = plural(len(entries), "credential")
+        if site:
+            meta += f' · <a href="{esc(site)}">{esc(re.sub(r"^https?://", "", site))}</a>'
+        out += [f"## {name}", '', f"<sub>{meta}</sub>", '', issuer_table(entries, name), '']
+
+    out += [
+        '---', '',
+        '<p align="center"><sub>Every badge links to the issuer\'s own verification page, '
+        'so each credential can be checked at the source.</sub></p>',
+    ]
+    return "\n".join(out).rstrip() + "\n"
 
 
-# ---------------------------------------------------------------- io
+# --------------------------------------------------------------- header
+
+def _rosette(cx, cy, scale, R, r, d, turns, rot):
+    pts = []
+    n = 420
+    k = (R - r) / r
+    for i in range(n + 1):
+        t = turns * 2 * math.pi * i / n
+        x = (R - r) * math.cos(t) + d * math.cos(k * t)
+        y = (R - r) * math.sin(t) - d * math.sin(k * t)
+        xr = x * math.cos(rot) - y * math.sin(rot)
+        yr = x * math.sin(rot) + y * math.cos(rot)
+        pts.append(f"{cx + xr * scale:.1f},{cy + yr * scale:.1f}")
+    return "M" + " L".join(pts)
 
 
-def write_if_changed(path, text):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    if not path.exists() or path.read_text() != text:
-        path.write_text(text)
+def header_svg(mode):
+    p = PALETTES[mode]
+    w, h = 1280, 300
+    cx, cy = 1130, 150
+    rosettes = []
+    for i, (R, r, d, turns, op) in enumerate(
+            [(100, 37, 62, 37, .95), (100, 29, 48, 29, .55), (100, 13, 22, 13, .4)]):
+        path = _rosette(cx, cy, 1.0 - i * .17, R, r, d, turns, i * .21)
+        rosettes.append(f'<path d="{path}" fill="none" stroke="{p["seal"]}" '
+                        f'stroke-width=".7" opacity="{op}"/>')
+    waves = []
+    for i in range(8):
+        amp = 9 + i * 1.6
+        ph = i * .55
+        pts = " L".join(
+            f"{x},{278 + amp * math.sin(x / 74 + ph) + 3 * math.sin(x / 23 + ph * 2):.1f}"
+            for x in range(0, w + 1, 8))
+        waves.append(f'<path d="M{pts}" fill="none" stroke="{p["line"]}" '
+                     f'stroke-width=".8" opacity="{.9 - i * .07:.2f}"/>')
+    serif = "Georgia, 'Times New Roman', serif"
+    sans = "-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{OWNER}, {ROLE}: certifications">
+<defs><clipPath id="c"><rect width="{w}" height="{h}" rx="16"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="{w}" height="{h}" fill="{p["bg"]}"/>
+{chr(10).join(waves)}
+{chr(10).join(rosettes)}
+<circle cx="{cx}" cy="{cy}" r="9" fill="{p["seal"]}"/>
+<rect x="64" y="72" width="64" height="6" rx="3" fill="{p["rule"]}"/>
+<text x="64" y="128" font-family="{sans}" font-size="26" letter-spacing="6" fill="{p["sub"]}">CERTIFICATIONS  ·  {ROLE.upper()}</text>
+<text x="60" y="224" font-family="{serif}" font-size="104" font-weight="700" fill="{p["ink"]}">{OWNER}</text>
+</g>
+</svg>
+'''
 
 
-def sync_badges(repo, entries):
-    keep = {PLACEHOLDER}
-    for e in entries:
-        if e["src"]:
-            dest = repo / e["dest"]
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            if not dest.exists() or dest.read_bytes() != e["src"].read_bytes():
-                shutil.copyfile(e["src"], dest)
-            keep.add(e["dest"])
-    base = repo / "badges"
-    for f in sorted(base.rglob("*")) if base.exists() else []:
-        if f.is_file() and f.relative_to(repo).as_posix() not in keep:
-            f.unlink()
-    for d in sorted(base.rglob("*"), reverse=True) if base.exists() else []:
-        if d.is_dir() and not any(d.iterdir()):
-            d.rmdir()
+# ----------------------------------------------------------------- main
 
+def build(root=DEFAULT_ROOT, out=None, write=True):
+    """Return (found, readme_text); with write=True also refresh assets and badges."""
+    out = Path(out) if out else Path(__file__).resolve().parent
+    found = load_public(root)
+    plan_badges(found)
+    readme = render_readme(found)
+    if readme.count(MARKER) != sum(len(v) for v in found.values()):
+        raise SystemExit("error: README marker count does not match public entries")
+    if not write:
+        return found, readme
 
-def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--root", type=Path, default=DEFAULT_ROOT, help="folder holding the platform folders")
-    ap.add_argument("--repo", type=Path, default=Path(__file__).resolve().parent, help="repo to write into")
-    ap.add_argument("--check", action="store_true", help="exit 1 if README.md would change; write nothing")
-    args = ap.parse_args()
+    badges = out / "badges"
+    if badges.exists():
+        shutil.rmtree(badges)
+    for entries in found.values():
+        for e in entries:
+            if e["_badge"]:
+                dest = out / e["_badge"]
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(e["_badge_src"], dest)
 
-    if not args.root.is_dir():
-        sys.exit(f"error: root {args.root} is not a directory")
-    entries = load_entries(args.root)
-    resolve_images(entries)
-    sort_entries(entries)
-    readme = build_readme(entries)
-    n = len(entries)
-    if readme.count(MARKER) != n:
-        sys.exit(f"error: README has {readme.count(MARKER)} markers for {n} entries")
-
-    target = args.repo / "README.md"
-    if args.check:
-        current = target.read_text() if target.exists() else None
-        if current != readme:
-            print(f"README.md is out of date ({n} public entries)")
-            return 1
-        print(f"README.md is up to date ({n} entries)")
-        return 0
-
-    latest = max((e["issued"] for e in entries if e["issued"]), default="")
-    issuers = len({e["issuer"] for e in entries})
+    assets = out / "assets"
+    assets.mkdir(parents=True, exist_ok=True)
     for mode in PALETTES:
-        write_if_changed(args.repo / "assets" / f"banner-{mode}.svg", banner_svg(mode, n))
-        write_if_changed(args.repo / "assets" / f"stats-{mode}.svg", stats_svg(mode, n, issuers, latest))
-    write_if_changed(args.repo / PLACEHOLDER, placeholder_svg())
-    write_if_changed(args.repo / "assets" / "spacer.svg",
-                     '<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1"/>\n')
-    sync_badges(args.repo, entries)
-    write_if_changed(target, readme)
-    print(f"{n} entries written ({issuers} issuers) to {target}")
+        (assets / f"header-{mode}.svg").write_text(header_svg(mode), encoding="utf-8")
+    (out / "README.md").write_text(readme, encoding="utf-8", newline="\n")
+    return found, readme
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--root", default=DEFAULT_ROOT)
+    ap.add_argument("--out", "--repo", dest="out", default=None)
+    ap.add_argument("--check", action="store_true", help="exit 1 if README.md would change")
+    args = ap.parse_args(argv)
+    if not Path(args.root).is_dir():
+        sys.exit(f"error: root {args.root} is not a directory")
+    out = Path(args.out) if args.out else Path(__file__).resolve().parent
+    found, readme = build(args.root, out, write=not args.check)
+    total = sum(len(v) for v in found.values())
+    if args.check:
+        target = out / "README.md"
+        if not target.exists() or target.read_text(encoding="utf-8") != readme:
+            print(f"README.md is out of date ({total} public entries)")
+            return 1
+        print(f"README.md is up to date ({total} entries)")
+        return 0
+    print(f"{total} entries written ({plural(total, 'credential')} from {plural(len(found), 'issuer')})")
     return 0
 
 
