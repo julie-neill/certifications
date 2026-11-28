@@ -10,22 +10,34 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="6 credentials" src="https://img.shields.io/badge/credentials-6-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="7 credentials" src="https://img.shields.io/badge/credentials-7-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="4 issuers" src="https://img.shields.io/badge/issuers-4-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#ultralytics-academy">Ultralytics Academy</a> (3) · <a href="#anthropic-education">Anthropic Education</a> (1) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#langchain-academy">LangChain Academy</a> (1)</p>
+<p align="center"><a href="#ultralytics-academy">Ultralytics Academy</a> (4) · <a href="#anthropic-education">Anthropic Education</a> (1) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#langchain-academy">LangChain Academy</a> (1)</p>
 
 ---
 
 ## Ultralytics Academy
 
-<sub>3 credentials</sub>
+<sub>4 credentials</sub>
 
 <table>
+<tr>
+<td align="center" valign="middle" width="190">
+<a href="https://academy.ultralytics.com/courses/beyond-detection/certificate/350edbe4-9ed6-40b4-9890-cd477fcac833"><img src="badges/ultralytics/beyond-detection.png" height="110" alt="Beyond Detection: Segment, Pose, OBB, and Classify, Ultralytics Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.ultralytics.com/courses/beyond-detection/certificate/350edbe4-9ed6-40b4-9890-cd477fcac833">Beyond Detection: Segment, Pose, OBB, and Classify</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<a href="https://academy.ultralytics.com/courses/beyond-detection/certificate/350edbe4-9ed6-40b4-9890-cd477fcac833">Verify certificate</a><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
 <tr>
 <td align="center" valign="middle" width="190">
 <a href="https://academy.ultralytics.com/courses/dataset-readiness-for-yolo/certificate/0db24ffe-4996-4348-8e7f-b3c7481b534c"><img src="badges/ultralytics/dataset-readiness-for-yolo.png" height="110" alt="Building High-Performance YOLO Datasets, Ultralytics Academy certificate"></a>
