@@ -10,20 +10,20 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="10 credentials" src="https://img.shields.io/badge/credentials-10-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="14 credentials" src="https://img.shields.io/badge/credentials-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="5 issuers" src="https://img.shields.io/badge/issuers-5-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#ultralytics-academy">Ultralytics Academy</a> (5) · <a href="#anthropic-education">Anthropic Education</a> (2) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#langchain-academy">LangChain Academy</a> (1) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (1)</p>
+<p align="center"><a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#anthropic-education">Anthropic Education</a> (5) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#langchain-academy">LangChain Academy</a> (1) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (1)</p>
 
 ---
 
 ## Ultralytics Academy
 
-<sub>5 credentials</sub>
+<sub>6 credentials</sub>
 
 <table>
 <tr>
@@ -32,6 +32,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://academy.ultralytics.com/courses/beyond-detection/certificate/350edbe4-9ed6-40b4-9890-cd477fcac833">Beyond Detection: Segment, Pose, OBB, and Classify</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.ultralytics.com/courses/build-with-ultralytics-platform/certificate/17e8c037-aa11-471a-b88b-f9d907d824c3"><img src="badges/ultralytics/build-with-ultralytics-platform.png" height="80" alt="Build with Ultralytics Platform, Ultralytics Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.ultralytics.com/courses/build-with-ultralytics-platform/certificate/17e8c037-aa11-471a-b88b-f9d907d824c3">Build with Ultralytics Platform</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -85,7 +96,7 @@ Independent AI Consultant
 
 ## Anthropic Education
 
-<sub>2 credentials</sub>
+<sub>5 credentials</sub>
 
 <table>
 <tr>
@@ -105,6 +116,39 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://verify.skilljar.com/c/8nktgcwp3tjx">Claude Code 101</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/4pstek7evpce"><img src="badges/anthropic/claude-code-in-action.png" height="80" alt="Claude Code in Action, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/4pstek7evpce">Claude Code in Action</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/gkizdyzuoqv3"><img src="badges/anthropic/claude-platform-101.png" height="80" alt="Claude Platform 101, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/gkizdyzuoqv3">Claude Platform 101</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://verify.skilljar.com/c/8m4xvmh79sj3"><img src="badges/anthropic/introduction-to-claude-cowork.png" height="80" alt="Introduction to Claude Cowork, Anthropic Education certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://verify.skilljar.com/c/8m4xvmh79sj3">Introduction to Claude Cowork</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
