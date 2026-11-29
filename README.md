@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="347 credentials" src="https://img.shields.io/badge/credentials-347-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="348 credentials" src="https://img.shields.io/badge/credentials-348-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#databricks-academy">Databricks Academy</a> (62) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (62) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#the-linux-foundation">The Linux Foundation</a> (37) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#databricks-academy">Databricks Academy</a> (63) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (62) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#the-linux-foundation">The Linux Foundation</a> (37) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
@@ -745,7 +745,7 @@ Independent AI Consultant
 
 ## Databricks Academy
 
-<sub>62 credentials</sub>
+<sub>63 credentials</sub>
 
 <table>
 <tr>
@@ -853,6 +853,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://credentials.databricks.com/1b2df988-43fc-4028-9bb7-121a1a894d49">Deploy Workloads with Lakeflow Jobs</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/1a41f024-1c6a-49bb-8e4c-171389e7155e"><img src="badges/databricks/developing-applications-apache-spark-badge.png" height="80" alt="Developing Applications with Apache Spark, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/1a41f024-1c6a-49bb-8e4c-171389e7155e">Developing Applications with Apache Spark</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
