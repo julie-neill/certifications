@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="321 credentials" src="https://img.shields.io/badge/credentials-321-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="326 credentials" src="https://img.shields.io/badge/credentials-326-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (62) · <a href="#databricks-academy">Databricks Academy</a> (52) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#the-linux-foundation">The Linux Foundation</a> (21) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (62) · <a href="#databricks-academy">Databricks Academy</a> (57) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#the-linux-foundation">The Linux Foundation</a> (21) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
@@ -1434,7 +1434,7 @@ Independent AI Consultant
 
 ## Databricks Academy
 
-<sub>52 credentials</sub>
+<sub>57 credentials</sub>
 
 <table>
 <tr>
@@ -1527,6 +1527,17 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/f2a069f8-5ab2-4448-a7c6-5ef9f2773c83"><img src="badges/databricks/platform-administration-badge.png" height="80" alt="Databricks Platform Administration, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/f2a069f8-5ab2-4448-a7c6-5ef9f2773c83">Databricks Platform Administration</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
 <a href="https://credentials.databricks.com/02236645-30fc-4970-9439-151f1b102064"><img src="badges/databricks/advanced-machine-learning-operations.png" height="80" alt="Advanced Machine Learning Operations, Databricks Academy certificate"></a>
 </td>
 <td valign="middle">
@@ -1553,6 +1564,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://credentials.databricks.com/daee29e5-d39f-4a5b-a6f4-f7c6a43b3a68">Agent Evaluation on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88"><img src="badges/databricks/ai-agent-fundamentals.png" height="80" alt="AI Agent Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88">AI Agent Fundamentals</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -1747,6 +1769,17 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018"><img src="badges/databricks/databricks-fundamentals.png" height="80" alt="Databricks Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018">Databricks Fundamentals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
 <a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018"><img src="badges/databricks/databricks-fundamentals-badge.png" height="80" alt="Databricks Fundamentals Accreditation, Databricks Academy certificate"></a>
 </td>
 <td valign="middle">
@@ -1780,6 +1813,17 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb"><img src="badges/databricks/generative-ai-fundamentals.png" height="80" alt="Generative AI Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb">Generative AI Fundamentals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
 <a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb"><img src="badges/databricks/generative-ai-fundamentals-badge.png" height="80" alt="Generative AI Fundamentals Accreditation, Databricks Academy certificate"></a>
 </td>
 <td valign="middle">
@@ -1795,6 +1839,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://credentials.databricks.com/ef2decda-68ca-4d11-af2e-473be183c20d">Get Started with AI Agents on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/6ea46006-8856-426c-9412-9884a72b9266"><img src="badges/databricks/get-started-databricks-apps-badge.png" height="80" alt="Get Started with Databricks Apps, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/6ea46006-8856-426c-9412-9884a72b9266">Get Started with Databricks Apps</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
