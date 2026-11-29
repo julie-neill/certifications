@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="255 credentials" src="https://img.shields.io/badge/credentials-255-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="257 credentials" src="https://img.shields.io/badge/credentials-257-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (41) · <a href="#databricks-academy">Databricks Academy</a> (31) · <a href="#hp-life">HP LIFE</a> (22) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#the-linux-foundation">The Linux Foundation</a> (13) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (41) · <a href="#databricks-academy">Databricks Academy</a> (31) · <a href="#hp-life">HP LIFE</a> (24) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#the-linux-foundation">The Linux Foundation</a> (13) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
@@ -1208,6 +1208,17 @@ Independent AI Consultant
 <table>
 <tr>
 <td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/1cbb352b-bd7e-4b6f-8167-027fcdf04329"><img src="badges/databricks/warehouse-badge.png" height="80" alt="Architecting Data Warehouses for Large-Scale Deployments, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/1cbb352b-bd7e-4b6f-8167-027fcdf04329">Architecting Data Warehouses for Large-Scale Deployments</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
 <a href="https://credentials.databricks.com/7888f6fe-5e00-4ac3-a124-d6eb1a97732e"><img src="badges/databricks/aws-databricks-platform-architect-badge.png" height="80" alt="AWS Databricks Platform Architect, Databricks Academy certificate"></a>
 </td>
 <td valign="middle">
@@ -1278,17 +1289,6 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://credentials.databricks.com/a5e0cb5b-c09e-4e22-9926-b439428a416d">Answering Business Questions with Databricks Genie</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/1cbb352b-bd7e-4b6f-8167-027fcdf04329"><img src="badges/databricks/warehouse-badge.png" height="80" alt="Architecting Data Warehouses for Large-Scale Deployments, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/1cbb352b-bd7e-4b6f-8167-027fcdf04329">Architecting Data Warehouses for Large-Scale Deployments</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -1551,7 +1551,7 @@ Independent AI Consultant
 
 ## HP LIFE
 
-<sub>22 credentials</sub>
+<sub>24 credentials</sub>
 
 <table>
 <tr>
@@ -1571,6 +1571,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://www.life-global.org/certificate/d1703a99-edc2-4229-afc1-c1904a040c00">Effective Business Websites</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/f87b4cd4-12a2-4623-bacb-98f2153d5c4c"><img src="badges/hplife/finding-funding.png" height="80" alt="Finding Funding, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/f87b4cd4-12a2-4623-bacb-98f2153d5c4c">Finding Funding</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -1769,6 +1780,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://www.life-global.org/certificate/a9555adf-5a93-45e3-9e65-f26e759c91b2">Effective Presentations</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/a9a655a2-e571-4e54-aeee-8da8898732d3"><img src="badges/hplife/introduction-to-cybersecurity-awareness.png" height="80" alt="Introduction to Cybersecurity Awareness, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/a9a655a2-e571-4e54-aeee-8da8898732d3">Introduction to Cybersecurity Awareness</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
