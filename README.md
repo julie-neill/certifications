@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="305 credentials" src="https://img.shields.io/badge/credentials-305-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="309 credentials" src="https://img.shields.io/badge/credentials-309-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (58) · <a href="#databricks-academy">Databricks Academy</a> (45) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#the-linux-foundation">The Linux Foundation</a> (17) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (60) · <a href="#databricks-academy">Databricks Academy</a> (46) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#the-linux-foundation">The Linux Foundation</a> (17) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
@@ -745,7 +745,7 @@ Independent AI Consultant
 
 ## Neo4j GraphAcademy
 
-<sub>58 credentials</sub>
+<sub>60 credentials</sub>
 
 <table>
 <tr>
@@ -886,6 +886,28 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://graphacademy.neo4j.com/c/b8489c09-ec98-4ba5-89f3-8ccfc399d9c9">Getting Started with the Aura CLI</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/fb3d0bb3-1971-4ea4-ab86-7c10b5711ae2"><img src="badges/neo4j/workshop-gds.png" height="80" alt="Graph Data Science in Practice, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/fb3d0bb3-1971-4ea4-ab86-7c10b5711ae2">Graph Data Science in Practice</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/5f383eaf-588a-43e9-ada5-e8399c9a0484"><img src="badges/neo4j/pt-br-workshop-gds.png" height="80" alt="Graph Data Science na Prática, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/5f383eaf-588a-43e9-ada5-e8399c9a0484">Graph Data Science na Prática</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -1390,7 +1412,7 @@ Independent AI Consultant
 
 ## Databricks Academy
 
-<sub>45 credentials</sub>
+<sub>46 credentials</sub>
 
 <table>
 <tr>
@@ -1608,6 +1630,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://credentials.databricks.com/34ab06ee-6534-42a6-a518-903f34bccac2">Data Analytics Fundamentals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/39131969-9eee-48ae-9568-895fbcc327db"><img src="badges/databricks/governance-fundamentals.png" height="80" alt="Data Governance Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/39131969-9eee-48ae-9568-895fbcc327db">Data Governance Fundamentals</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -2736,6 +2769,189 @@ Independent AI Consultant
 </tr>
 </table>
 
+## Analytics Vidhya
+
+<sub>16 credentials</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/fffwopstri"><img src="badges/analyticsvidhya/build-product-10x-faster-with-genai.png" height="80" alt="Build Product 10x Faster with GenAI, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/fffwopstri">Build Product 10x Faster with GenAI</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/qtbframqbi"><img src="badges/analyticsvidhya/chatgpt-as-your-assistant.png" height="80" alt="ChatGPT as Your Assistant, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/qtbframqbi">ChatGPT as Your Assistant</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/iawmxpzgr1"><img src="badges/analyticsvidhya/claude-4-5-smarter-faster-more-human-ai.png" height="80" alt="Claude 4.5: Smarter, Faster &amp; More Human AI, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/iawmxpzgr1">Claude 4.5: Smarter, Faster &amp; More Human AI</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/xxcygiw4ar"><img src="badges/analyticsvidhya/foundations-of-langgraph.png" height="80" alt="Foundations of LangGraph, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/xxcygiw4ar">Foundations of LangGraph</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/sdc4z7i52i"><img src="badges/analyticsvidhya/foundations-of-model-context-protocol.png" height="80" alt="Foundations of Model Context Protocol, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/sdc4z7i52i">Foundations of Model Context Protocol</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/3pkkhe245z"><img src="badges/analyticsvidhya/foundations-of-vector-database.png" height="80" alt="Foundations of Vector Database, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/3pkkhe245z">Foundations of Vector Database</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/zvjxlibmtw"><img src="badges/analyticsvidhya/gemini-3-the-ai-that-thinks-sees-and-creates.png" height="80" alt="Gemini 3: The AI That Thinks, Sees and Creates, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/zvjxlibmtw">Gemini 3: The AI That Thinks, Sees and Creates</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/gcwqufnwep"><img src="badges/analyticsvidhya/genai-for-everyone.png" height="80" alt="GenAI for Everyone, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/gcwqufnwep">GenAI for Everyone</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/c5e9jhrl0c"><img src="badges/analyticsvidhya/getting-started-with-kimi-k2.png" height="80" alt="Getting Started with Kimi K2, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/c5e9jhrl0c">Getting Started with Kimi K2</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/4dwscdpxag"><img src="badges/analyticsvidhya/guide-to-vibe-coding-in-windsurf.png" height="80" alt="Guide to Vibe Coding in Windsurf, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/4dwscdpxag">Guide to Vibe Coding in Windsurf</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/tilwiopj1s"><img src="badges/analyticsvidhya/loop-engineering-explained.png" height="80" alt="Loop Engineering Explained, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/tilwiopj1s">Loop Engineering Explained</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/jeucpqattj"><img src="badges/analyticsvidhya/navigating-llm-tradeoffs-techniques-for-speed-cost-scale-accuracy.png" height="80" alt="Navigating LLM Tradeoffs: Techniques for Speed, Cost, Scale &amp; Accuracy, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/jeucpqattj">Navigating LLM Tradeoffs: Techniques for Speed, Cost, Scale &amp; Accuracy</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/geaoswxs6v"><img src="badges/analyticsvidhya/notebooklm-essentials-to-pro-the-complete-practical-guide.png" height="80" alt="NotebookLM Essentials to Pro: The Complete Practical Guide, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/geaoswxs6v">NotebookLM Essentials to Pro: The Complete Practical Guide</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/5mbf7zxzh9"><img src="badges/analyticsvidhya/rip-data-scientist.png" height="80" alt="RIP Data Scientist, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/5mbf7zxzh9">RIP Data Scientist</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/eehsn6ysrr"><img src="badges/analyticsvidhya/vibe-coding-with-cursor.png" height="80" alt="Vibe Coding with Cursor, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/eehsn6ysrr">Vibe Coding with Cursor</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://courses.analyticsvidhya.com/certificates/ymhoxaie0h"><img src="badges/analyticsvidhya/vibe-coding-with-replit.png" height="80" alt="Vibe Coding with Replit, Analytics Vidhya certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://courses.analyticsvidhya.com/certificates/ymhoxaie0h">Vibe Coding with Replit</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
+
 ## LangChain Academy
 
 <sub>16 credentials</sub>
@@ -2912,178 +3128,6 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://academy.langchain.com/certificates/jqvifdq6t4">Quickstart: LangSmith Essentials</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-</table>
-
-## Analytics Vidhya
-
-<sub>15 credentials</sub>
-
-<table>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://courses.analyticsvidhya.com/certificates/fffwopstri"><img src="badges/analyticsvidhya/build-product-10x-faster-with-genai.png" height="80" alt="Build Product 10x Faster with GenAI, Analytics Vidhya certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://courses.analyticsvidhya.com/certificates/fffwopstri">Build Product 10x Faster with GenAI</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://courses.analyticsvidhya.com/certificates/qtbframqbi"><img src="badges/analyticsvidhya/chatgpt-as-your-assistant.png" height="80" alt="ChatGPT as Your Assistant, Analytics Vidhya certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://courses.analyticsvidhya.com/certificates/qtbframqbi">ChatGPT as Your Assistant</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://courses.analyticsvidhya.com/certificates/iawmxpzgr1"><img src="badges/analyticsvidhya/claude-4-5-smarter-faster-more-human-ai.png" height="80" alt="Claude 4.5: Smarter, Faster &amp; More Human AI, Analytics Vidhya certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://courses.analyticsvidhya.com/certificates/iawmxpzgr1">Claude 4.5: Smarter, Faster &amp; More Human AI</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://courses.analyticsvidhya.com/certificates/xxcygiw4ar"><img src="badges/analyticsvidhya/foundations-of-langgraph.png" height="80" alt="Foundations of LangGraph, Analytics Vidhya certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://courses.analyticsvidhya.com/certificates/xxcygiw4ar">Foundations of LangGraph</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://courses.analyticsvidhya.com/certificates/sdc4z7i52i"><img src="badges/analyticsvidhya/foundations-of-model-context-protocol.png" height="80" alt="Foundations of Model Context Protocol, Analytics Vidhya certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://courses.analyticsvidhya.com/certificates/sdc4z7i52i">Foundations of Model Context Protocol</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://courses.analyticsvidhya.com/certificates/3pkkhe245z"><img src="badges/analyticsvidhya/foundations-of-vector-database.png" height="80" alt="Foundations of Vector Database, Analytics Vidhya certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://courses.analyticsvidhya.com/certificates/3pkkhe245z">Foundations of Vector Database</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://courses.analyticsvidhya.com/certificates/zvjxlibmtw"><img src="badges/analyticsvidhya/gemini-3-the-ai-that-thinks-sees-and-creates.png" height="80" alt="Gemini 3: The AI That Thinks, Sees and Creates, Analytics Vidhya certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://courses.analyticsvidhya.com/certificates/zvjxlibmtw">Gemini 3: The AI That Thinks, Sees and Creates</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://courses.analyticsvidhya.com/certificates/c5e9jhrl0c"><img src="badges/analyticsvidhya/getting-started-with-kimi-k2.png" height="80" alt="Getting Started with Kimi K2, Analytics Vidhya certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://courses.analyticsvidhya.com/certificates/c5e9jhrl0c">Getting Started with Kimi K2</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://courses.analyticsvidhya.com/certificates/4dwscdpxag"><img src="badges/analyticsvidhya/guide-to-vibe-coding-in-windsurf.png" height="80" alt="Guide to Vibe Coding in Windsurf, Analytics Vidhya certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://courses.analyticsvidhya.com/certificates/4dwscdpxag">Guide to Vibe Coding in Windsurf</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://courses.analyticsvidhya.com/certificates/tilwiopj1s"><img src="badges/analyticsvidhya/loop-engineering-explained.png" height="80" alt="Loop Engineering Explained, Analytics Vidhya certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://courses.analyticsvidhya.com/certificates/tilwiopj1s">Loop Engineering Explained</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://courses.analyticsvidhya.com/certificates/jeucpqattj"><img src="badges/analyticsvidhya/navigating-llm-tradeoffs-techniques-for-speed-cost-scale-accuracy.png" height="80" alt="Navigating LLM Tradeoffs: Techniques for Speed, Cost, Scale &amp; Accuracy, Analytics Vidhya certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://courses.analyticsvidhya.com/certificates/jeucpqattj">Navigating LLM Tradeoffs: Techniques for Speed, Cost, Scale &amp; Accuracy</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://courses.analyticsvidhya.com/certificates/geaoswxs6v"><img src="badges/analyticsvidhya/notebooklm-essentials-to-pro-the-complete-practical-guide.png" height="80" alt="NotebookLM Essentials to Pro: The Complete Practical Guide, Analytics Vidhya certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://courses.analyticsvidhya.com/certificates/geaoswxs6v">NotebookLM Essentials to Pro: The Complete Practical Guide</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://courses.analyticsvidhya.com/certificates/5mbf7zxzh9"><img src="badges/analyticsvidhya/rip-data-scientist.png" height="80" alt="RIP Data Scientist, Analytics Vidhya certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://courses.analyticsvidhya.com/certificates/5mbf7zxzh9">RIP Data Scientist</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://courses.analyticsvidhya.com/certificates/eehsn6ysrr"><img src="badges/analyticsvidhya/vibe-coding-with-cursor.png" height="80" alt="Vibe Coding with Cursor, Analytics Vidhya certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://courses.analyticsvidhya.com/certificates/eehsn6ysrr">Vibe Coding with Cursor</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://courses.analyticsvidhya.com/certificates/ymhoxaie0h"><img src="badges/analyticsvidhya/vibe-coding-with-replit.png" height="80" alt="Vibe Coding with Replit, Analytics Vidhya certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://courses.analyticsvidhya.com/certificates/ymhoxaie0h">Vibe Coding with Replit</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
