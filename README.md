@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="277 credentials" src="https://img.shields.io/badge/credentials-277-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="281 credentials" src="https://img.shields.io/badge/credentials-281-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (49) · <a href="#databricks-academy">Databricks Academy</a> (35) · <a href="#hp-life">HP LIFE</a> (30) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#the-linux-foundation">The Linux Foundation</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (50) · <a href="#databricks-academy">Databricks Academy</a> (37) · <a href="#hp-life">HP LIFE</a> (31) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#the-linux-foundation">The Linux Foundation</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
@@ -745,7 +745,7 @@ Independent AI Consultant
 
 ## Neo4j GraphAcademy
 
-<sub>49 credentials</sub>
+<sub>50 credentials</sub>
 
 <table>
 <tr>
@@ -831,6 +831,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://graphacademy.neo4j.com/c/f06fb1e0-2e4e-4a35-9d9b-b4935c2d9918">Building Neo4j Applications with Spring Data</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/c0f7d2ad-8e3c-4f2b-87f9-2c2614b8fb40"><img src="badges/neo4j/app-typescript.png" height="80" alt="Building Neo4j Applications with TypeScript, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/c0f7d2ad-8e3c-4f2b-87f9-2c2614b8fb40">Building Neo4j Applications with TypeScript</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -1291,7 +1302,7 @@ Independent AI Consultant
 
 ## Databricks Academy
 
-<sub>35 credentials</sub>
+<sub>37 credentials</sub>
 
 <table>
 <tr>
@@ -1322,6 +1333,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://credentials.databricks.com/65a0b573-5100-4638-8ab2-4f54f5d428a6">Azure Databricks Platform Architect</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/eb6b152f-5af6-4465-aaff-f5dd0727f34f"><img src="badges/databricks/genieapps-badge.png" height="80" alt="Building Databricks Apps with Genie Code and Lakebase, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/eb6b152f-5af6-4465-aaff-f5dd0727f34f">Building Databricks Apps with Genie Code and Lakebase</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -1549,6 +1571,17 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/2f30a3b7-b1f1-4507-9912-f9518f7f6f5b"><img src="badges/databricks/sql-analytics-bi.png" height="80" alt="Get Started with SQL Analytics and BI on Databricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/2f30a3b7-b1f1-4507-9912-f9518f7f6f5b">Get Started with SQL Analytics and BI on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
 <a href="https://credentials.databricks.com/eabcb1ac-76fb-46c4-a5b2-62d545fbe4db"><img src="badges/databricks/introduction-apache-spark.png" height="80" alt="Introduction to Apache Spark™, Databricks Academy certificate"></a>
 </td>
 <td valign="middle">
@@ -1683,7 +1716,7 @@ Independent AI Consultant
 
 ## HP LIFE
 
-<sub>30 credentials</sub>
+<sub>31 credentials</sub>
 
 <table>
 <tr>
@@ -1714,6 +1747,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://www.life-global.org/certificate/3b4ec8be-d599-4659-912d-c97457a5d269">Customer Relationship Management</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/e777be7b-7a9a-45c2-848a-56e461e54f2c"><img src="badges/hplife/design-thinking.png" height="80" alt="Design Thinking, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/e777be7b-7a9a-45c2-848a-56e461e54f2c">Design Thinking</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
