@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="348 credentials" src="https://img.shields.io/badge/credentials-348-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="349 credentials" src="https://img.shields.io/badge/credentials-349-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#databricks-academy">Databricks Academy</a> (63) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (62) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#the-linux-foundation">The Linux Foundation</a> (37) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#databricks-academy">Databricks Academy</a> (63) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (62) · <a href="#the-linux-foundation">The Linux Foundation</a> (38) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
@@ -2132,6 +2132,431 @@ Independent AI Consultant
 </tr>
 </table>
 
+## The Linux Foundation
+
+<sub>38 credentials</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-6fb0b155-6129-4819-bdf5-ad38b21ba426-certificate.pdf"><img src="badges/linuxfoundation/lfc112-certificate.png" height="80" alt="Creating Effective Documentation for Developers (LFC112), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-6fb0b155-6129-4819-bdf5-ad38b21ba426-certificate.pdf">Creating Effective Documentation for Developers (LFC112)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-e5e2aa93-f5ae-4dc7-ae7a-cb9d012baf09-certificate.pdf"><img src="badges/linuxfoundation/lfel1002-certificate.png" height="80" alt="Getting Started with Rust (LFEL1002), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-e5e2aa93-f5ae-4dc7-ae7a-cb9d012baf09-certificate.pdf">Getting Started with Rust (LFEL1002)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-0fef81b1-51c9-4e9b-9aa5-d44cbada16cc-certificate.pdf"><img src="badges/linuxfoundation/lfd140-certificate.png" height="80" alt="GitHub for Open Standards Development (LFD140), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-0fef81b1-51c9-4e9b-9aa5-d44cbada16cc-certificate.pdf">GitHub for Open Standards Development (LFD140)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-0025389b-9a9b-4f0b-a56d-72c95079cbab-certificate.pdf"><img src="badges/linuxfoundation/lfc102-certificate.png" height="80" alt="Inclusive Open Source Community Orientation (LFC102), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-0025389b-9a9b-4f0b-a56d-72c95079cbab-certificate.pdf">Inclusive Open Source Community Orientation (LFC102)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-09554699-dae8-4c50-b603-09272d21014a-certificate.pdf"><img src="badges/linuxfoundation/lfs184-certificate.png" height="80" alt="Introduction to JavaScript Security (LFS184), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-09554699-dae8-4c50-b603-09272d21014a-certificate.pdf">Introduction to JavaScript Security (LFS184)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-9c75a532-55f1-44af-bc5e-70fc4be63b9e-certificate.pdf"><img src="badges/linuxfoundation/lfs101-certificate.png" height="80" alt="Introduction to Linux (LFS101), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-9c75a532-55f1-44af-bc5e-70fc4be63b9e-certificate.pdf">Introduction to Linux (LFS101)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-099fb183-c83b-4751-8306-d85049470135-certificate.pdf"><img src="badges/linuxfoundation/lfs157-certificate.png" height="80" alt="Introduction to Serverless on Kubernetes (LFS157), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-099fb183-c83b-4751-8306-d85049470135-certificate.pdf">Introduction to Serverless on Kubernetes (LFS157)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-72ec4e3c-da3d-4497-8c80-3317ff9640bf-certificate.pdf"><img src="badges/linuxfoundation/lfc120-certificate.png" height="80" alt="Leading High-Performance Working Group Meetings (LFC120), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-72ec4e3c-da3d-4497-8c80-3317ff9640bf-certificate.pdf">Leading High-Performance Working Group Meetings (LFC120)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-470e7804-5a49-4403-a63c-5c1eb4bff460-certificate.pdf"><img src="badges/linuxfoundation/lfd123-certificate.png" height="80" alt="Open Source RT-Thread RTOS on RISC-V (LFD123), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-470e7804-5a49-4403-a63c-5c1eb4bff460-certificate.pdf">Open Source RT-Thread RTOS on RISC-V (LFD123)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-06f2b851-4b4b-47b7-b4ec-4f9b55387ed9-certificate.pdf"><img src="badges/linuxfoundation/lfc111-certificate.png" height="80" alt="Open Source Technical Documentation Essentials (LFC111), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-06f2b851-4b4b-47b7-b4ec-4f9b55387ed9-certificate.pdf">Open Source Technical Documentation Essentials (LFC111)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-314d9f0a-84d2-42a6-8743-d9c2f6e53b66-certificate.pdf"><img src="badges/linuxfoundation/lfel1011-certificate.png" height="80" alt="OpenAPI Fundamentals (LFEL1011), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-314d9f0a-84d2-42a6-8743-d9c2f6e53b66-certificate.pdf">OpenAPI Fundamentals (LFEL1011)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-ede420f6-ddd2-402c-920f-10120d1d3e36-certificate.pdf"><img src="badges/linuxfoundation/lfc114-certificate.png" height="80" alt="Remote Work at Scale (LFC114), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-ede420f6-ddd2-402c-920f-10120d1d3e36-certificate.pdf">Remote Work at Scale (LFC114)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-c2a93aad-37ce-4d80-b276-5e1dc2bd0d9f-certificate.pdf"><img src="badges/linuxfoundation/lfel1014-certificate.png" height="80" alt="Scaling Cloud Native Applications with KEDA (LFEL1014), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-c2a93aad-37ce-4d80-b276-5e1dc2bd0d9f-certificate.pdf">Scaling Cloud Native Applications with KEDA (LFEL1014)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-12e6d970-68ac-4564-a1d4-216b4ade5e62-certificate.pdf"><img src="badges/linuxfoundation/lfel1001-certificate.png" height="80" alt="Understanding the EU Cyber Resilience Act (CRA) (LFEL1001), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-12e6d970-68ac-4564-a1d4-216b4ade5e62-certificate.pdf">Understanding the EU Cyber Resilience Act (CRA) (LFEL1001)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-902f5ef1-dd3c-42ce-b483-22ffc239c822-certificate.pdf"><img src="badges/linuxfoundation/lfd103-certificate.png" height="80" alt="A Beginner’s Guide to Linux Kernel Development (LFD103), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-902f5ef1-dd3c-42ce-b483-22ffc239c822-certificate.pdf">A Beginner’s Guide to Linux Kernel Development (LFD103)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-1235243b-1e7e-42c7-97c5-a693ad847718-certificate.pdf"><img src="badges/linuxfoundation/lfd102-certificate.png" height="80" alt="A Beginner’s Guide to Open Source Software Development (LFD102), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-1235243b-1e7e-42c7-97c5-a693ad847718-certificate.pdf">A Beginner’s Guide to Open Source Software Development (LFD102)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-8751103d-794a-4864-876a-703e3452e6c9-certificate.pdf"><img src="badges/linuxfoundation/lfel1004-certificate.png" height="80" alt="Authentication &amp; Authorization for Web/API (LFEL1004), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-8751103d-794a-4864-876a-703e3452e6c9-certificate.pdf">Authentication &amp; Authorization for Web/API (LFEL1004)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-d15e9532-ac18-4e47-9e5c-7f095c440fc8-certificate.pdf"><img src="badges/linuxfoundation/lfel1007-certificate.png" height="80" alt="Automating Supply Chain Security: SBOMs and Signatures (LFEL1007), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-d15e9532-ac18-4e47-9e5c-7f095c440fc8-certificate.pdf">Automating Supply Chain Security: SBOMs and Signatures (LFEL1007)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-a121024f-d2cd-42ea-85b3-6e08706122ec-certificate.pdf"><img src="badges/linuxfoundation/lfs120-certificate.png" height="80" alt="Conversational AI: Ensuring Compliance and Mitigating Risks (LFS120), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-a121024f-d2cd-42ea-85b3-6e08706122ec-certificate.pdf">Conversational AI: Ensuring Compliance and Mitigating Risks (LFS120)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-1ce30ce9-1c1f-4d85-8984-3b8b23f81cab-certificate.pdf"><img src="badges/linuxfoundation/lfs118-certificate.png" height="80" alt="Ethical Principles for Conversational AI (LFS118), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-1ce30ce9-1c1f-4d85-8984-3b8b23f81cab-certificate.pdf">Ethical Principles for Conversational AI (LFS118)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-fe411e87-6c47-43d5-96c8-a2a526e5668c-certificate.pdf"><img src="badges/linuxfoundation/lfs140-certificate.png" height="80" alt="Feature Flagging with OpenFeature (LFS140), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-fe411e87-6c47-43d5-96c8-a2a526e5668c-certificate.pdf">Feature Flagging with OpenFeature (LFS140)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-d292008d-8589-4d8e-a161-056e46425de4-certificate.pdf"><img src="badges/linuxfoundation/lfd126-certificate.png" height="80" alt="Finding and Fixing Vulnerabilities Using AI (LFD126), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-d292008d-8589-4d8e-a161-056e46425de4-certificate.pdf">Finding and Fixing Vulnerabilities Using AI (LFD126)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-5d29c613-9f1b-4e73-87de-7c8ee1125d8c-certificate.pdf"><img src="badges/linuxfoundation/lfc101-certificate.png" height="80" alt="Inclusive Speaker Orientation (LFC101), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-5d29c613-9f1b-4e73-87de-7c8ee1125d8c-certificate.pdf">Inclusive Speaker Orientation (LFC101)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-f23a2332-fa96-4d92-9ca5-0ec140c6e501-certificate.pdf"><img src="badges/linuxfoundation/lfs147-certificate.png" height="80" alt="Introduction to AI/ML Toolkits with Kubeflow (LFS147), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-f23a2332-fa96-4d92-9ca5-0ec140c6e501-certificate.pdf">Introduction to AI/ML Toolkits with Kubeflow (LFS147)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3f04c83f-91bd-450d-8cd0-60b3ebdb2193-certificate.pdf"><img src="badges/linuxfoundation/lfs162-certificate.png" height="80" alt="Introduction to DevOps and Site Reliability Engineering (LFS162), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3f04c83f-91bd-450d-8cd0-60b3ebdb2193-certificate.pdf">Introduction to DevOps and Site Reliability Engineering (LFS162)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-92abf98c-8d00-4b93-92ff-416b4c3202a8-certificate.pdf"><img src="badges/linuxfoundation/lfel1000-certificate.png" height="80" alt="Introduction to FDC3 (LFEL1000), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-92abf98c-8d00-4b93-92ff-416b4c3202a8-certificate.pdf">Introduction to FDC3 (LFEL1000)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-88c789a1-e325-4d6b-a5b1-6dfec3a72906-certificate.pdf"><img src="badges/linuxfoundation/lfs126-certificate.png" height="80" alt="Introduction to Fluxnova (LFS126), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-88c789a1-e325-4d6b-a5b1-6dfec3a72906-certificate.pdf">Introduction to Fluxnova (LFS126)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3fb28f29-0646-4a7b-b995-18568dfb0705-certificate.pdf"><img src="badges/linuxfoundation/lfs114-certificate.png" height="80" alt="Introduction to free5GC (LFS114), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3fb28f29-0646-4a7b-b995-18568dfb0705-certificate.pdf">Introduction to free5GC (LFS114)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-fe1fd49b-79c8-44f5-9c66-69f8ee084dfa-certificate.pdf"><img src="badges/linuxfoundation/lfs158-certificate.png" height="80" alt="Introduction to Kubernetes (LFS158), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-fe1fd49b-79c8-44f5-9c66-69f8ee084dfa-certificate.pdf">Introduction to Kubernetes (LFS158)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-ff788053-bac8-4b41-8fe1-e7171e3f67f1-certificate.pdf"><img src="badges/linuxfoundation/lfd103-jp-certificate.png" height="80" alt="Linuxカーネル開発 初心者向けガイド(LFD103-JP), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-ff788053-bac8-4b41-8fe1-e7171e3f67f1-certificate.pdf">Linuxカーネル開発 初心者向けガイド(LFD103-JP)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-4885e212-5b21-4b31-a5cf-e406fa073162-certificate.pdf"><img src="badges/linuxfoundation/lfel1008-certificate.png" height="80" alt="Migrating AI Workflows Across Platforms (LFEL1008), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-4885e212-5b21-4b31-a5cf-e406fa073162-certificate.pdf">Migrating AI Workflows Across Platforms (LFEL1008)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-161272e8-e4fe-4947-b9b3-9cb3ac188752-certificate.pdf"><img src="badges/linuxfoundation/lfd137-certificate.png" height="80" alt="Open Source Contribution in Finance (LFD137), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-161272e8-e4fe-4947-b9b3-9cb3ac188752-certificate.pdf">Open Source Contribution in Finance (LFD137)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3a1d05d8-570f-427f-b815-0f75a8e0b757-certificate.pdf"><img src="badges/linuxfoundation/lfc191-certificate.png" height="80" alt="Open Source Licensing Basics for Software Developers (LFC191), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3a1d05d8-570f-427f-b815-0f75a8e0b757-certificate.pdf">Open Source Licensing Basics for Software Developers (LFC191)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-39045f43-588c-49ec-ad69-ecbe34c39deb-certificate.pdf"><img src="badges/linuxfoundation/lfd114-certificate.png" height="80" alt="Porting Software to RISC-V (LFD114), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-39045f43-588c-49ec-ad69-ecbe34c39deb-certificate.pdf">Porting Software to RISC-V (LFD114)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-62130240-cc7b-4606-9cbe-1f3072d26696-certificate.pdf"><img src="badges/linuxfoundation/lfs116-certificate.png" height="80" alt="PyTorch and Deep Learning for Decision Makers (LFS116), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-62130240-cc7b-4606-9cbe-1f3072d26696-certificate.pdf">PyTorch and Deep Learning for Decision Makers (LFS116)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-13e3d230-a8c9-4d60-917c-d4f570808546-certificate.pdf"><img src="badges/linuxfoundation/lfel1006-certificate.png" height="80" alt="Securing Projects with OpenSSF Scorecard (LFEL1006), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-13e3d230-a8c9-4d60-917c-d4f570808546-certificate.pdf">Securing Projects with OpenSSF Scorecard (LFEL1006)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-64edf61a-dede-45d3-82bc-38e181924d1c-certificate.pdf"><img src="badges/linuxfoundation/lfel1005-certificate.png" height="80" alt="Security Self-Assessments for Open Source Projects (LFEL1005), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-64edf61a-dede-45d3-82bc-38e181924d1c-certificate.pdf">Security Self-Assessments for Open Source Projects (LFEL1005)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-7657e38e-84df-4841-af3b-101b8258b119-certificate.pdf"><img src="badges/linuxfoundation/lfc191-jp-certificate.png" height="80" alt="ソフトウェア開発者向け オープンソースライセンス基礎 (LFC191-JP), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-7657e38e-84df-4841-af3b-101b8258b119-certificate.pdf">ソフトウェア開発者向け オープンソースライセンス基礎 (LFC191-JP)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
+
 ## HP LIFE
 
 <sub>37 credentials</sub>
@@ -2539,420 +2964,6 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://www.life-global.org/certificate/2e7de8f4-9c8e-4b7f-92f6-3636c5d257c1">Success Mindset</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-</table>
-
-## The Linux Foundation
-
-<sub>37 credentials</sub>
-
-<table>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-6fb0b155-6129-4819-bdf5-ad38b21ba426-certificate.pdf"><img src="badges/linuxfoundation/lfc112-certificate.png" height="80" alt="Creating Effective Documentation for Developers (LFC112), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-6fb0b155-6129-4819-bdf5-ad38b21ba426-certificate.pdf">Creating Effective Documentation for Developers (LFC112)</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-e5e2aa93-f5ae-4dc7-ae7a-cb9d012baf09-certificate.pdf"><img src="badges/linuxfoundation/lfel1002-certificate.png" height="80" alt="Getting Started with Rust (LFEL1002), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-e5e2aa93-f5ae-4dc7-ae7a-cb9d012baf09-certificate.pdf">Getting Started with Rust (LFEL1002)</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-0fef81b1-51c9-4e9b-9aa5-d44cbada16cc-certificate.pdf"><img src="badges/linuxfoundation/lfd140-certificate.png" height="80" alt="GitHub for Open Standards Development (LFD140), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-0fef81b1-51c9-4e9b-9aa5-d44cbada16cc-certificate.pdf">GitHub for Open Standards Development (LFD140)</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-09554699-dae8-4c50-b603-09272d21014a-certificate.pdf"><img src="badges/linuxfoundation/lfs184-certificate.png" height="80" alt="Introduction to JavaScript Security (LFS184), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-09554699-dae8-4c50-b603-09272d21014a-certificate.pdf">Introduction to JavaScript Security (LFS184)</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-9c75a532-55f1-44af-bc5e-70fc4be63b9e-certificate.pdf"><img src="badges/linuxfoundation/lfs101-certificate.png" height="80" alt="Introduction to Linux (LFS101), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-9c75a532-55f1-44af-bc5e-70fc4be63b9e-certificate.pdf">Introduction to Linux (LFS101)</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-099fb183-c83b-4751-8306-d85049470135-certificate.pdf"><img src="badges/linuxfoundation/lfs157-certificate.png" height="80" alt="Introduction to Serverless on Kubernetes (LFS157), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-099fb183-c83b-4751-8306-d85049470135-certificate.pdf">Introduction to Serverless on Kubernetes (LFS157)</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-72ec4e3c-da3d-4497-8c80-3317ff9640bf-certificate.pdf"><img src="badges/linuxfoundation/lfc120-certificate.png" height="80" alt="Leading High-Performance Working Group Meetings (LFC120), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-72ec4e3c-da3d-4497-8c80-3317ff9640bf-certificate.pdf">Leading High-Performance Working Group Meetings (LFC120)</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-470e7804-5a49-4403-a63c-5c1eb4bff460-certificate.pdf"><img src="badges/linuxfoundation/lfd123-certificate.png" height="80" alt="Open Source RT-Thread RTOS on RISC-V (LFD123), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-470e7804-5a49-4403-a63c-5c1eb4bff460-certificate.pdf">Open Source RT-Thread RTOS on RISC-V (LFD123)</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-06f2b851-4b4b-47b7-b4ec-4f9b55387ed9-certificate.pdf"><img src="badges/linuxfoundation/lfc111-certificate.png" height="80" alt="Open Source Technical Documentation Essentials (LFC111), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-06f2b851-4b4b-47b7-b4ec-4f9b55387ed9-certificate.pdf">Open Source Technical Documentation Essentials (LFC111)</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-314d9f0a-84d2-42a6-8743-d9c2f6e53b66-certificate.pdf"><img src="badges/linuxfoundation/lfel1011-certificate.png" height="80" alt="OpenAPI Fundamentals (LFEL1011), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-314d9f0a-84d2-42a6-8743-d9c2f6e53b66-certificate.pdf">OpenAPI Fundamentals (LFEL1011)</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-ede420f6-ddd2-402c-920f-10120d1d3e36-certificate.pdf"><img src="badges/linuxfoundation/lfc114-certificate.png" height="80" alt="Remote Work at Scale (LFC114), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-ede420f6-ddd2-402c-920f-10120d1d3e36-certificate.pdf">Remote Work at Scale (LFC114)</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-c2a93aad-37ce-4d80-b276-5e1dc2bd0d9f-certificate.pdf"><img src="badges/linuxfoundation/lfel1014-certificate.png" height="80" alt="Scaling Cloud Native Applications with KEDA (LFEL1014), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-c2a93aad-37ce-4d80-b276-5e1dc2bd0d9f-certificate.pdf">Scaling Cloud Native Applications with KEDA (LFEL1014)</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-12e6d970-68ac-4564-a1d4-216b4ade5e62-certificate.pdf"><img src="badges/linuxfoundation/lfel1001-certificate.png" height="80" alt="Understanding the EU Cyber Resilience Act (CRA) (LFEL1001), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-12e6d970-68ac-4564-a1d4-216b4ade5e62-certificate.pdf">Understanding the EU Cyber Resilience Act (CRA) (LFEL1001)</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-902f5ef1-dd3c-42ce-b483-22ffc239c822-certificate.pdf"><img src="badges/linuxfoundation/lfd103-certificate.png" height="80" alt="A Beginner’s Guide to Linux Kernel Development (LFD103), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-902f5ef1-dd3c-42ce-b483-22ffc239c822-certificate.pdf">A Beginner’s Guide to Linux Kernel Development (LFD103)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-1235243b-1e7e-42c7-97c5-a693ad847718-certificate.pdf"><img src="badges/linuxfoundation/lfd102-certificate.png" height="80" alt="A Beginner’s Guide to Open Source Software Development (LFD102), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-1235243b-1e7e-42c7-97c5-a693ad847718-certificate.pdf">A Beginner’s Guide to Open Source Software Development (LFD102)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-8751103d-794a-4864-876a-703e3452e6c9-certificate.pdf"><img src="badges/linuxfoundation/lfel1004-certificate.png" height="80" alt="Authentication &amp; Authorization for Web/API (LFEL1004), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-8751103d-794a-4864-876a-703e3452e6c9-certificate.pdf">Authentication &amp; Authorization for Web/API (LFEL1004)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-d15e9532-ac18-4e47-9e5c-7f095c440fc8-certificate.pdf"><img src="badges/linuxfoundation/lfel1007-certificate.png" height="80" alt="Automating Supply Chain Security: SBOMs and Signatures (LFEL1007), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-d15e9532-ac18-4e47-9e5c-7f095c440fc8-certificate.pdf">Automating Supply Chain Security: SBOMs and Signatures (LFEL1007)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-a121024f-d2cd-42ea-85b3-6e08706122ec-certificate.pdf"><img src="badges/linuxfoundation/lfs120-certificate.png" height="80" alt="Conversational AI: Ensuring Compliance and Mitigating Risks (LFS120), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-a121024f-d2cd-42ea-85b3-6e08706122ec-certificate.pdf">Conversational AI: Ensuring Compliance and Mitigating Risks (LFS120)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-1ce30ce9-1c1f-4d85-8984-3b8b23f81cab-certificate.pdf"><img src="badges/linuxfoundation/lfs118-certificate.png" height="80" alt="Ethical Principles for Conversational AI (LFS118), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-1ce30ce9-1c1f-4d85-8984-3b8b23f81cab-certificate.pdf">Ethical Principles for Conversational AI (LFS118)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-fe411e87-6c47-43d5-96c8-a2a526e5668c-certificate.pdf"><img src="badges/linuxfoundation/lfs140-certificate.png" height="80" alt="Feature Flagging with OpenFeature (LFS140), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-fe411e87-6c47-43d5-96c8-a2a526e5668c-certificate.pdf">Feature Flagging with OpenFeature (LFS140)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-d292008d-8589-4d8e-a161-056e46425de4-certificate.pdf"><img src="badges/linuxfoundation/lfd126-certificate.png" height="80" alt="Finding and Fixing Vulnerabilities Using AI (LFD126), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-d292008d-8589-4d8e-a161-056e46425de4-certificate.pdf">Finding and Fixing Vulnerabilities Using AI (LFD126)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-5d29c613-9f1b-4e73-87de-7c8ee1125d8c-certificate.pdf"><img src="badges/linuxfoundation/lfc101-certificate.png" height="80" alt="Inclusive Speaker Orientation (LFC101), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-5d29c613-9f1b-4e73-87de-7c8ee1125d8c-certificate.pdf">Inclusive Speaker Orientation (LFC101)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-f23a2332-fa96-4d92-9ca5-0ec140c6e501-certificate.pdf"><img src="badges/linuxfoundation/lfs147-certificate.png" height="80" alt="Introduction to AI/ML Toolkits with Kubeflow (LFS147), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-f23a2332-fa96-4d92-9ca5-0ec140c6e501-certificate.pdf">Introduction to AI/ML Toolkits with Kubeflow (LFS147)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3f04c83f-91bd-450d-8cd0-60b3ebdb2193-certificate.pdf"><img src="badges/linuxfoundation/lfs162-certificate.png" height="80" alt="Introduction to DevOps and Site Reliability Engineering (LFS162), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3f04c83f-91bd-450d-8cd0-60b3ebdb2193-certificate.pdf">Introduction to DevOps and Site Reliability Engineering (LFS162)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-92abf98c-8d00-4b93-92ff-416b4c3202a8-certificate.pdf"><img src="badges/linuxfoundation/lfel1000-certificate.png" height="80" alt="Introduction to FDC3 (LFEL1000), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-92abf98c-8d00-4b93-92ff-416b4c3202a8-certificate.pdf">Introduction to FDC3 (LFEL1000)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-88c789a1-e325-4d6b-a5b1-6dfec3a72906-certificate.pdf"><img src="badges/linuxfoundation/lfs126-certificate.png" height="80" alt="Introduction to Fluxnova (LFS126), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-88c789a1-e325-4d6b-a5b1-6dfec3a72906-certificate.pdf">Introduction to Fluxnova (LFS126)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3fb28f29-0646-4a7b-b995-18568dfb0705-certificate.pdf"><img src="badges/linuxfoundation/lfs114-certificate.png" height="80" alt="Introduction to free5GC (LFS114), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3fb28f29-0646-4a7b-b995-18568dfb0705-certificate.pdf">Introduction to free5GC (LFS114)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-fe1fd49b-79c8-44f5-9c66-69f8ee084dfa-certificate.pdf"><img src="badges/linuxfoundation/lfs158-certificate.png" height="80" alt="Introduction to Kubernetes (LFS158), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-fe1fd49b-79c8-44f5-9c66-69f8ee084dfa-certificate.pdf">Introduction to Kubernetes (LFS158)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-ff788053-bac8-4b41-8fe1-e7171e3f67f1-certificate.pdf"><img src="badges/linuxfoundation/lfd103-jp-certificate.png" height="80" alt="Linuxカーネル開発 初心者向けガイド(LFD103-JP), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-ff788053-bac8-4b41-8fe1-e7171e3f67f1-certificate.pdf">Linuxカーネル開発 初心者向けガイド(LFD103-JP)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-4885e212-5b21-4b31-a5cf-e406fa073162-certificate.pdf"><img src="badges/linuxfoundation/lfel1008-certificate.png" height="80" alt="Migrating AI Workflows Across Platforms (LFEL1008), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-4885e212-5b21-4b31-a5cf-e406fa073162-certificate.pdf">Migrating AI Workflows Across Platforms (LFEL1008)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-161272e8-e4fe-4947-b9b3-9cb3ac188752-certificate.pdf"><img src="badges/linuxfoundation/lfd137-certificate.png" height="80" alt="Open Source Contribution in Finance (LFD137), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-161272e8-e4fe-4947-b9b3-9cb3ac188752-certificate.pdf">Open Source Contribution in Finance (LFD137)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3a1d05d8-570f-427f-b815-0f75a8e0b757-certificate.pdf"><img src="badges/linuxfoundation/lfc191-certificate.png" height="80" alt="Open Source Licensing Basics for Software Developers (LFC191), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3a1d05d8-570f-427f-b815-0f75a8e0b757-certificate.pdf">Open Source Licensing Basics for Software Developers (LFC191)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-39045f43-588c-49ec-ad69-ecbe34c39deb-certificate.pdf"><img src="badges/linuxfoundation/lfd114-certificate.png" height="80" alt="Porting Software to RISC-V (LFD114), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-39045f43-588c-49ec-ad69-ecbe34c39deb-certificate.pdf">Porting Software to RISC-V (LFD114)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-62130240-cc7b-4606-9cbe-1f3072d26696-certificate.pdf"><img src="badges/linuxfoundation/lfs116-certificate.png" height="80" alt="PyTorch and Deep Learning for Decision Makers (LFS116), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-62130240-cc7b-4606-9cbe-1f3072d26696-certificate.pdf">PyTorch and Deep Learning for Decision Makers (LFS116)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-13e3d230-a8c9-4d60-917c-d4f570808546-certificate.pdf"><img src="badges/linuxfoundation/lfel1006-certificate.png" height="80" alt="Securing Projects with OpenSSF Scorecard (LFEL1006), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-13e3d230-a8c9-4d60-917c-d4f570808546-certificate.pdf">Securing Projects with OpenSSF Scorecard (LFEL1006)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-64edf61a-dede-45d3-82bc-38e181924d1c-certificate.pdf"><img src="badges/linuxfoundation/lfel1005-certificate.png" height="80" alt="Security Self-Assessments for Open Source Projects (LFEL1005), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-64edf61a-dede-45d3-82bc-38e181924d1c-certificate.pdf">Security Self-Assessments for Open Source Projects (LFEL1005)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-7657e38e-84df-4841-af3b-101b8258b119-certificate.pdf"><img src="badges/linuxfoundation/lfc191-jp-certificate.png" height="80" alt="ソフトウェア開発者向け オープンソースライセンス基礎 (LFC191-JP), The Linux Foundation certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-7657e38e-84df-4841-af3b-101b8258b119-certificate.pdf">ソフトウェア開発者向け オープンソースライセンス基礎 (LFC191-JP)</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
