@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="272 credentials" src="https://img.shields.io/badge/credentials-272-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="277 credentials" src="https://img.shields.io/badge/credentials-277-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (47) · <a href="#databricks-academy">Databricks Academy</a> (33) · <a href="#hp-life">HP LIFE</a> (29) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#the-linux-foundation">The Linux Foundation</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (49) · <a href="#databricks-academy">Databricks Academy</a> (35) · <a href="#hp-life">HP LIFE</a> (30) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#the-linux-foundation">The Linux Foundation</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
@@ -745,7 +745,7 @@ Independent AI Consultant
 
 ## Neo4j GraphAcademy
 
-<sub>47 credentials</sub>
+<sub>49 credentials</sub>
 
 <table>
 <tr>
@@ -827,6 +827,17 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/f06fb1e0-2e4e-4a35-9d9b-b4935c2d9918"><img src="badges/neo4j/app-spring-data.png" height="80" alt="Building Neo4j Applications with Spring Data, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/f06fb1e0-2e4e-4a35-9d9b-b4935c2d9918">Building Neo4j Applications with Spring Data</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
 <a href="https://graphacademy.neo4j.com/c/ef72c6e6-cdc7-4a69-9b57-7ff97ced7de8/"><img src="badges/neo4j/cypher-indexes-constraints.png" height="80" alt="Cypher Indexes and Constraints, Neo4j GraphAcademy certificate"></a>
 </td>
 <td valign="middle">
@@ -842,6 +853,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://graphacademy.neo4j.com/c/b9b6ef92-5c07-4f39-9bb8-5a0e383ff7e4/">Hands-on GenAI Workshop</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/576f50db-98c0-4bd8-9de9-970b08ebb851"><img src="badges/neo4j/workshop-fundamentals.png" height="80" alt="Introduction to Graph Databases Workshop, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/576f50db-98c0-4bd8-9de9-970b08ebb851">Introduction to Graph Databases Workshop</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -1269,7 +1291,7 @@ Independent AI Consultant
 
 ## Databricks Academy
 
-<sub>33 credentials</sub>
+<sub>35 credentials</sub>
 
 <table>
 <tr>
@@ -1377,6 +1399,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://credentials.databricks.com/7373ca11-a99b-4a07-9bf4-da4a09fc7164">Automated Deployment with Declarative Automation Bundles</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/d456536b-8811-4e0a-b4bf-8cb146225471"><img src="badges/databricks/build-data-pipelines.png" height="80" alt="Build Data Pipelines with Apache Spark Declarative Pipelines, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/d456536b-8811-4e0a-b4bf-8cb146225471">Build Data Pipelines with Apache Spark Declarative Pipelines</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -1516,6 +1549,17 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/eabcb1ac-76fb-46c4-a5b2-62d545fbe4db"><img src="badges/databricks/introduction-apache-spark.png" height="80" alt="Introduction to Apache Spark™, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/eabcb1ac-76fb-46c4-a5b2-62d545fbe4db">Introduction to Apache Spark™</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
 <a href="https://credentials.databricks.com/e5bcb2f5-b684-4010-bbf0-400dbfa066ec"><img src="badges/databricks/introduction-python.png" height="80" alt="Introduction to Python for Data Science and Data Engineering, Databricks Academy certificate"></a>
 </td>
 <td valign="middle">
@@ -1639,7 +1683,7 @@ Independent AI Consultant
 
 ## HP LIFE
 
-<sub>29 credentials</sub>
+<sub>30 credentials</sub>
 
 <table>
 <tr>
@@ -1692,6 +1736,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://www.life-global.org/certificate/f87b4cd4-12a2-4623-bacb-98f2153d5c4c">Finding Funding</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/c717e413-73aa-47fd-818c-9d474be3cb24"><img src="badges/hplife/inventory-management.png" height="80" alt="Inventory Management, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/c717e413-73aa-47fd-818c-9d474be3cb24">Inventory Management</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
