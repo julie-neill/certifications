@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="247 credentials" src="https://img.shields.io/badge/credentials-247-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="255 credentials" src="https://img.shields.io/badge/credentials-255-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (37) · <a href="#databricks-academy">Databricks Academy</a> (30) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#hp-life">HP LIFE</a> (20) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#the-linux-foundation">The Linux Foundation</a> (13) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#se-ranking">SE Ranking</a> (5) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (41) · <a href="#databricks-academy">Databricks Academy</a> (31) · <a href="#hp-life">HP LIFE</a> (22) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#the-linux-foundation">The Linux Foundation</a> (13) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
@@ -745,7 +745,7 @@ Independent AI Consultant
 
 ## Neo4j GraphAcademy
 
-<sub>37 credentials</sub>
+<sub>41 credentials</sub>
 
 <table>
 <tr>
@@ -754,6 +754,28 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://graphacademy.neo4j.com/c/3687e097-92c9-444e-8461-30bb8f23b244/">Analyze Graph Data with Python</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/a5ea8b1d-172b-4423-88b8-c781abda12b8"><img src="badges/neo4j/aga-fundamentals.png" height="80" alt="Aura Graph Analytics fundamentals, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/a5ea8b1d-172b-4423-88b8-c781abda12b8">Aura Graph Analytics fundamentals</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/5e3a8490-b014-4ad3-9984-cf26ea7ac2a3"><img src="badges/neo4j/aura-administration.png" height="80" alt="Aura In Production, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/5e3a8490-b014-4ad3-9984-cf26ea7ac2a3">Aura In Production</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -820,6 +842,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://graphacademy.neo4j.com/c/5b132678-563d-4b93-9855-c7aea6f19a9f/">Neo4j Agent Memory Workshop</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/e4e20420-8de9-476e-8e27-15a5937b4f24"><img src="badges/neo4j/workshop-genai.png" height="80" alt="Neo4j and Generative AI Workshop, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/e4e20420-8de9-476e-8e27-15a5937b4f24">Neo4j and Generative AI Workshop</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -897,6 +930,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://graphacademy.neo4j.com/c/43fe33f3-e844-4232-9d59-0f2c72e874be">Running Neo4j in Docker</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/b3e852f3-daf2-4598-a2b5-1a6dc1a32c3d"><img src="badges/neo4j/centrality.png" height="80" alt="Understand centrality algorithms, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/b3e852f3-daf2-4598-a2b5-1a6dc1a32c3d">Understand centrality algorithms</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -1159,7 +1203,7 @@ Independent AI Consultant
 
 ## Databricks Academy
 
-<sub>30 credentials</sub>
+<sub>31 credentials</sub>
 
 <table>
 <tr>
@@ -1234,6 +1278,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://credentials.databricks.com/a5e0cb5b-c09e-4e22-9926-b439428a416d">Answering Business Questions with Databricks Genie</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/1cbb352b-bd7e-4b6f-8167-027fcdf04329"><img src="badges/databricks/warehouse-badge.png" height="80" alt="Architecting Data Warehouses for Large-Scale Deployments, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/1cbb352b-bd7e-4b6f-8167-027fcdf04329">Architecting Data Warehouses for Large-Scale Deployments</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -1494,6 +1549,255 @@ Independent AI Consultant
 </tr>
 </table>
 
+## HP LIFE
+
+<sub>22 credentials</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/3b4ec8be-d599-4659-912d-c97457a5d269"><img src="badges/hplife/customer-relationship-management.png" height="80" alt="Customer Relationship Management, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/3b4ec8be-d599-4659-912d-c97457a5d269">Customer Relationship Management</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/d1703a99-edc2-4229-afc1-c1904a040c00"><img src="badges/hplife/effective-business-websites.png" height="80" alt="Effective Business Websites, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/d1703a99-edc2-4229-afc1-c1904a040c00">Effective Business Websites</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/8c75fcc8-0ed7-4865-b74b-2248578551d2"><img src="badges/hplife/marketing-benefits-vs-features.png" height="80" alt="Marketing Benefits vs. Features, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/8c75fcc8-0ed7-4865-b74b-2248578551d2">Marketing Benefits vs. Features</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/386e765a-3652-46d1-93c7-ea265c2b1af1"><img src="badges/hplife/professional-networking-for-career-growth.png" height="80" alt="Professional Networking for Career Growth, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/386e765a-3652-46d1-93c7-ea265c2b1af1">Professional Networking for Career Growth</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/98277d7e-e29c-4f9a-b40e-06c0a9c55533"><img src="badges/hplife/resume-writing-and-job-interviewing.png" height="80" alt="Resume Writing and Job Interviewing, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/98277d7e-e29c-4f9a-b40e-06c0a9c55533">Resume Writing and Job Interviewing</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/5ccc1158-3200-4f61-b371-6cca61ca02db"><img src="badges/hplife/sales-forecasting.png" height="80" alt="Sales Forecasting, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/5ccc1158-3200-4f61-b371-6cca61ca02db">Sales Forecasting</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/1afde518-f6fd-4901-8b7a-ba6ac51dc88a"><img src="badges/hplife/selling-online.png" height="80" alt="Selling Online, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/1afde518-f6fd-4901-8b7a-ba6ac51dc88a">Selling Online</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/a640fc63-6b7c-49c1-81ea-b37a51a5260e"><img src="badges/hplife/social-media-marketing.png" height="80" alt="Social Media Marketing, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/a640fc63-6b7c-49c1-81ea-b37a51a5260e">Social Media Marketing</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/9ca54fb4-46aa-4fea-8146-28969b9fd3ba"><img src="badges/hplife/the-art-of-sales.png" height="80" alt="The Art of Sales: Fundamentals of Selling, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/9ca54fb4-46aa-4fea-8146-28969b9fd3ba">The Art of Sales: Fundamentals of Selling</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/f4d680b2-fdb8-470f-a659-9d6d33c2d17a"><img src="badges/hplife/unique-value-proposition.png" height="80" alt="Unique Value Proposition, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/f4d680b2-fdb8-470f-a659-9d6d33c2d17a">Unique Value Proposition</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/e446c941-95e7-4401-89c4-630d87c8a232"><img src="badges/hplife/your-target-audience.png" height="80" alt="Your Target Audience, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/e446c941-95e7-4401-89c4-630d87c8a232">Your Target Audience</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/bbbf90da-3a4d-465f-a3e5-b1093c04ede0"><img src="badges/hplife/agile-project-management.png" height="80" alt="Agile Project Management, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/bbbf90da-3a4d-465f-a3e5-b1093c04ede0">Agile Project Management</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/5dc140de-7545-4f57-8ddd-9ec0c697eb55"><img src="badges/hplife/ai-for-beginners.png" height="80" alt="AI for Beginners, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/5dc140de-7545-4f57-8ddd-9ec0c697eb55">AI for Beginners</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/8f2832d6-c855-4ca0-a81e-be0da14fc13c"><img src="badges/hplife/ai-for-business-professionals.png" height="80" alt="AI for Business Professionals, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/8f2832d6-c855-4ca0-a81e-be0da14fc13c">AI for Business Professionals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/6d187923-2353-4a81-af70-279266adfa1f"><img src="badges/hplife/business-communications.png" height="80" alt="Business Communications, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/6d187923-2353-4a81-af70-279266adfa1f">Business Communications</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/01e90294-a6ee-4423-8927-442d8d5a1d73"><img src="badges/hplife/business-email.png" height="80" alt="Business Email, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/01e90294-a6ee-4423-8927-442d8d5a1d73">Business Email</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/a412b29f-c207-41be-a663-78d1d11eb641"><img src="badges/hplife/critical-thinking-in-the-ai-era.png" height="80" alt="Critical Thinking in the AI Era, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/a412b29f-c207-41be-a663-78d1d11eb641">Critical Thinking in the AI Era</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/b521c222-c140-4ecb-92b0-867e89acc134"><img src="badges/hplife/customer-experience-cx-for-business-success.png" height="80" alt="Customer Experience (CX) for Business Success, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/b521c222-c140-4ecb-92b0-867e89acc134">Customer Experience (CX) for Business Success</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/64c71ba1-7704-4a9b-9fe7-9f428c4fb122"><img src="badges/hplife/data-storytelling-basics.png" height="80" alt="Data Storytelling Basics, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/64c71ba1-7704-4a9b-9fe7-9f428c4fb122">Data Storytelling Basics</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/a9555adf-5a93-45e3-9e65-f26e759c91b2"><img src="badges/hplife/effective-presentations.png" height="80" alt="Effective Presentations, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/a9555adf-5a93-45e3-9e65-f26e759c91b2">Effective Presentations</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/fdd2e4cc-3c6e-4438-9b80-baac30510fef"><img src="badges/hplife/strategic-planning-in-the-ai-age.png" height="80" alt="Strategic Planning in the AI Age, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/fdd2e4cc-3c6e-4438-9b80-baac30510fef">Strategic Planning in the AI Age</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/2e7de8f4-9c8e-4b7f-92f6-3636c5d257c1"><img src="badges/hplife/success-mindset.png" height="80" alt="Success Mindset, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/2e7de8f4-9c8e-4b7f-92f6-3636c5d257c1">Success Mindset</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
+
 ## Anthropic Education
 
 <sub>21 credentials</sub>
@@ -1725,233 +2029,6 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://verify.skilljar.com/c/7qxac325ucpn">Teaching AI Fluency</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-</table>
-
-## HP LIFE
-
-<sub>20 credentials</sub>
-
-<table>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/3b4ec8be-d599-4659-912d-c97457a5d269"><img src="badges/hplife/customer-relationship-management.png" height="80" alt="Customer Relationship Management, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/3b4ec8be-d599-4659-912d-c97457a5d269">Customer Relationship Management</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/d1703a99-edc2-4229-afc1-c1904a040c00"><img src="badges/hplife/effective-business-websites.png" height="80" alt="Effective Business Websites, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/d1703a99-edc2-4229-afc1-c1904a040c00">Effective Business Websites</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/8c75fcc8-0ed7-4865-b74b-2248578551d2"><img src="badges/hplife/marketing-benefits-vs-features.png" height="80" alt="Marketing Benefits vs. Features, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/8c75fcc8-0ed7-4865-b74b-2248578551d2">Marketing Benefits vs. Features</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/386e765a-3652-46d1-93c7-ea265c2b1af1"><img src="badges/hplife/professional-networking-for-career-growth.png" height="80" alt="Professional Networking for Career Growth, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/386e765a-3652-46d1-93c7-ea265c2b1af1">Professional Networking for Career Growth</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/98277d7e-e29c-4f9a-b40e-06c0a9c55533"><img src="badges/hplife/resume-writing-and-job-interviewing.png" height="80" alt="Resume Writing and Job Interviewing, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/98277d7e-e29c-4f9a-b40e-06c0a9c55533">Resume Writing and Job Interviewing</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/1afde518-f6fd-4901-8b7a-ba6ac51dc88a"><img src="badges/hplife/selling-online.png" height="80" alt="Selling Online, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/1afde518-f6fd-4901-8b7a-ba6ac51dc88a">Selling Online</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/a640fc63-6b7c-49c1-81ea-b37a51a5260e"><img src="badges/hplife/social-media-marketing.png" height="80" alt="Social Media Marketing, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/a640fc63-6b7c-49c1-81ea-b37a51a5260e">Social Media Marketing</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/9ca54fb4-46aa-4fea-8146-28969b9fd3ba"><img src="badges/hplife/the-art-of-sales.png" height="80" alt="The Art of Sales: Fundamentals of Selling, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/9ca54fb4-46aa-4fea-8146-28969b9fd3ba">The Art of Sales: Fundamentals of Selling</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/e446c941-95e7-4401-89c4-630d87c8a232"><img src="badges/hplife/your-target-audience.png" height="80" alt="Your Target Audience, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/e446c941-95e7-4401-89c4-630d87c8a232">Your Target Audience</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/bbbf90da-3a4d-465f-a3e5-b1093c04ede0"><img src="badges/hplife/agile-project-management.png" height="80" alt="Agile Project Management, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/bbbf90da-3a4d-465f-a3e5-b1093c04ede0">Agile Project Management</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/5dc140de-7545-4f57-8ddd-9ec0c697eb55"><img src="badges/hplife/ai-for-beginners.png" height="80" alt="AI for Beginners, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/5dc140de-7545-4f57-8ddd-9ec0c697eb55">AI for Beginners</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/8f2832d6-c855-4ca0-a81e-be0da14fc13c"><img src="badges/hplife/ai-for-business-professionals.png" height="80" alt="AI for Business Professionals, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/8f2832d6-c855-4ca0-a81e-be0da14fc13c">AI for Business Professionals</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/6d187923-2353-4a81-af70-279266adfa1f"><img src="badges/hplife/business-communications.png" height="80" alt="Business Communications, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/6d187923-2353-4a81-af70-279266adfa1f">Business Communications</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/01e90294-a6ee-4423-8927-442d8d5a1d73"><img src="badges/hplife/business-email.png" height="80" alt="Business Email, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/01e90294-a6ee-4423-8927-442d8d5a1d73">Business Email</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/a412b29f-c207-41be-a663-78d1d11eb641"><img src="badges/hplife/critical-thinking-in-the-ai-era.png" height="80" alt="Critical Thinking in the AI Era, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/a412b29f-c207-41be-a663-78d1d11eb641">Critical Thinking in the AI Era</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/b521c222-c140-4ecb-92b0-867e89acc134"><img src="badges/hplife/customer-experience-cx-for-business-success.png" height="80" alt="Customer Experience (CX) for Business Success, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/b521c222-c140-4ecb-92b0-867e89acc134">Customer Experience (CX) for Business Success</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/64c71ba1-7704-4a9b-9fe7-9f428c4fb122"><img src="badges/hplife/data-storytelling-basics.png" height="80" alt="Data Storytelling Basics, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/64c71ba1-7704-4a9b-9fe7-9f428c4fb122">Data Storytelling Basics</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/a9555adf-5a93-45e3-9e65-f26e759c91b2"><img src="badges/hplife/effective-presentations.png" height="80" alt="Effective Presentations, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/a9555adf-5a93-45e3-9e65-f26e759c91b2">Effective Presentations</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/fdd2e4cc-3c6e-4438-9b80-baac30510fef"><img src="badges/hplife/strategic-planning-in-the-ai-age.png" height="80" alt="Strategic Planning in the AI Age, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/fdd2e4cc-3c6e-4438-9b80-baac30510fef">Strategic Planning in the AI Age</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/2e7de8f4-9c8e-4b7f-92f6-3636c5d257c1"><img src="badges/hplife/success-mindset.png" height="80" alt="Success Mindset, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/2e7de8f4-9c8e-4b7f-92f6-3636c5d257c1">Success Mindset</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -2625,6 +2702,79 @@ Independent AI Consultant
 </tr>
 </table>
 
+## SE Ranking
+
+<sub>6 credentials</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=5d07a8df-69c5-4855-888e-24409af4fd8a"><img src="badges/seo-geo-aeo/seranking-content-seo.png" height="80" alt="Content SEO, SE Ranking certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=5d07a8df-69c5-4855-888e-24409af4fd8a">Content SEO</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=b8d4479a-30fa-475b-817e-4ebfe9e5b639"><img src="badges/seo-geo-aeo/seranking-getting-started.png" height="80" alt="Getting Started with SE Ranking, SE Ranking certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=b8d4479a-30fa-475b-817e-4ebfe9e5b639">Getting Started with SE Ranking</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=81d031a1-c789-4a71-b949-dce2544f0b67"><img src="badges/seo-geo-aeo/seranking-agency-promotion.png" height="80" alt="How to Promote Your Agency to Get Better Clients, SE Ranking certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=81d031a1-c789-4a71-b949-dce2544f0b67">How to Promote Your Agency to Get Better Clients</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=68b5fdf7-06cf-44b4-ad8e-31028b4116e4"><img src="badges/seo-geo-aeo/seranking-certification-exam.png" height="80" alt="SE Ranking Certification Exam, SE Ranking certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=68b5fdf7-06cf-44b4-ad8e-31028b4116e4">SE Ranking Certification Exam</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=7fe3ba87-85db-494a-8505-ad387b510908"><img src="badges/seo-geo-aeo/seranking-seo-basics.png" height="80" alt="SEO Basics, SE Ranking certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=7fe3ba87-85db-494a-8505-ad387b510908">SEO Basics</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=57c602ea-b650-4ab9-8617-d6921956b2dd"><img src="badges/seo-geo-aeo/seranking-reporting.png" height="80" alt="SEO Reporting and Data Visualization, SE Ranking certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=57c602ea-b650-4ab9-8617-d6921956b2dd">SEO Reporting and Data Visualization</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
+
 ## Ultralytics Academy
 
 <sub>6 credentials</sub>
@@ -2691,68 +2841,6 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://academy.ultralytics.com/courses/yolo-in-production/certificate/3e877757-95bc-4178-9ec7-7bf6278f2e60">Ultralytics YOLO in Production</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-</table>
-
-## SE Ranking
-
-<sub>5 credentials</sub>
-
-<table>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=5d07a8df-69c5-4855-888e-24409af4fd8a"><img src="badges/seo-geo-aeo/seranking-content-seo.png" height="80" alt="Content SEO, SE Ranking certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=5d07a8df-69c5-4855-888e-24409af4fd8a">Content SEO</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=b8d4479a-30fa-475b-817e-4ebfe9e5b639"><img src="badges/seo-geo-aeo/seranking-getting-started.png" height="80" alt="Getting Started with SE Ranking, SE Ranking certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=b8d4479a-30fa-475b-817e-4ebfe9e5b639">Getting Started with SE Ranking</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=81d031a1-c789-4a71-b949-dce2544f0b67"><img src="badges/seo-geo-aeo/seranking-agency-promotion.png" height="80" alt="How to Promote Your Agency to Get Better Clients, SE Ranking certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=81d031a1-c789-4a71-b949-dce2544f0b67">How to Promote Your Agency to Get Better Clients</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=7fe3ba87-85db-494a-8505-ad387b510908"><img src="badges/seo-geo-aeo/seranking-seo-basics.png" height="80" alt="SEO Basics, SE Ranking certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=7fe3ba87-85db-494a-8505-ad387b510908">SEO Basics</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=57c602ea-b650-4ab9-8617-d6921956b2dd"><img src="badges/seo-geo-aeo/seranking-reporting.png" height="80" alt="SEO Reporting and Data Visualization, SE Ranking certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=57c602ea-b650-4ab9-8617-d6921956b2dd">SEO Reporting and Data Visualization</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
