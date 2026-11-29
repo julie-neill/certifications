@@ -10,20 +10,533 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="153 credentials" src="https://img.shields.io/badge/credentials-153-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="213 credentials" src="https://img.shields.io/badge/credentials-213-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (27) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#sap-learning">SAP Learning</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#databricks-academy">Databricks Academy</a> (12) · <a href="#the-linux-foundation">The Linux Foundation</a> (10) · <a href="#hp-life">HP LIFE</a> (9) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#se-ranking">SE Ranking</a> (3) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (46) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (35) · <a href="#databricks-academy">Databricks Academy</a> (23) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#hp-life">HP LIFE</a> (17) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#the-linux-foundation">The Linux Foundation</a> (11) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#se-ranking">SE Ranking</a> (4) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
+## SAP Learning
+
+<sub>46 credentials</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xymal-vinyg-fylal-cuvok-kudim"><img src="badges/sap/administering-joule-work-mobile-app.png" height="80" alt="Administering Joule Work Mobile App, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xymal-vinyg-fylal-cuvok-kudim">Administering Joule Work Mobile App</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xetun-gymel-kuvok-dinup-rohud"><img src="badges/sap/ai-powered-data-modeling-with-sap-hana-cloud.png" height="80" alt="AI-Powered Data Modeling with SAP HANA Cloud, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xetun-gymel-kuvok-dinup-rohud">AI-Powered Data Modeling with SAP HANA Cloud</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xavog-sykev-binom-lipot-bokyp"><img src="badges/sap/applying-ai-powered-visualizations-and-augmented-analytics-to-business-data-in-sap-analytics-cloud.png" height="80" alt="Applying AI-powered Visualizations and Augmented Analytics to Business Data in SAP Analytics Cloud, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xavog-sykev-binom-lipot-bokyp">Applying AI-powered Visualizations and Augmented Analytics to Business Data in SAP Analytics Cloud</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xagan-bubol-vumyn-kosok-copop"><img src="badges/sap/boosting-ai-driven-business-transformation-with-joule-agents.png" height="80" alt="Boosting AI-driven Business Transformation with Joule Agents, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xagan-bubol-vumyn-kosok-copop">Boosting AI-driven Business Transformation with Joule Agents</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xebon-ginak-ferim-busam-ricyl"><img src="badges/sap/building-confidence-in-ai-with-sap.png" height="80" alt="Building Confidence in AI with SAP, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xebon-ginak-ferim-busam-ricyl">Building Confidence in AI with SAP</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xefav-sapyd-varif-hisup-lokac"><img src="badges/sap/building-finance-ai-agents-with-joule-studio.png" height="80" alt="Building Finance AI Agents with Joule Studio, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xefav-sapyd-varif-hisup-lokac">Building Finance AI Agents with Joule Studio</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xynap-laded-sohit-lehiv-badub"><img src="badges/sap/demonstrating-sap-joule-in-finance.png" height="80" alt="Demonstrating SAP Joule in Finance, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xynap-laded-sohit-lehiv-badub">Demonstrating SAP Joule in Finance</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xusac-negal-pytif-nybyd-vobam"><img src="badges/sap/discovering-autonomous-cx.png" height="80" alt="Discovering Autonomous CX, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xusac-negal-pytif-nybyd-vobam">Discovering Autonomous CX</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xymap-tafom-buged-parag-tulug"><img src="badges/sap/discovering-autonomous-finance.png" height="80" alt="Discovering Autonomous Finance, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xymap-tafom-buged-parag-tulug">Discovering Autonomous Finance</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xaguc-pahom-gilar-cemer-gocup"><img src="badges/sap/discovering-autonomous-hcm.png" height="80" alt="Discovering Autonomous HCM, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xaguc-pahom-gilar-cemer-gocup">Discovering Autonomous HCM</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xuvib-lirud-hufic-voheb-havah"><img src="badges/sap/discovering-autonomous-spend.png" height="80" alt="Discovering Autonomous Spend, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xuvib-lirud-hufic-voheb-havah">Discovering Autonomous Spend</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xepam-denuv-vohup-davov-hohep"><img src="badges/sap/discovering-autonomous-supply-chain-management.png" height="80" alt="Discovering Autonomous Supply Chain Management, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xepam-denuv-vohup-davov-hohep">Discovering Autonomous Supply Chain Management</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xanus-nytut-pokol-bodet-sahib"><img src="badges/sap/discovering-high-value-opportunities-for-agentic-ai.png" height="80" alt="Discovering High-Value Opportunities for Agentic AI, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xanus-nytut-pokol-bodet-sahib">Discovering High-Value Opportunities for Agentic AI</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xesab-gypis-movyk-cepis-tybaf"><img src="badges/sap/discovering-sap-business-ai-capabilities-for-sap-ewm.png" height="80" alt="Discovering SAP Business AI Capabilities for SAP EWM, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xesab-gypis-movyk-cepis-tybaf">Discovering SAP Business AI Capabilities for SAP EWM</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xyfig-telem-pevot-baheg-satur"><img src="badges/sap/discovering-the-autonomous-enterprise.png" height="80" alt="Discovering the Autonomous Enterprise, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xyfig-telem-pevot-baheg-satur">Discovering the Autonomous Enterprise</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xakyf-nyhuh-livan-likir-ryson"><img src="badges/sap/experiencing-sap-ai.png" height="80" alt="Experiencing SAP AI, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xakyf-nyhuh-livan-likir-ryson">Experiencing SAP AI</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xoheg-sidad-fyrel-mygih-nifuk"><img src="badges/sap/exploring-ai-capabilities-in-sap-leanix.png" height="80" alt="Exploring AI Capabilities in SAP LeanIX, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xoheg-sidad-fyrel-mygih-nifuk">Exploring AI Capabilities in SAP LeanIX</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xyvuk-dumar-pukas-cykic-hitul"><img src="badges/sap/exploring-autonomous-finance.png" height="80" alt="Exploring Autonomous Finance, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xyvuk-dumar-pukas-cykic-hitul">Exploring Autonomous Finance</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xekum-pisyg-cetip-gehyg-suman"><img src="badges/sap/exploring-sap-business-ai-platform-architecture.png" height="80" alt="Exploring SAP Business AI Platform Architecture, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xekum-pisyg-cetip-gehyg-suman">Exploring SAP Business AI Platform Architecture</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xitut-sufyp-meryc-vukuv-gyguh"><img src="badges/sap/get-coding-with-snap-building-up-to-ai.png" height="80" alt="Get Coding with Snap! - Building Up to AI, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xitut-sufyp-meryc-vukuv-gyguh">Get Coding with Snap! - Building Up to AI</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xuced-guhep-kobor-rehem-nuvyf"><img src="badges/sap/infusing-sap-business-ai-into-finance-processes.png" height="80" alt="Infusing SAP Business AI into Finance Processes, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xuced-guhep-kobor-rehem-nuvyf">Infusing SAP Business AI into Finance Processes</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xigor-vafaf-bybes-gelac-gicok"><img src="badges/sap/introducing-sap-business-ai-platform.png" height="80" alt="Introducing SAP Business AI Platform, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xigor-vafaf-bybes-gelac-gicok">Introducing SAP Business AI Platform</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xeceg-polas-hitom-socep-vadoc"><img src="badges/sap/leveraging-artificial-intelligence-in-sourcing-and-procurement.png" height="80" alt="Leveraging Artificial Intelligence in Sourcing and Procurement, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xeceg-polas-hitom-socep-vadoc">Leveraging Artificial Intelligence in Sourcing and Procurement</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xetuv-lugok-gonec-vusyc-tyhec"><img src="badges/sap/mastering-customer-conversations-about-the-case-management-assistant.png" height="80" alt="Mastering Customer Conversations about the Case Management Assistant, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xetuv-lugok-gonec-vusyc-tyhec">Mastering Customer Conversations about the Case Management Assistant</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xonuk-syfun-venap-ruhim-vikuk"><img src="badges/sap/mastering-customer-conversations-about-the-contingent-workforce-assistant.png" height="80" alt="Mastering Customer Conversations about the Contingent Workforce Assistant, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xonuk-syfun-venap-ruhim-vikuk">Mastering Customer Conversations about the Contingent Workforce Assistant</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xuruv-lagum-puvor-pinyv-bykef"><img src="badges/sap/mastering-customer-conversations-about-the-deal-qualification-assistant.png" height="80" alt="Mastering Customer Conversations about the Deal Qualification Assistant, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xuruv-lagum-puvor-pinyv-bykef">Mastering Customer Conversations about the Deal Qualification Assistant</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xudec-picob-lifum-vedyl-pehef"><img src="badges/sap/mastering-customer-conversations-about-the-sap-fieldglass-services-procurement-assistant.png" height="80" alt="Mastering Customer Conversations about the SAP Fieldglass Services Procurement Assistant, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xudec-picob-lifum-vedyl-pehef">Mastering Customer Conversations about the SAP Fieldglass Services Procurement Assistant</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xuken-kihuh-mavok-kepop-batyf"><img src="badges/sap/migrating-sap-business-ai-platform-applications-from-neo-environment-to-cloud-foundry-environment.png" height="80" alt="Migrating SAP Business AI Platform Applications from Neo environment to Cloud Foundry environment, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xuken-kihuh-mavok-kepop-batyf">Migrating SAP Business AI Platform Applications from Neo environment to Cloud Foundry environment</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xaram-kigan-rovom-mutys-ribyl"><img src="badges/sap/outlining-use-cases-for-sap-joule-for-consultants-in-finance.png" height="80" alt="Outlining Use Cases for SAP Joule for Consultants in Finance, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xaram-kigan-rovom-mutys-ribyl">Outlining Use Cases for SAP Joule for Consultants in Finance</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xulet-symot-dupal-rusyb-conil"><img src="badges/sap/positioning-autonomous-marketing-and-engagement.png" height="80" alt="Positioning Autonomous Marketing and Engagement, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xulet-symot-dupal-rusyb-conil">Positioning Autonomous Marketing and Engagement</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xemeb-gehum-ludut-nihen-kytal"><img src="badges/sap/positioning-autonomous-sales-and-revenue.png" height="80" alt="Positioning Autonomous Sales and Revenue, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xemeb-gehum-ludut-nihen-kytal">Positioning Autonomous Sales and Revenue</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xymok-safyr-bavyb-gatak-gigib"><img src="badges/sap/positioning-autonomous-unified-commerce.png" height="80" alt="Positioning Autonomous Unified Commerce, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xymok-safyr-bavyb-gatak-gigib">Positioning Autonomous Unified Commerce</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xybog-befur-gecyf-codah-mihir"><img src="badges/sap/putting-ai-ethics-into-practice-at-sap.png" height="80" alt="Putting AI Ethics into Practice at SAP, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xybog-befur-gecyf-codah-mihir">Putting AI Ethics into Practice at SAP</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xivyt-nidyn-sever-tomir-mylec"><img src="badges/sap/reviewing-the-use-of-sap-joule-agents-in-finance.png" height="80" alt="Reviewing the Use of SAP Joule Agents in Finance, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xivyt-nidyn-sever-tomir-mylec">Reviewing the Use of SAP Joule Agents in Finance</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xyvip-kimyh-safok-retot-goroc"><img src="badges/sap/using-joule-work.png" height="80" alt="Using Joule Work, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xyvip-kimyh-safok-retot-goroc">Using Joule Work</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xonyl-guhol-bocev-losep-padim"><img src="badges/sap/designing-agentic-systems-with-a-human-centered-approach.png" height="80" alt="Designing Agentic Systems with a Human-Centered Approach, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xonyl-guhol-bocev-losep-padim">Designing Agentic Systems with a Human-Centered Approach</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xitul-posam-talud-cyfak-byhoc"><img src="badges/sap/discovering-agentic-ai.png" height="80" alt="Discovering Agentic AI, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xitul-posam-talud-cyfak-byhoc">Discovering Agentic AI</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xekus-hogel-pekeg-sikap-pydof"><img src="badges/sap/discovering-joule-with-sap-concur-solutions.png" height="80" alt="Discovering Joule with SAP Concur Solutions, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xekus-hogel-pekeg-sikap-pydof">Discovering Joule with SAP Concur Solutions</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xytyb-rudot-gepap-hypih-fuguk"><img src="badges/sap/driving-agentic-enterprise-architecture-leveraging-the-sap-leanix-mcp-server.png" height="80" alt="Driving Agentic Enterprise Architecture Leveraging the SAP LeanIX MCP Server, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xytyb-rudot-gepap-hypih-fuguk">Driving Agentic Enterprise Architecture Leveraging the SAP LeanIX MCP Server</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xylup-fevyh-hulec-ripym-tydir"><img src="badges/sap/enabling-ai-based-personalized-product-recommendation-with-intelligent-selling-services.png" height="80" alt="Enabling AI-Based Personalized Product Recommendation with Intelligent Selling Services, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xylup-fevyh-hulec-ripym-tydir">Enabling AI-Based Personalized Product Recommendation with Intelligent Selling Services</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xefob-ryvob-deneh-sinah-tadas"><img src="badges/sap/getting-started-with-joule-for-business-users.png" height="80" alt="Getting Started with Joule for Business Users, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xefob-ryvob-deneh-sinah-tadas">Getting Started with Joule for Business Users</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xuron-bupal-suguh-gafyr-merob"><img src="badges/sap/getting-started-with-joule-studio-classic-edition.png" height="80" alt="Getting Started with Joule Studio, classic edition, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xuron-bupal-suguh-gafyr-merob">Getting Started with Joule Studio, classic edition</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xobyn-dipun-silif-bocak-lihac"><img src="badges/sap/governing-ai-with-sap-leanix.png" height="80" alt="Governing AI with SAP LeanIX, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xobyn-dipun-silif-bocak-lihac">Governing AI with SAP LeanIX</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xufep-gibac-vufuh-fovin-lelok"><img src="badges/sap/introducing-joule.png" height="80" alt="Introducing Joule, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xufep-gibac-vufuh-fovin-lelok">Introducing Joule</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xobop-cobiv-syrul-rytib-vopor"><img src="badges/sap/introducing-joule-studio.png" height="80" alt="Introducing Joule Studio, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xobop-cobiv-syrul-rytib-vopor">Introducing Joule Studio</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://badger.learning.sap.com/verify/xegop-rafiv-kahup-pyric-depan"><img src="badges/sap/introducing-sap-business-ai-for-sap-customer-experience.png" height="80" alt="Introducing SAP Business AI for SAP Customer Experience, SAP Learning certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://badger.learning.sap.com/verify/xegop-rafiv-kahup-pyric-depan">Introducing SAP Business AI for SAP Customer Experience</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
+
 ## Neo4j GraphAcademy
 
-<sub>27 credentials</sub>
+<sub>35 credentials</sub>
 
 <table>
 <tr>
@@ -61,6 +574,83 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/b9b6ef92-5c07-4f39-9bb8-5a0e383ff7e4/"><img src="badges/neo4j/workshop-hands-on-genai.png" height="80" alt="Hands-on GenAI Workshop, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/b9b6ef92-5c07-4f39-9bb8-5a0e383ff7e4/">Hands-on GenAI Workshop</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/5b132678-563d-4b93-9855-c7aea6f19a9f/"><img src="badges/neo4j/workshop-agent-memory.png" height="80" alt="Neo4j Agent Memory Workshop, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/5b132678-563d-4b93-9855-c7aea6f19a9f/">Neo4j Agent Memory Workshop</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/3f69d9d6-d809-4cd4-b151-3f3b64c7df54"><img src="badges/neo4j/neo4j-fundamentals.png" height="80" alt="Neo4j Fundamentals, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/3f69d9d6-d809-4cd4-b151-3f3b64c7df54">Neo4j Fundamentals</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/bfd6f34b-c285-47fe-b86b-2a1b16df2eab"><img src="badges/neo4j/workshop-optimization.png" height="80" alt="Neo4j Management, Optimization, and Refactoring Workshop, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/bfd6f34b-c285-47fe-b86b-2a1b16df2eab">Neo4j Management, Optimization, and Refactoring Workshop</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/4bc0188e-16a8-487f-87e0-08d81a0cb99e"><img src="badges/neo4j/virtual-graph-databricks.png" height="80" alt="Neo4j Virtual Graph with Databricks, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/4bc0188e-16a8-487f-87e0-08d81a0cb99e">Neo4j Virtual Graph with Databricks</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/419c87e4-b42b-4038-b62d-195dc3591885"><img src="badges/neo4j/virtual-graph-snowflake.png" height="80" alt="Neo4j Virtual Graph with Snowflake, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/419c87e4-b42b-4038-b62d-195dc3591885">Neo4j Virtual Graph with Snowflake</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/a83a4ae7-4fed-48ac-864c-49e71d46a4dc"><img src="badges/neo4j/gds-shortest-paths.png" height="80" alt="Path Finding with GDS, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/a83a4ae7-4fed-48ac-864c-49e71d46a4dc">Path Finding with GDS</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
 <a href="https://graphacademy.neo4j.com/c/14b0ddc8-2fdb-4be3-878e-93bc1a95d516"><img src="badges/neo4j/administration-role-based-access.png" height="80" alt="Role-Based Access Control in Neo4j, Neo4j GraphAcademy certificate"></a>
 </td>
 <td valign="middle">
@@ -87,6 +677,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://graphacademy.neo4j.com/c/63a3f768-cdae-41c2-a593-abe20f59c3ca">Using Neo4j with .NET</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/182898c6-e24b-4ca6-8af2-f7cb7e8793d1"><img src="badges/neo4j/pt-br-workshop-optimization.png" height="80" alt="Workshop de Gerenciamento, Otimização e Refatoração do Neo4j, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/182898c6-e24b-4ca6-8af2-f7cb7e8793d1">Workshop de Gerenciamento, Otimização e Refatoração do Neo4j</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -325,6 +926,266 @@ Independent AI Consultant
 </tr>
 </table>
 
+## Databricks Academy
+
+<sub>23 credentials</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/7888f6fe-5e00-4ac3-a124-d6eb1a97732e"><img src="badges/databricks/aws-databricks-platform-architect-badge.png" height="80" alt="AWS Databricks Platform Architect, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/7888f6fe-5e00-4ac3-a124-d6eb1a97732e">AWS Databricks Platform Architect</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/02236645-30fc-4970-9439-151f1b102064"><img src="badges/databricks/advanced-machine-learning-operations.png" height="80" alt="Advanced Machine Learning Operations, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/02236645-30fc-4970-9439-151f1b102064">Advanced Machine Learning Operations</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/daee29e5-d39f-4a5b-a6f4-f7c6a43b3a68"><img src="badges/databricks/agent-evaluation-databricks-badge.png" height="80" alt="Agent Evaluation on Databricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/daee29e5-d39f-4a5b-a6f4-f7c6a43b3a68">Agent Evaluation on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88"><img src="badges/databricks/ai-agent-fundamentals-accreditation-badge.png" height="80" alt="AI Agent Fundamentals Accreditation, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88">AI Agent Fundamentals Accreditation</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/6d0d7540-06de-432f-8dd5-0aa59e03e9a2"><img src="badges/databricks/aibi-data-analysts.png" height="80" alt="AI/BI for Data Analysts, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/6d0d7540-06de-432f-8dd5-0aa59e03e9a2">AI/BI for Data Analysts</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/dd668fcd-5c6d-4db0-814b-ce1545c85b0e"><img src="badges/databricks/building-agentic-applications-badge.png" height="80" alt="Building Agentic Applications on Databricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/dd668fcd-5c6d-4db0-814b-ce1545c85b0e">Building Agentic Applications on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/8b42bbb1-8b07-4035-9583-39d61f7137b0"><img src="badges/databricks/building-rag-agents-badge.png" height="80" alt="Building RAG Agents with Agent Bricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/8b42bbb1-8b07-4035-9583-39d61f7137b0">Building RAG Agents with Agent Bricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/aef62eae-b7c5-4ecf-b190-697255d2dfb0"><img src="badges/databricks/building-reliable-conversational-agents-badge.png" height="80" alt="Building Reliable Conversational Agents with Genie, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/aef62eae-b7c5-4ecf-b190-697255d2dfb0">Building Reliable Conversational Agents with Genie</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/726bec81-3120-419b-b9b7-2db082632ded"><img src="badges/databricks/data-modeling-strategies.png" height="80" alt="Data Modeling Strategies, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/726bec81-3120-419b-b9b7-2db082632ded">Data Modeling Strategies</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/3ace08d6-032c-47ec-95fd-9c0bb6198bf6"><img src="badges/databricks/data-preparation-machine-learning.png" height="80" alt="Data Preparation for Machine Learning, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/3ace08d6-032c-47ec-95fd-9c0bb6198bf6">Data Preparation for Machine Learning</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/12b09589-f8eb-4bdc-a2b7-759487e62f47"><img src="badges/databricks/ai-security-fundamentals.png" height="80" alt="Databricks AI Security Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/12b09589-f8eb-4bdc-a2b7-759487e62f47">Databricks AI Security Fundamentals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018"><img src="badges/databricks/databricks-fundamentals-badge.png" height="80" alt="Databricks Fundamentals Accreditation, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018">Databricks Fundamentals Accreditation</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/8cd01db1-0212-4aef-b3e0-84ebb9b07236"><img src="badges/databricks/deploying-monitoring-agent-applications-badge.png" height="80" alt="Deploying and Monitoring Agent Applications on Databricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/8cd01db1-0212-4aef-b3e0-84ebb9b07236">Deploying and Monitoring Agent Applications on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb"><img src="badges/databricks/generative-ai-fundamentals-badge.png" height="80" alt="Generative AI Fundamentals Accreditation, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb">Generative AI Fundamentals Accreditation</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/ef2decda-68ca-4d11-af2e-473be183c20d"><img src="badges/databricks/get-started-ai-agents-badge-badge.png" height="80" alt="Get Started with AI Agents on Databricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/ef2decda-68ca-4d11-af2e-473be183c20d">Get Started with AI Agents on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/f45e0c83-064d-492e-9247-677731d83af5"><img src="badges/databricks/get-started-generative-ai.png" height="80" alt="Get Started with Databricks for Generative AI, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/f45e0c83-064d-492e-9247-677731d83af5">Get Started with Databricks for Generative AI</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/cf2f5bbc-843e-4e33-b88b-ae4ebbf4bd90"><img src="badges/databricks/get-started-machine-learning.png" height="80" alt="Get Started with Databricks for Machine Learning, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/cf2f5bbc-843e-4e33-b88b-ae4ebbf4bd90">Get Started with Databricks for Machine Learning</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/e5bcb2f5-b684-4010-bbf0-400dbfa066ec"><img src="badges/databricks/introduction-python.png" height="80" alt="Introduction to Python for Data Science and Data Engineering, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/e5bcb2f5-b684-4010-bbf0-400dbfa066ec">Introduction to Python for Data Science and Data Engineering</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/ac3ff2bc-5cd1-446b-ba09-60ccc8843b2e"><img src="badges/databricks/machine-learning-at-scale.png" height="80" alt="Machine Learning at Scale, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/ac3ff2bc-5cd1-446b-ba09-60ccc8843b2e">Machine Learning at Scale</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/22301331-f4a7-4c3c-bbec-124f39905062"><img src="badges/databricks/machine-learning-model-deployment.png" height="80" alt="Machine Learning Model Deployment, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/22301331-f4a7-4c3c-bbec-124f39905062">Machine Learning Model Deployment</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/89e02cec-22ed-48b2-ac41-65856b2bc63b"><img src="badges/databricks/machine-learning-model-development.png" height="80" alt="Machine Learning Model Development, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/89e02cec-22ed-48b2-ac41-65856b2bc63b">Machine Learning Model Development</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/afda698f-19cf-4bf1-a7d8-deaec93fd86b"><img src="badges/databricks/machine-learning-operations.png" height="80" alt="Machine Learning Operations, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/afda698f-19cf-4bf1-a7d8-deaec93fd86b">Machine Learning Operations</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/94ca6066-9338-4149-9c20-fe9e823f47ee"><img src="badges/databricks/stream-processing-spark.png" height="80" alt="Stream Processing and Analysis with Apache Spark™, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/94ca6066-9338-4149-9c20-fe9e823f47ee">Stream Processing and Analysis with Apache Spark™</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
+
 ## Anthropic Education
 
 <sub>21 credentials</sub>
@@ -556,6 +1417,200 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://verify.skilljar.com/c/7qxac325ucpn">Teaching AI Fluency</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
+
+## HP LIFE
+
+<sub>17 credentials</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/3b4ec8be-d599-4659-912d-c97457a5d269"><img src="badges/hplife/customer-relationship-management.png" height="80" alt="Customer Relationship Management, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/3b4ec8be-d599-4659-912d-c97457a5d269">Customer Relationship Management</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/d1703a99-edc2-4229-afc1-c1904a040c00"><img src="badges/hplife/effective-business-websites.png" height="80" alt="Effective Business Websites, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/d1703a99-edc2-4229-afc1-c1904a040c00">Effective Business Websites</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/8c75fcc8-0ed7-4865-b74b-2248578551d2"><img src="badges/hplife/marketing-benefits-vs-features.png" height="80" alt="Marketing Benefits vs. Features, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/8c75fcc8-0ed7-4865-b74b-2248578551d2">Marketing Benefits vs. Features</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/386e765a-3652-46d1-93c7-ea265c2b1af1"><img src="badges/hplife/professional-networking-for-career-growth.png" height="80" alt="Professional Networking for Career Growth, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/386e765a-3652-46d1-93c7-ea265c2b1af1">Professional Networking for Career Growth</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/98277d7e-e29c-4f9a-b40e-06c0a9c55533"><img src="badges/hplife/resume-writing-and-job-interviewing.png" height="80" alt="Resume Writing and Job Interviewing, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/98277d7e-e29c-4f9a-b40e-06c0a9c55533">Resume Writing and Job Interviewing</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/1afde518-f6fd-4901-8b7a-ba6ac51dc88a"><img src="badges/hplife/selling-online.png" height="80" alt="Selling Online, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/1afde518-f6fd-4901-8b7a-ba6ac51dc88a">Selling Online</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/a640fc63-6b7c-49c1-81ea-b37a51a5260e"><img src="badges/hplife/social-media-marketing.png" height="80" alt="Social Media Marketing, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/a640fc63-6b7c-49c1-81ea-b37a51a5260e">Social Media Marketing</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/9ca54fb4-46aa-4fea-8146-28969b9fd3ba"><img src="badges/hplife/the-art-of-sales.png" height="80" alt="The Art of Sales: Fundamentals of Selling, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/9ca54fb4-46aa-4fea-8146-28969b9fd3ba">The Art of Sales: Fundamentals of Selling</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/5dc140de-7545-4f57-8ddd-9ec0c697eb55"><img src="badges/hplife/ai-for-beginners.png" height="80" alt="AI for Beginners, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/5dc140de-7545-4f57-8ddd-9ec0c697eb55">AI for Beginners</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/8f2832d6-c855-4ca0-a81e-be0da14fc13c"><img src="badges/hplife/ai-for-business-professionals.png" height="80" alt="AI for Business Professionals, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/8f2832d6-c855-4ca0-a81e-be0da14fc13c">AI for Business Professionals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/6d187923-2353-4a81-af70-279266adfa1f"><img src="badges/hplife/business-communications.png" height="80" alt="Business Communications, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/6d187923-2353-4a81-af70-279266adfa1f">Business Communications</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/01e90294-a6ee-4423-8927-442d8d5a1d73"><img src="badges/hplife/business-email.png" height="80" alt="Business Email, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/01e90294-a6ee-4423-8927-442d8d5a1d73">Business Email</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/a412b29f-c207-41be-a663-78d1d11eb641"><img src="badges/hplife/critical-thinking-in-the-ai-era.png" height="80" alt="Critical Thinking in the AI Era, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/a412b29f-c207-41be-a663-78d1d11eb641">Critical Thinking in the AI Era</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/64c71ba1-7704-4a9b-9fe7-9f428c4fb122"><img src="badges/hplife/data-storytelling-basics.png" height="80" alt="Data Storytelling Basics, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/64c71ba1-7704-4a9b-9fe7-9f428c4fb122">Data Storytelling Basics</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/a9555adf-5a93-45e3-9e65-f26e759c91b2"><img src="badges/hplife/effective-presentations.png" height="80" alt="Effective Presentations, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/a9555adf-5a93-45e3-9e65-f26e759c91b2">Effective Presentations</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/fdd2e4cc-3c6e-4438-9b80-baac30510fef"><img src="badges/hplife/strategic-planning-in-the-ai-age.png" height="80" alt="Strategic Planning in the AI Age, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/fdd2e4cc-3c6e-4438-9b80-baac30510fef">Strategic Planning in the AI Age</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/2e7de8f4-9c8e-4b7f-92f6-3636c5d257c1"><img src="badges/hplife/success-mindset.png" height="80" alt="Success Mindset, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/2e7de8f4-9c8e-4b7f-92f6-3636c5d257c1">Success Mindset</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -918,178 +1973,6 @@ Independent AI Consultant
 </tr>
 </table>
 
-## SAP Learning
-
-<sub>15 credentials</sub>
-
-<table>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://badger.learning.sap.com/verify/xusac-negal-pytif-nybyd-vobam"><img src="badges/sap/discovering-autonomous-cx.png" height="80" alt="Discovering Autonomous CX, SAP Learning certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://badger.learning.sap.com/verify/xusac-negal-pytif-nybyd-vobam">Discovering Autonomous CX</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://badger.learning.sap.com/verify/xaguc-pahom-gilar-cemer-gocup"><img src="badges/sap/discovering-autonomous-hcm.png" height="80" alt="Discovering Autonomous HCM, SAP Learning certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://badger.learning.sap.com/verify/xaguc-pahom-gilar-cemer-gocup">Discovering Autonomous HCM</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://badger.learning.sap.com/verify/xuvib-lirud-hufic-voheb-havah"><img src="badges/sap/discovering-autonomous-spend.png" height="80" alt="Discovering Autonomous Spend, SAP Learning certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://badger.learning.sap.com/verify/xuvib-lirud-hufic-voheb-havah">Discovering Autonomous Spend</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://badger.learning.sap.com/verify/xyfig-telem-pevot-baheg-satur"><img src="badges/sap/discovering-the-autonomous-enterprise.png" height="80" alt="Discovering the Autonomous Enterprise, SAP Learning certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://badger.learning.sap.com/verify/xyfig-telem-pevot-baheg-satur">Discovering the Autonomous Enterprise</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://badger.learning.sap.com/verify/xonyl-guhol-bocev-losep-padim"><img src="badges/sap/designing-agentic-systems-with-a-human-centered-approach.png" height="80" alt="Designing Agentic Systems with a Human-Centered Approach, SAP Learning certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://badger.learning.sap.com/verify/xonyl-guhol-bocev-losep-padim">Designing Agentic Systems with a Human-Centered Approach</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://badger.learning.sap.com/verify/xitul-posam-talud-cyfak-byhoc"><img src="badges/sap/discovering-agentic-ai.png" height="80" alt="Discovering Agentic AI, SAP Learning certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://badger.learning.sap.com/verify/xitul-posam-talud-cyfak-byhoc">Discovering Agentic AI</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://badger.learning.sap.com/verify/xekus-hogel-pekeg-sikap-pydof"><img src="badges/sap/discovering-joule-with-sap-concur-solutions.png" height="80" alt="Discovering Joule with SAP Concur Solutions, SAP Learning certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://badger.learning.sap.com/verify/xekus-hogel-pekeg-sikap-pydof">Discovering Joule with SAP Concur Solutions</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://badger.learning.sap.com/verify/xytyb-rudot-gepap-hypih-fuguk"><img src="badges/sap/driving-agentic-enterprise-architecture-leveraging-the-sap-leanix-mcp-server.png" height="80" alt="Driving Agentic Enterprise Architecture Leveraging the SAP LeanIX MCP Server, SAP Learning certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://badger.learning.sap.com/verify/xytyb-rudot-gepap-hypih-fuguk">Driving Agentic Enterprise Architecture Leveraging the SAP LeanIX MCP Server</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://badger.learning.sap.com/verify/xylup-fevyh-hulec-ripym-tydir"><img src="badges/sap/enabling-ai-based-personalized-product-recommendation-with-intelligent-selling-services.png" height="80" alt="Enabling AI-Based Personalized Product Recommendation with Intelligent Selling Services, SAP Learning certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://badger.learning.sap.com/verify/xylup-fevyh-hulec-ripym-tydir">Enabling AI-Based Personalized Product Recommendation with Intelligent Selling Services</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://badger.learning.sap.com/verify/xefob-ryvob-deneh-sinah-tadas"><img src="badges/sap/getting-started-with-joule-for-business-users.png" height="80" alt="Getting Started with Joule for Business Users, SAP Learning certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://badger.learning.sap.com/verify/xefob-ryvob-deneh-sinah-tadas">Getting Started with Joule for Business Users</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://badger.learning.sap.com/verify/xuron-bupal-suguh-gafyr-merob"><img src="badges/sap/getting-started-with-joule-studio-classic-edition.png" height="80" alt="Getting Started with Joule Studio, classic edition, SAP Learning certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://badger.learning.sap.com/verify/xuron-bupal-suguh-gafyr-merob">Getting Started with Joule Studio, classic edition</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://badger.learning.sap.com/verify/xobyn-dipun-silif-bocak-lihac"><img src="badges/sap/governing-ai-with-sap-leanix.png" height="80" alt="Governing AI with SAP LeanIX, SAP Learning certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://badger.learning.sap.com/verify/xobyn-dipun-silif-bocak-lihac">Governing AI with SAP LeanIX</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://badger.learning.sap.com/verify/xufep-gibac-vufuh-fovin-lelok"><img src="badges/sap/introducing-joule.png" height="80" alt="Introducing Joule, SAP Learning certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://badger.learning.sap.com/verify/xufep-gibac-vufuh-fovin-lelok">Introducing Joule</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://badger.learning.sap.com/verify/xobop-cobiv-syrul-rytib-vopor"><img src="badges/sap/introducing-joule-studio.png" height="80" alt="Introducing Joule Studio, SAP Learning certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://badger.learning.sap.com/verify/xobop-cobiv-syrul-rytib-vopor">Introducing Joule Studio</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://badger.learning.sap.com/verify/xegop-rafiv-kahup-pyric-depan"><img src="badges/sap/introducing-sap-business-ai-for-sap-customer-experience.png" height="80" alt="Introducing SAP Business AI for SAP Customer Experience, SAP Learning certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://badger.learning.sap.com/verify/xegop-rafiv-kahup-pyric-depan">Introducing SAP Business AI for SAP Customer Experience</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-</table>
-
 ## OpenAI Academy
 
 <sub>14 credentials</sub>
@@ -1251,148 +2134,9 @@ Independent AI Consultant
 </tr>
 </table>
 
-## Databricks Academy
-
-<sub>12 credentials</sub>
-
-<table>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/02236645-30fc-4970-9439-151f1b102064"><img src="badges/databricks/advanced-machine-learning-operations.png" height="80" alt="Advanced Machine Learning Operations, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/02236645-30fc-4970-9439-151f1b102064">Advanced Machine Learning Operations</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/daee29e5-d39f-4a5b-a6f4-f7c6a43b3a68"><img src="badges/databricks/agent-evaluation-databricks-badge.png" height="80" alt="Agent Evaluation on Databricks, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/daee29e5-d39f-4a5b-a6f4-f7c6a43b3a68">Agent Evaluation on Databricks</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88"><img src="badges/databricks/ai-agent-fundamentals-accreditation-badge.png" height="80" alt="AI Agent Fundamentals Accreditation, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88">AI Agent Fundamentals Accreditation</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/6d0d7540-06de-432f-8dd5-0aa59e03e9a2"><img src="badges/databricks/aibi-data-analysts.png" height="80" alt="AI/BI for Data Analysts, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/6d0d7540-06de-432f-8dd5-0aa59e03e9a2">AI/BI for Data Analysts</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/dd668fcd-5c6d-4db0-814b-ce1545c85b0e"><img src="badges/databricks/building-agentic-applications-badge.png" height="80" alt="Building Agentic Applications on Databricks, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/dd668fcd-5c6d-4db0-814b-ce1545c85b0e">Building Agentic Applications on Databricks</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/726bec81-3120-419b-b9b7-2db082632ded"><img src="badges/databricks/data-modeling-strategies.png" height="80" alt="Data Modeling Strategies, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/726bec81-3120-419b-b9b7-2db082632ded">Data Modeling Strategies</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/12b09589-f8eb-4bdc-a2b7-759487e62f47"><img src="badges/databricks/ai-security-fundamentals.png" height="80" alt="Databricks AI Security Fundamentals, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/12b09589-f8eb-4bdc-a2b7-759487e62f47">Databricks AI Security Fundamentals</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018"><img src="badges/databricks/databricks-fundamentals-badge.png" height="80" alt="Databricks Fundamentals Accreditation, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018">Databricks Fundamentals Accreditation</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb"><img src="badges/databricks/generative-ai-fundamentals-badge.png" height="80" alt="Generative AI Fundamentals Accreditation, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb">Generative AI Fundamentals Accreditation</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/ef2decda-68ca-4d11-af2e-473be183c20d"><img src="badges/databricks/get-started-ai-agents-badge-badge.png" height="80" alt="Get Started with AI Agents on Databricks, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/ef2decda-68ca-4d11-af2e-473be183c20d">Get Started with AI Agents on Databricks</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/f45e0c83-064d-492e-9247-677731d83af5"><img src="badges/databricks/get-started-generative-ai.png" height="80" alt="Get Started with Databricks for Generative AI, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/f45e0c83-064d-492e-9247-677731d83af5">Get Started with Databricks for Generative AI</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/afda698f-19cf-4bf1-a7d8-deaec93fd86b"><img src="badges/databricks/machine-learning-operations.png" height="80" alt="Machine Learning Operations, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/afda698f-19cf-4bf1-a7d8-deaec93fd86b">Machine Learning Operations</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-</table>
-
 ## The Linux Foundation
 
-<sub>10 credentials</sub>
+<sub>11 credentials</sub>
 
 <table>
 <tr>
@@ -1485,6 +2229,17 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3a1d05d8-570f-427f-b815-0f75a8e0b757-certificate.pdf"><img src="badges/linuxfoundation/lfc191-certificate.png" height="80" alt="Open Source Licensing Basics for Software Developers (LFC191), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3a1d05d8-570f-427f-b815-0f75a8e0b757-certificate.pdf">Open Source Licensing Basics for Software Developers (LFC191)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
 <a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-62130240-cc7b-4606-9cbe-1f3072d26696-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261128T230854Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=a0fd73e12b799aa1c743b5e5c2e5a8296a3fd839a6958e303ee51688fb34777d&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject"><img src="badges/linuxfoundation/lfs116-certificate.png" height="80" alt="PyTorch and Deep Learning for Decision Makers (LFS116), The Linux Foundation certificate"></a>
 </td>
 <td valign="middle">
@@ -1500,112 +2255,6 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-7657e38e-84df-4841-af3b-101b8258b119-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261129T002543Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=5005d94a7952a6323adf1ce2a50ca91519841f8ac6ea8753ba25a0b7371f4c90&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject">ソフトウェア開発者向け オープンソースライセンス基礎 (LFC191-JP)</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-</table>
-
-## HP LIFE
-
-<sub>9 credentials</sub>
-
-<table>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/386e765a-3652-46d1-93c7-ea265c2b1af1"><img src="badges/hplife/professional-networking-for-career-growth.png" height="80" alt="Professional Networking for Career Growth, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/386e765a-3652-46d1-93c7-ea265c2b1af1">Professional Networking for Career Growth</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/98277d7e-e29c-4f9a-b40e-06c0a9c55533"><img src="badges/hplife/resume-writing-and-job-interviewing.png" height="80" alt="Resume Writing and Job Interviewing, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/98277d7e-e29c-4f9a-b40e-06c0a9c55533">Resume Writing and Job Interviewing</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/5dc140de-7545-4f57-8ddd-9ec0c697eb55"><img src="badges/hplife/ai-for-beginners.png" height="80" alt="AI for Beginners, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/5dc140de-7545-4f57-8ddd-9ec0c697eb55">AI for Beginners</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/8f2832d6-c855-4ca0-a81e-be0da14fc13c"><img src="badges/hplife/ai-for-business-professionals.png" height="80" alt="AI for Business Professionals, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/8f2832d6-c855-4ca0-a81e-be0da14fc13c">AI for Business Professionals</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/01e90294-a6ee-4423-8927-442d8d5a1d73"><img src="badges/hplife/business-email.png" height="80" alt="Business Email, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/01e90294-a6ee-4423-8927-442d8d5a1d73">Business Email</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/a412b29f-c207-41be-a663-78d1d11eb641"><img src="badges/hplife/critical-thinking-in-the-ai-era.png" height="80" alt="Critical Thinking in the AI Era, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/a412b29f-c207-41be-a663-78d1d11eb641">Critical Thinking in the AI Era</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/64c71ba1-7704-4a9b-9fe7-9f428c4fb122"><img src="badges/hplife/data-storytelling-basics.png" height="80" alt="Data Storytelling Basics, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/64c71ba1-7704-4a9b-9fe7-9f428c4fb122">Data Storytelling Basics</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/fdd2e4cc-3c6e-4438-9b80-baac30510fef"><img src="badges/hplife/strategic-planning-in-the-ai-age.png" height="80" alt="Strategic Planning in the AI Age, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/fdd2e4cc-3c6e-4438-9b80-baac30510fef">Strategic Planning in the AI Age</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://www.life-global.org/certificate/2e7de8f4-9c8e-4b7f-92f6-3636c5d257c1"><img src="badges/hplife/success-mindset.png" height="80" alt="Success Mindset, HP LIFE certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://www.life-global.org/certificate/2e7de8f4-9c8e-4b7f-92f6-3636c5d257c1">Success Mindset</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -1688,9 +2337,20 @@ Independent AI Consultant
 
 ## SE Ranking
 
-<sub>3 credentials</sub>
+<sub>4 credentials</sub>
 
 <table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=5d07a8df-69c5-4855-888e-24409af4fd8a"><img src="badges/seo-geo-aeo/seranking-content-seo.png" height="80" alt="Content SEO, SE Ranking certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=5d07a8df-69c5-4855-888e-24409af4fd8a">Content SEO</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=b8d4479a-30fa-475b-817e-4ebfe9e5b639"><img src="badges/seo-geo-aeo/seranking-getting-started.png" height="80" alt="Getting Started with SE Ranking, SE Ranking certificate"></a>
