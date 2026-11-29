@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="340 credentials" src="https://img.shields.io/badge/credentials-340-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="336 credentials" src="https://img.shields.io/badge/credentials-336-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#databricks-academy">Databricks Academy</a> (64) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (62) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#the-linux-foundation">The Linux Foundation</a> (28) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (62) · <a href="#databricks-academy">Databricks Academy</a> (60) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#the-linux-foundation">The Linux Foundation</a> (28) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
@@ -743,717 +743,6 @@ Independent AI Consultant
 </tr>
 </table>
 
-## Databricks Academy
-
-<sub>64 credentials</sub>
-
-<table>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/1cbb352b-bd7e-4b6f-8167-027fcdf04329"><img src="badges/databricks/warehouse-badge.png" height="80" alt="Architecting Data Warehouses for Large-Scale Deployments, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/1cbb352b-bd7e-4b6f-8167-027fcdf04329">Architecting Data Warehouses for Large-Scale Deployments</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/7888f6fe-5e00-4ac3-a124-d6eb1a97732e"><img src="badges/databricks/aws-databricks-platform-architect-badge.png" height="80" alt="AWS Databricks Platform Architect, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/7888f6fe-5e00-4ac3-a124-d6eb1a97732e">AWS Databricks Platform Architect</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/65a0b573-5100-4638-8ab2-4f54f5d428a6"><img src="badges/databricks/azure-architect-badge.png" height="80" alt="Azure Databricks Platform Architect, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/65a0b573-5100-4638-8ab2-4f54f5d428a6">Azure Databricks Platform Architect</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/eb6b152f-5af6-4465-aaff-f5dd0727f34f"><img src="badges/databricks/genieapps-badge.png" height="80" alt="Building Databricks Apps with Genie Code and Lakebase, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/eb6b152f-5af6-4465-aaff-f5dd0727f34f">Building Databricks Apps with Genie Code and Lakebase</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/5cc0647f-f825-4cd7-acab-2a73d5ca7fb6"><img src="badges/databricks/sql-etl-badge.png" height="80" alt="Building ETL Pipelines with SQL, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/5cc0647f-f825-4cd7-acab-2a73d5ca7fb6">Building ETL Pipelines with SQL</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/2df332a6-b0e7-41d6-96ee-57561d707929"><img src="badges/databricks/semantic-models-badge.png" height="80" alt="Building Semantic Models in Databricks with UC Metric Views, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/2df332a6-b0e7-41d6-96ee-57561d707929">Building Semantic Models in Databricks with UC Metric Views</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/266fe4c4-ea26-46d1-a8b7-c3e98789152e"><img src="badges/databricks/catalog-management-badge.png" height="80" alt="Catalog Management and Data Organization, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/266fe4c4-ea26-46d1-a8b7-c3e98789152e">Catalog Management and Data Organization</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/bf7d6b1d-85f4-4b75-8e9a-2be60817644f"><img src="badges/databricks/governance-scale-badge.png" height="80" alt="Data Governance at Scale, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/bf7d6b1d-85f4-4b75-8e9a-2be60817644f">Data Governance at Scale</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/f2a069f8-5ab2-4448-a7c6-5ef9f2773c83"><img src="badges/databricks/platform-administration-badge.png" height="80" alt="Databricks Platform Administration, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/f2a069f8-5ab2-4448-a7c6-5ef9f2773c83">Databricks Platform Administration</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/1b2df988-43fc-4028-9bb7-121a1a894d49"><img src="badges/databricks/deploy-workloads-lakeflow-jobs-badge.png" height="80" alt="Deploy Workloads with Lakeflow Jobs, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/1b2df988-43fc-4028-9bb7-121a1a894d49">Deploy Workloads with Lakeflow Jobs</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/acfc99ba-94c5-4789-ba35-8c5795a94c2c"><img src="badges/databricks/devops-essentials-data-engineering-badge.png" height="80" alt="DevOps Essentials for Data Engineering, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/acfc99ba-94c5-4789-ba35-8c5795a94c2c">DevOps Essentials for Data Engineering</a></b><br>
-<sub>Issued 29 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/02236645-30fc-4970-9439-151f1b102064"><img src="badges/databricks/advanced-machine-learning-operations.png" height="80" alt="Advanced Machine Learning Operations, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/02236645-30fc-4970-9439-151f1b102064">Advanced Machine Learning Operations</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/bf5ef1c3-751d-4185-84b0-cb8503f27492"><img src="badges/databricks/advanced-spark-declarative-pipelines.png" height="80" alt="Advanced Techniques with Apache Spark Declarative Pipelines, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/bf5ef1c3-751d-4185-84b0-cb8503f27492">Advanced Techniques with Apache Spark Declarative Pipelines</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/daee29e5-d39f-4a5b-a6f4-f7c6a43b3a68"><img src="badges/databricks/agent-evaluation-databricks-badge.png" height="80" alt="Agent Evaluation on Databricks, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/daee29e5-d39f-4a5b-a6f4-f7c6a43b3a68">Agent Evaluation on Databricks</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88"><img src="badges/databricks/ai-agent-fundamentals.png" height="80" alt="AI Agent Fundamentals, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88">AI Agent Fundamentals</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88"><img src="badges/databricks/ai-agent-fundamentals-badge.png" height="80" alt="AI Agent Fundamentals, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88">AI Agent Fundamentals</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88"><img src="badges/databricks/ai-agent-fundamentals-accreditation-badge.png" height="80" alt="AI Agent Fundamentals Accreditation, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88">AI Agent Fundamentals Accreditation</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/6d0d7540-06de-432f-8dd5-0aa59e03e9a2"><img src="badges/databricks/aibi-data-analysts.png" height="80" alt="AI/BI for Data Analysts, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/6d0d7540-06de-432f-8dd5-0aa59e03e9a2">AI/BI for Data Analysts</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/a5e0cb5b-c09e-4e22-9926-b439428a416d"><img src="badges/databricks/answering-business-questions-genie.png" height="80" alt="Answering Business Questions with Databricks Genie, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/a5e0cb5b-c09e-4e22-9926-b439428a416d">Answering Business Questions with Databricks Genie</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/7373ca11-a99b-4a07-9bf4-da4a09fc7164"><img src="badges/databricks/automated-deployment.png" height="80" alt="Automated Deployment with Declarative Automation Bundles, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/7373ca11-a99b-4a07-9bf4-da4a09fc7164">Automated Deployment with Declarative Automation Bundles</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/d456536b-8811-4e0a-b4bf-8cb146225471"><img src="badges/databricks/build-data-pipelines.png" height="80" alt="Build Data Pipelines with Apache Spark Declarative Pipelines, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/d456536b-8811-4e0a-b4bf-8cb146225471">Build Data Pipelines with Apache Spark Declarative Pipelines</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/dd668fcd-5c6d-4db0-814b-ce1545c85b0e"><img src="badges/databricks/building-agentic-applications-badge.png" height="80" alt="Building Agentic Applications on Databricks, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/dd668fcd-5c6d-4db0-814b-ce1545c85b0e">Building Agentic Applications on Databricks</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/8ea5a84d-b785-4fa2-b813-daf017f3e663"><img src="badges/databricks/enterprise-apps.png" height="80" alt="Building Enterprise Applications with Databricks Apps, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/8ea5a84d-b785-4fa2-b813-daf017f3e663">Building Enterprise Applications with Databricks Apps</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/8b42bbb1-8b07-4035-9583-39d61f7137b0"><img src="badges/databricks/building-rag-agents-badge.png" height="80" alt="Building RAG Agents with Agent Bricks, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/8b42bbb1-8b07-4035-9583-39d61f7137b0">Building RAG Agents with Agent Bricks</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/aef62eae-b7c5-4ecf-b190-697255d2dfb0"><img src="badges/databricks/building-reliable-conversational-agents-badge.png" height="80" alt="Building Reliable Conversational Agents with Genie, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/aef62eae-b7c5-4ecf-b190-697255d2dfb0">Building Reliable Conversational Agents with Genie</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/34ab06ee-6534-42a6-a518-903f34bccac2"><img src="badges/databricks/analytics-fundamentals.png" height="80" alt="Data Analytics Fundamentals, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/34ab06ee-6534-42a6-a518-903f34bccac2">Data Analytics Fundamentals</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/39131969-9eee-48ae-9568-895fbcc327db"><img src="badges/databricks/governance-fundamentals.png" height="80" alt="Data Governance Fundamentals, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/39131969-9eee-48ae-9568-895fbcc327db">Data Governance Fundamentals</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/096c1757-7df2-47ef-953e-3201a6e50536"><img src="badges/databricks/lakeflow-ingestion.png" height="80" alt="Data Ingestion with Lakeflow Connect, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/096c1757-7df2-47ef-953e-3201a6e50536">Data Ingestion with Lakeflow Connect</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/5c464908-e54c-4284-8e9e-fbd9659b48b7"><img src="badges/databricks/data-interoperability.png" height="80" alt="Data Interoperability with Unity Catalog, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/5c464908-e54c-4284-8e9e-fbd9659b48b7">Data Interoperability with Unity Catalog</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/726bec81-3120-419b-b9b7-2db082632ded"><img src="badges/databricks/data-modeling-strategies.png" height="80" alt="Data Modeling Strategies, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/726bec81-3120-419b-b9b7-2db082632ded">Data Modeling Strategies</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/3ace08d6-032c-47ec-95fd-9c0bb6198bf6"><img src="badges/databricks/data-preparation-machine-learning.png" height="80" alt="Data Preparation for Machine Learning, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/3ace08d6-032c-47ec-95fd-9c0bb6198bf6">Data Preparation for Machine Learning</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/12b09589-f8eb-4bdc-a2b7-759487e62f47"><img src="badges/databricks/ai-security-fundamentals.png" height="80" alt="Databricks AI Security Fundamentals, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/12b09589-f8eb-4bdc-a2b7-759487e62f47">Databricks AI Security Fundamentals</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/ac0d9e8a-057b-40c7-b717-140b34cd2b02"><img src="badges/databricks/data-privacy.png" height="80" alt="Databricks Data Privacy, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/ac0d9e8a-057b-40c7-b717-140b34cd2b02">Databricks Data Privacy</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018"><img src="badges/databricks/databricks-fundamentals.png" height="80" alt="Databricks Fundamentals, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018">Databricks Fundamentals</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018"><img src="badges/databricks/databricks-fundamentals-badge.png" height="80" alt="Databricks Fundamentals, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018">Databricks Fundamentals</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018"><img src="badges/databricks/databricks-fundamentals-badge.png" height="80" alt="Databricks Fundamentals Accreditation, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018">Databricks Fundamentals Accreditation</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/e2463d05-526d-4d73-a3b1-0276cc6a9c85"><img src="badges/databricks/performance-optimization.png" height="80" alt="Databricks Performance Optimization, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/e2463d05-526d-4d73-a3b1-0276cc6a9c85">Databricks Performance Optimization</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/f2a069f8-5ab2-4448-a7c6-5ef9f2773c83"><img src="badges/databricks/platform-administration-badge.png" height="80" alt="Databricks Platform Administration, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/f2a069f8-5ab2-4448-a7c6-5ef9f2773c83">Databricks Platform Administration</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/8cd01db1-0212-4aef-b3e0-84ebb9b07236"><img src="badges/databricks/deploying-monitoring-agent-applications-badge.png" height="80" alt="Deploying and Monitoring Agent Applications on Databricks, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/8cd01db1-0212-4aef-b3e0-84ebb9b07236">Deploying and Monitoring Agent Applications on Databricks</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb"><img src="badges/databricks/generative-ai-fundamentals.png" height="80" alt="Generative AI Fundamentals, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb">Generative AI Fundamentals</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb"><img src="badges/databricks/generative-ai-fundamentals-badge.png" height="80" alt="Generative AI Fundamentals, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb">Generative AI Fundamentals</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb"><img src="badges/databricks/generative-ai-fundamentals-badge.png" height="80" alt="Generative AI Fundamentals Accreditation, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb">Generative AI Fundamentals Accreditation</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/ef2decda-68ca-4d11-af2e-473be183c20d"><img src="badges/databricks/get-started-ai-agents-badge-badge.png" height="80" alt="Get Started with AI Agents on Databricks, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/ef2decda-68ca-4d11-af2e-473be183c20d">Get Started with AI Agents on Databricks</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/77ee4a22-9148-4421-89fc-01618b005f3b"><img src="badges/databricks/get-started-data-governance.png" height="80" alt="Get Started with Data Governance on Databricks, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/77ee4a22-9148-4421-89fc-01618b005f3b">Get Started with Data Governance on Databricks</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/6ea46006-8856-426c-9412-9884a72b9266"><img src="badges/databricks/get-started-databricks-apps-badge.png" height="80" alt="Get Started with Databricks Apps, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/6ea46006-8856-426c-9412-9884a72b9266">Get Started with Databricks Apps</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/cf85be99-f88b-4a2f-ba4f-47aec97f508c"><img src="badges/databricks/get-started-data-engineering.png" height="80" alt="Get Started with Databricks for Data Engineering, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/cf85be99-f88b-4a2f-ba4f-47aec97f508c">Get Started with Databricks for Data Engineering</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/73965eb3-4cff-402e-9637-bd26668d9062"><img src="badges/databricks/get-started-data-warehousing.png" height="80" alt="Get Started with Databricks for Data Warehousing, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/73965eb3-4cff-402e-9637-bd26668d9062">Get Started with Databricks for Data Warehousing</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/f45e0c83-064d-492e-9247-677731d83af5"><img src="badges/databricks/get-started-generative-ai.png" height="80" alt="Get Started with Databricks for Generative AI, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/f45e0c83-064d-492e-9247-677731d83af5">Get Started with Databricks for Generative AI</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/cf2f5bbc-843e-4e33-b88b-ae4ebbf4bd90"><img src="badges/databricks/get-started-machine-learning.png" height="80" alt="Get Started with Databricks for Machine Learning, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/cf2f5bbc-843e-4e33-b88b-ae4ebbf4bd90">Get Started with Databricks for Machine Learning</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/b21a6069-de82-4142-96b6-0c783e1b5a85"><img src="badges/databricks/get-started-platform-admin.png" height="80" alt="Get Started with Databricks Platform Administration, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/b21a6069-de82-4142-96b6-0c783e1b5a85">Get Started with Databricks Platform Administration</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/6aab02cb-2ddf-4b14-95c6-c583e4b4d036"><img src="badges/databricks/get-started-lakebase-badge.png" height="80" alt="Get Started with Lakebase, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/6aab02cb-2ddf-4b14-95c6-c583e4b4d036">Get Started with Lakebase</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/2f30a3b7-b1f1-4507-9912-f9518f7f6f5b"><img src="badges/databricks/sql-analytics-bi.png" height="80" alt="Get Started with SQL Analytics and BI on Databricks, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/2f30a3b7-b1f1-4507-9912-f9518f7f6f5b">Get Started with SQL Analytics and BI on Databricks</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/eabcb1ac-76fb-46c4-a5b2-62d545fbe4db"><img src="badges/databricks/introduction-apache-spark.png" height="80" alt="Introduction to Apache Spark™, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/eabcb1ac-76fb-46c4-a5b2-62d545fbe4db">Introduction to Apache Spark™</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/e5bcb2f5-b684-4010-bbf0-400dbfa066ec"><img src="badges/databricks/introduction-python.png" height="80" alt="Introduction to Python for Data Science and Data Engineering, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/e5bcb2f5-b684-4010-bbf0-400dbfa066ec">Introduction to Python for Data Science and Data Engineering</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/fbd282b2-d840-4177-bc5e-711e022c76bb"><img src="badges/databricks/lakehouse-architecture-fundamentals-badge.png" height="80" alt="Lakehouse Architecture Fundamentals, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/fbd282b2-d840-4177-bc5e-711e022c76bb">Lakehouse Architecture Fundamentals</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/ac3ff2bc-5cd1-446b-ba09-60ccc8843b2e"><img src="badges/databricks/machine-learning-at-scale.png" height="80" alt="Machine Learning at Scale, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/ac3ff2bc-5cd1-446b-ba09-60ccc8843b2e">Machine Learning at Scale</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/22301331-f4a7-4c3c-bbec-124f39905062"><img src="badges/databricks/machine-learning-model-deployment.png" height="80" alt="Machine Learning Model Deployment, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/22301331-f4a7-4c3c-bbec-124f39905062">Machine Learning Model Deployment</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/89e02cec-22ed-48b2-ac41-65856b2bc63b"><img src="badges/databricks/machine-learning-model-development.png" height="80" alt="Machine Learning Model Development, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/89e02cec-22ed-48b2-ac41-65856b2bc63b">Machine Learning Model Development</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/afda698f-19cf-4bf1-a7d8-deaec93fd86b"><img src="badges/databricks/machine-learning-operations.png" height="80" alt="Machine Learning Operations, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/afda698f-19cf-4bf1-a7d8-deaec93fd86b">Machine Learning Operations</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/0deeaa5b-81b5-49db-bcdc-22462862b32f"><img src="badges/databricks/model-development-at-scale-badge.png" height="80" alt="Model Development at Scale, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/0deeaa5b-81b5-49db-bcdc-22462862b32f">Model Development at Scale</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/9801526f-0165-4217-9e0d-87aa9910e4de"><img src="badges/databricks/monitoring-optimizing-spark.png" height="80" alt="Monitoring and Optimizing Apache Spark Workloads on Databricks, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/9801526f-0165-4217-9e0d-87aa9910e4de">Monitoring and Optimizing Apache Spark Workloads on Databricks</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/d744450a-b5c1-482d-97fc-d7b668ba697b"><img src="badges/databricks/prompt-engineering-fundamentals-badge.png" height="80" alt="Prompt Engineering Fundamentals, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/d744450a-b5c1-482d-97fc-d7b668ba697b">Prompt Engineering Fundamentals</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/9349f672-6337-40ed-9e51-98f4d40caf7a"><img src="badges/databricks/sql-analytics.png" height="80" alt="SQL Analytics on Databricks, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/9349f672-6337-40ed-9e51-98f4d40caf7a">SQL Analytics on Databricks</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://credentials.databricks.com/94ca6066-9338-4149-9c20-fe9e823f47ee"><img src="badges/databricks/stream-processing-spark.png" height="80" alt="Stream Processing and Analysis with Apache Spark™, Databricks Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://credentials.databricks.com/94ca6066-9338-4149-9c20-fe9e823f47ee">Stream Processing and Analysis with Apache Spark™</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-</table>
-
 ## Neo4j GraphAcademy
 
 <sub>62 credentials</sub>
@@ -2136,6 +1425,673 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://graphacademy.neo4j.com/c/669dba31-138d-49ba-a551-5f3ed0f00129">Workshop de Neo4j e IA Generativa</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+</table>
+
+## Databricks Academy
+
+<sub>60 credentials</sub>
+
+<table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/1cbb352b-bd7e-4b6f-8167-027fcdf04329"><img src="badges/databricks/warehouse-badge.png" height="80" alt="Architecting Data Warehouses for Large-Scale Deployments, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/1cbb352b-bd7e-4b6f-8167-027fcdf04329">Architecting Data Warehouses for Large-Scale Deployments</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/7888f6fe-5e00-4ac3-a124-d6eb1a97732e"><img src="badges/databricks/aws-databricks-platform-architect-badge.png" height="80" alt="AWS Databricks Platform Architect, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/7888f6fe-5e00-4ac3-a124-d6eb1a97732e">AWS Databricks Platform Architect</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/65a0b573-5100-4638-8ab2-4f54f5d428a6"><img src="badges/databricks/azure-architect-badge.png" height="80" alt="Azure Databricks Platform Architect, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/65a0b573-5100-4638-8ab2-4f54f5d428a6">Azure Databricks Platform Architect</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/eb6b152f-5af6-4465-aaff-f5dd0727f34f"><img src="badges/databricks/genieapps-badge.png" height="80" alt="Building Databricks Apps with Genie Code and Lakebase, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/eb6b152f-5af6-4465-aaff-f5dd0727f34f">Building Databricks Apps with Genie Code and Lakebase</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/5cc0647f-f825-4cd7-acab-2a73d5ca7fb6"><img src="badges/databricks/sql-etl-badge.png" height="80" alt="Building ETL Pipelines with SQL, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/5cc0647f-f825-4cd7-acab-2a73d5ca7fb6">Building ETL Pipelines with SQL</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/2df332a6-b0e7-41d6-96ee-57561d707929"><img src="badges/databricks/semantic-models-badge.png" height="80" alt="Building Semantic Models in Databricks with UC Metric Views, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/2df332a6-b0e7-41d6-96ee-57561d707929">Building Semantic Models in Databricks with UC Metric Views</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/266fe4c4-ea26-46d1-a8b7-c3e98789152e"><img src="badges/databricks/catalog-management-badge.png" height="80" alt="Catalog Management and Data Organization, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/266fe4c4-ea26-46d1-a8b7-c3e98789152e">Catalog Management and Data Organization</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/bf7d6b1d-85f4-4b75-8e9a-2be60817644f"><img src="badges/databricks/governance-scale-badge.png" height="80" alt="Data Governance at Scale, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/bf7d6b1d-85f4-4b75-8e9a-2be60817644f">Data Governance at Scale</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/f2a069f8-5ab2-4448-a7c6-5ef9f2773c83"><img src="badges/databricks/platform-administration-badge.png" height="80" alt="Databricks Platform Administration, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/f2a069f8-5ab2-4448-a7c6-5ef9f2773c83">Databricks Platform Administration</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/1b2df988-43fc-4028-9bb7-121a1a894d49"><img src="badges/databricks/deploy-workloads-lakeflow-jobs-badge.png" height="80" alt="Deploy Workloads with Lakeflow Jobs, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/1b2df988-43fc-4028-9bb7-121a1a894d49">Deploy Workloads with Lakeflow Jobs</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/acfc99ba-94c5-4789-ba35-8c5795a94c2c"><img src="badges/databricks/devops-essentials-data-engineering-badge.png" height="80" alt="DevOps Essentials for Data Engineering, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/acfc99ba-94c5-4789-ba35-8c5795a94c2c">DevOps Essentials for Data Engineering</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/02236645-30fc-4970-9439-151f1b102064"><img src="badges/databricks/advanced-machine-learning-operations.png" height="80" alt="Advanced Machine Learning Operations, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/02236645-30fc-4970-9439-151f1b102064">Advanced Machine Learning Operations</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/bf5ef1c3-751d-4185-84b0-cb8503f27492"><img src="badges/databricks/advanced-spark-declarative-pipelines.png" height="80" alt="Advanced Techniques with Apache Spark Declarative Pipelines, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/bf5ef1c3-751d-4185-84b0-cb8503f27492">Advanced Techniques with Apache Spark Declarative Pipelines</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/daee29e5-d39f-4a5b-a6f4-f7c6a43b3a68"><img src="badges/databricks/agent-evaluation-databricks-badge.png" height="80" alt="Agent Evaluation on Databricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/daee29e5-d39f-4a5b-a6f4-f7c6a43b3a68">Agent Evaluation on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88"><img src="badges/databricks/ai-agent-fundamentals.png" height="80" alt="AI Agent Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88">AI Agent Fundamentals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88"><img src="badges/databricks/ai-agent-fundamentals-accreditation-badge.png" height="80" alt="AI Agent Fundamentals Accreditation, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/e553655a-cc28-40e2-868a-fd4b73d5dc88">AI Agent Fundamentals Accreditation</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/6d0d7540-06de-432f-8dd5-0aa59e03e9a2"><img src="badges/databricks/aibi-data-analysts.png" height="80" alt="AI/BI for Data Analysts, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/6d0d7540-06de-432f-8dd5-0aa59e03e9a2">AI/BI for Data Analysts</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/a5e0cb5b-c09e-4e22-9926-b439428a416d"><img src="badges/databricks/answering-business-questions-genie.png" height="80" alt="Answering Business Questions with Databricks Genie, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/a5e0cb5b-c09e-4e22-9926-b439428a416d">Answering Business Questions with Databricks Genie</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/7373ca11-a99b-4a07-9bf4-da4a09fc7164"><img src="badges/databricks/automated-deployment.png" height="80" alt="Automated Deployment with Declarative Automation Bundles, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/7373ca11-a99b-4a07-9bf4-da4a09fc7164">Automated Deployment with Declarative Automation Bundles</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/d456536b-8811-4e0a-b4bf-8cb146225471"><img src="badges/databricks/build-data-pipelines.png" height="80" alt="Build Data Pipelines with Apache Spark Declarative Pipelines, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/d456536b-8811-4e0a-b4bf-8cb146225471">Build Data Pipelines with Apache Spark Declarative Pipelines</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/dd668fcd-5c6d-4db0-814b-ce1545c85b0e"><img src="badges/databricks/building-agentic-applications-badge.png" height="80" alt="Building Agentic Applications on Databricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/dd668fcd-5c6d-4db0-814b-ce1545c85b0e">Building Agentic Applications on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/8ea5a84d-b785-4fa2-b813-daf017f3e663"><img src="badges/databricks/enterprise-apps.png" height="80" alt="Building Enterprise Applications with Databricks Apps, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/8ea5a84d-b785-4fa2-b813-daf017f3e663">Building Enterprise Applications with Databricks Apps</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/8b42bbb1-8b07-4035-9583-39d61f7137b0"><img src="badges/databricks/building-rag-agents-badge.png" height="80" alt="Building RAG Agents with Agent Bricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/8b42bbb1-8b07-4035-9583-39d61f7137b0">Building RAG Agents with Agent Bricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/aef62eae-b7c5-4ecf-b190-697255d2dfb0"><img src="badges/databricks/building-reliable-conversational-agents-badge.png" height="80" alt="Building Reliable Conversational Agents with Genie, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/aef62eae-b7c5-4ecf-b190-697255d2dfb0">Building Reliable Conversational Agents with Genie</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/34ab06ee-6534-42a6-a518-903f34bccac2"><img src="badges/databricks/analytics-fundamentals.png" height="80" alt="Data Analytics Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/34ab06ee-6534-42a6-a518-903f34bccac2">Data Analytics Fundamentals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/39131969-9eee-48ae-9568-895fbcc327db"><img src="badges/databricks/governance-fundamentals.png" height="80" alt="Data Governance Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/39131969-9eee-48ae-9568-895fbcc327db">Data Governance Fundamentals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/096c1757-7df2-47ef-953e-3201a6e50536"><img src="badges/databricks/lakeflow-ingestion.png" height="80" alt="Data Ingestion with Lakeflow Connect, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/096c1757-7df2-47ef-953e-3201a6e50536">Data Ingestion with Lakeflow Connect</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/5c464908-e54c-4284-8e9e-fbd9659b48b7"><img src="badges/databricks/data-interoperability.png" height="80" alt="Data Interoperability with Unity Catalog, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/5c464908-e54c-4284-8e9e-fbd9659b48b7">Data Interoperability with Unity Catalog</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/726bec81-3120-419b-b9b7-2db082632ded"><img src="badges/databricks/data-modeling-strategies.png" height="80" alt="Data Modeling Strategies, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/726bec81-3120-419b-b9b7-2db082632ded">Data Modeling Strategies</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/3ace08d6-032c-47ec-95fd-9c0bb6198bf6"><img src="badges/databricks/data-preparation-machine-learning.png" height="80" alt="Data Preparation for Machine Learning, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/3ace08d6-032c-47ec-95fd-9c0bb6198bf6">Data Preparation for Machine Learning</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/12b09589-f8eb-4bdc-a2b7-759487e62f47"><img src="badges/databricks/ai-security-fundamentals.png" height="80" alt="Databricks AI Security Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/12b09589-f8eb-4bdc-a2b7-759487e62f47">Databricks AI Security Fundamentals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/ac0d9e8a-057b-40c7-b717-140b34cd2b02"><img src="badges/databricks/data-privacy.png" height="80" alt="Databricks Data Privacy, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/ac0d9e8a-057b-40c7-b717-140b34cd2b02">Databricks Data Privacy</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018"><img src="badges/databricks/databricks-fundamentals.png" height="80" alt="Databricks Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018">Databricks Fundamentals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018"><img src="badges/databricks/databricks-fundamentals-badge.png" height="80" alt="Databricks Fundamentals Accreditation, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018">Databricks Fundamentals Accreditation</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/e2463d05-526d-4d73-a3b1-0276cc6a9c85"><img src="badges/databricks/performance-optimization.png" height="80" alt="Databricks Performance Optimization, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/e2463d05-526d-4d73-a3b1-0276cc6a9c85">Databricks Performance Optimization</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/8cd01db1-0212-4aef-b3e0-84ebb9b07236"><img src="badges/databricks/deploying-monitoring-agent-applications-badge.png" height="80" alt="Deploying and Monitoring Agent Applications on Databricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/8cd01db1-0212-4aef-b3e0-84ebb9b07236">Deploying and Monitoring Agent Applications on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb"><img src="badges/databricks/generative-ai-fundamentals.png" height="80" alt="Generative AI Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb">Generative AI Fundamentals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb"><img src="badges/databricks/generative-ai-fundamentals-badge.png" height="80" alt="Generative AI Fundamentals Accreditation, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/df4a3a83-961d-4305-a784-babc5be646cb">Generative AI Fundamentals Accreditation</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/ef2decda-68ca-4d11-af2e-473be183c20d"><img src="badges/databricks/get-started-ai-agents-badge-badge.png" height="80" alt="Get Started with AI Agents on Databricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/ef2decda-68ca-4d11-af2e-473be183c20d">Get Started with AI Agents on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/77ee4a22-9148-4421-89fc-01618b005f3b"><img src="badges/databricks/get-started-data-governance.png" height="80" alt="Get Started with Data Governance on Databricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/77ee4a22-9148-4421-89fc-01618b005f3b">Get Started with Data Governance on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/6ea46006-8856-426c-9412-9884a72b9266"><img src="badges/databricks/get-started-databricks-apps-badge.png" height="80" alt="Get Started with Databricks Apps, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/6ea46006-8856-426c-9412-9884a72b9266">Get Started with Databricks Apps</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/cf85be99-f88b-4a2f-ba4f-47aec97f508c"><img src="badges/databricks/get-started-data-engineering.png" height="80" alt="Get Started with Databricks for Data Engineering, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/cf85be99-f88b-4a2f-ba4f-47aec97f508c">Get Started with Databricks for Data Engineering</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/73965eb3-4cff-402e-9637-bd26668d9062"><img src="badges/databricks/get-started-data-warehousing.png" height="80" alt="Get Started with Databricks for Data Warehousing, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/73965eb3-4cff-402e-9637-bd26668d9062">Get Started with Databricks for Data Warehousing</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/f45e0c83-064d-492e-9247-677731d83af5"><img src="badges/databricks/get-started-generative-ai.png" height="80" alt="Get Started with Databricks for Generative AI, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/f45e0c83-064d-492e-9247-677731d83af5">Get Started with Databricks for Generative AI</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/cf2f5bbc-843e-4e33-b88b-ae4ebbf4bd90"><img src="badges/databricks/get-started-machine-learning.png" height="80" alt="Get Started with Databricks for Machine Learning, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/cf2f5bbc-843e-4e33-b88b-ae4ebbf4bd90">Get Started with Databricks for Machine Learning</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/b21a6069-de82-4142-96b6-0c783e1b5a85"><img src="badges/databricks/get-started-platform-admin.png" height="80" alt="Get Started with Databricks Platform Administration, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/b21a6069-de82-4142-96b6-0c783e1b5a85">Get Started with Databricks Platform Administration</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/6aab02cb-2ddf-4b14-95c6-c583e4b4d036"><img src="badges/databricks/get-started-lakebase-badge.png" height="80" alt="Get Started with Lakebase, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/6aab02cb-2ddf-4b14-95c6-c583e4b4d036">Get Started with Lakebase</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/2f30a3b7-b1f1-4507-9912-f9518f7f6f5b"><img src="badges/databricks/sql-analytics-bi.png" height="80" alt="Get Started with SQL Analytics and BI on Databricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/2f30a3b7-b1f1-4507-9912-f9518f7f6f5b">Get Started with SQL Analytics and BI on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/eabcb1ac-76fb-46c4-a5b2-62d545fbe4db"><img src="badges/databricks/introduction-apache-spark.png" height="80" alt="Introduction to Apache Spark™, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/eabcb1ac-76fb-46c4-a5b2-62d545fbe4db">Introduction to Apache Spark™</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/e5bcb2f5-b684-4010-bbf0-400dbfa066ec"><img src="badges/databricks/introduction-python.png" height="80" alt="Introduction to Python for Data Science and Data Engineering, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/e5bcb2f5-b684-4010-bbf0-400dbfa066ec">Introduction to Python for Data Science and Data Engineering</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/fbd282b2-d840-4177-bc5e-711e022c76bb"><img src="badges/databricks/lakehouse-architecture-fundamentals-badge.png" height="80" alt="Lakehouse Architecture Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/fbd282b2-d840-4177-bc5e-711e022c76bb">Lakehouse Architecture Fundamentals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/ac3ff2bc-5cd1-446b-ba09-60ccc8843b2e"><img src="badges/databricks/machine-learning-at-scale.png" height="80" alt="Machine Learning at Scale, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/ac3ff2bc-5cd1-446b-ba09-60ccc8843b2e">Machine Learning at Scale</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/22301331-f4a7-4c3c-bbec-124f39905062"><img src="badges/databricks/machine-learning-model-deployment.png" height="80" alt="Machine Learning Model Deployment, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/22301331-f4a7-4c3c-bbec-124f39905062">Machine Learning Model Deployment</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/89e02cec-22ed-48b2-ac41-65856b2bc63b"><img src="badges/databricks/machine-learning-model-development.png" height="80" alt="Machine Learning Model Development, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/89e02cec-22ed-48b2-ac41-65856b2bc63b">Machine Learning Model Development</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/afda698f-19cf-4bf1-a7d8-deaec93fd86b"><img src="badges/databricks/machine-learning-operations.png" height="80" alt="Machine Learning Operations, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/afda698f-19cf-4bf1-a7d8-deaec93fd86b">Machine Learning Operations</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/0deeaa5b-81b5-49db-bcdc-22462862b32f"><img src="badges/databricks/model-development-at-scale-badge.png" height="80" alt="Model Development at Scale, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/0deeaa5b-81b5-49db-bcdc-22462862b32f">Model Development at Scale</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/9801526f-0165-4217-9e0d-87aa9910e4de"><img src="badges/databricks/monitoring-optimizing-spark.png" height="80" alt="Monitoring and Optimizing Apache Spark Workloads on Databricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/9801526f-0165-4217-9e0d-87aa9910e4de">Monitoring and Optimizing Apache Spark Workloads on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/d744450a-b5c1-482d-97fc-d7b668ba697b"><img src="badges/databricks/prompt-engineering-fundamentals-badge.png" height="80" alt="Prompt Engineering Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/d744450a-b5c1-482d-97fc-d7b668ba697b">Prompt Engineering Fundamentals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/9349f672-6337-40ed-9e51-98f4d40caf7a"><img src="badges/databricks/sql-analytics.png" height="80" alt="SQL Analytics on Databricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/9349f672-6337-40ed-9e51-98f4d40caf7a">SQL Analytics on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/94ca6066-9338-4149-9c20-fe9e823f47ee"><img src="badges/databricks/stream-processing-spark.png" height="80" alt="Stream Processing and Analysis with Apache Spark™, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/94ca6066-9338-4149-9c20-fe9e823f47ee">Stream Processing and Analysis with Apache Spark™</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
