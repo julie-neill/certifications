@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="243 credentials" src="https://img.shields.io/badge/credentials-243-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="247 credentials" src="https://img.shields.io/badge/credentials-247-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (37) · <a href="#databricks-academy">Databricks Academy</a> (26) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#hp-life">HP LIFE</a> (20) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#the-linux-foundation">The Linux Foundation</a> (13) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#se-ranking">SE Ranking</a> (5) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (37) · <a href="#databricks-academy">Databricks Academy</a> (30) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#hp-life">HP LIFE</a> (20) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#the-linux-foundation">The Linux Foundation</a> (13) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#se-ranking">SE Ranking</a> (5) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
@@ -1159,7 +1159,7 @@ Independent AI Consultant
 
 ## Databricks Academy
 
-<sub>26 credentials</sub>
+<sub>30 credentials</sub>
 
 <table>
 <tr>
@@ -1384,6 +1384,17 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/fbd282b2-d840-4177-bc5e-711e022c76bb"><img src="badges/databricks/lakehouse-architecture-fundamentals-badge.png" height="80" alt="Lakehouse Architecture Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/fbd282b2-d840-4177-bc5e-711e022c76bb">Lakehouse Architecture Fundamentals</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
 <a href="https://credentials.databricks.com/ac3ff2bc-5cd1-446b-ba09-60ccc8843b2e"><img src="badges/databricks/machine-learning-at-scale.png" height="80" alt="Machine Learning at Scale, Databricks Academy certificate"></a>
 </td>
 <td valign="middle">
@@ -1421,6 +1432,39 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://credentials.databricks.com/afda698f-19cf-4bf1-a7d8-deaec93fd86b">Machine Learning Operations</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/0deeaa5b-81b5-49db-bcdc-22462862b32f"><img src="badges/databricks/model-development-at-scale-badge.png" height="80" alt="Model Development at Scale, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/0deeaa5b-81b5-49db-bcdc-22462862b32f">Model Development at Scale</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/9801526f-0165-4217-9e0d-87aa9910e4de"><img src="badges/databricks/monitoring-optimizing-spark.png" height="80" alt="Monitoring and Optimizing Apache Spark Workloads on Databricks, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/9801526f-0165-4217-9e0d-87aa9910e4de">Monitoring and Optimizing Apache Spark Workloads on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/d744450a-b5c1-482d-97fc-d7b668ba697b"><img src="badges/databricks/prompt-engineering-fundamentals-badge.png" height="80" alt="Prompt Engineering Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/d744450a-b5c1-482d-97fc-d7b668ba697b">Prompt Engineering Fundamentals</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
