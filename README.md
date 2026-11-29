@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="303 credentials" src="https://img.shields.io/badge/credentials-303-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="305 credentials" src="https://img.shields.io/badge/credentials-305-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (57) · <a href="#databricks-academy">Databricks Academy</a> (44) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#the-linux-foundation">The Linux Foundation</a> (17) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (58) · <a href="#databricks-academy">Databricks Academy</a> (45) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#the-linux-foundation">The Linux Foundation</a> (17) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
@@ -745,7 +745,7 @@ Independent AI Consultant
 
 ## Neo4j GraphAcademy
 
-<sub>57 credentials</sub>
+<sub>58 credentials</sub>
 
 <table>
 <tr>
@@ -875,6 +875,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://graphacademy.neo4j.com/c/ef72c6e6-cdc7-4a69-9b57-7ff97ced7de8/">Cypher Indexes and Constraints</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/b8489c09-ec98-4ba5-89f3-8ccfc399d9c9"><img src="badges/neo4j/aura-cli.png" height="80" alt="Getting Started with the Aura CLI, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/b8489c09-ec98-4ba5-89f3-8ccfc399d9c9">Getting Started with the Aura CLI</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -1379,7 +1390,7 @@ Independent AI Consultant
 
 ## Databricks Academy
 
-<sub>44 credentials</sub>
+<sub>45 credentials</sub>
 
 <table>
 <tr>
@@ -1586,6 +1597,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://credentials.databricks.com/aef62eae-b7c5-4ecf-b190-697255d2dfb0">Building Reliable Conversational Agents with Genie</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/34ab06ee-6534-42a6-a518-903f34bccac2"><img src="badges/databricks/analytics-fundamentals.png" height="80" alt="Data Analytics Fundamentals, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/34ab06ee-6534-42a6-a518-903f34bccac2">Data Analytics Fundamentals</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->

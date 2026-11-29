@@ -120,7 +120,7 @@ def load_public(root):
     root = Path(root)
     found = {}
     for folder in sorted(p for p in root.iterdir() if p.is_dir()):
-        slug = folder.name.removesuffix("-b")  # a "-b" folder is a second worker on the same platform
+        slug = re.sub(r"-[bc]$", "", folder.name)  # "-b"/"-c" folders are extra workers on the same platform
         if slug.startswith("_") or slug in SKIP_DIRS:
             continue
         certs_file = folder / "certs.json"
