@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="338 credentials" src="https://img.shields.io/badge/credentials-338-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="341 credentials" src="https://img.shields.io/badge/credentials-341-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (62) · <a href="#databricks-academy">Databricks Academy</a> (60) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#the-linux-foundation">The Linux Foundation</a> (30) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (62) · <a href="#databricks-academy">Databricks Academy</a> (61) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#the-linux-foundation">The Linux Foundation</a> (32) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
@@ -1434,7 +1434,7 @@ Independent AI Consultant
 
 ## Databricks Academy
 
-<sub>60 credentials</sub>
+<sub>61 credentials</sub>
 
 <table>
 <tr>
@@ -1828,6 +1828,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://credentials.databricks.com/8cd01db1-0212-4aef-b3e0-84ebb9b07236">Deploying and Monitoring Agent Applications on Databricks</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/75cd55f0-fc4a-4a4b-840f-9d8859737380"><img src="badges/databricks/gcp-platform-architect-badge.png" height="80" alt="GCP Databricks Platform Architect, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/75cd55f0-fc4a-4a4b-840f-9d8859737380">GCP Databricks Platform Architect</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -2515,7 +2526,7 @@ Independent AI Consultant
 
 ## The Linux Foundation
 
-<sub>30 credentials</sub>
+<sub>32 credentials</sub>
 
 <table>
 <tr>
@@ -2579,6 +2590,28 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-ede420f6-ddd2-402c-920f-10120d1d3e36-certificate.pdf">Remote Work at Scale (LFC114)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-c2a93aad-37ce-4d80-b276-5e1dc2bd0d9f-certificate.pdf"><img src="badges/linuxfoundation/lfel1014-certificate.png" height="80" alt="Scaling Cloud Native Applications with KEDA (LFEL1014), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-c2a93aad-37ce-4d80-b276-5e1dc2bd0d9f-certificate.pdf">Scaling Cloud Native Applications with KEDA (LFEL1014)</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-12e6d970-68ac-4564-a1d4-216b4ade5e62-certificate.pdf"><img src="badges/linuxfoundation/lfel1001-certificate.png" height="80" alt="Understanding the EU Cyber Resilience Act (CRA) (LFEL1001), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-12e6d970-68ac-4564-a1d4-216b4ade5e62-certificate.pdf">Understanding the EU Cyber Resilience Act (CRA) (LFEL1001)</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
