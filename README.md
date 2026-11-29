@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="260 credentials" src="https://img.shields.io/badge/credentials-260-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="265 credentials" src="https://img.shields.io/badge/credentials-265-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (42) · <a href="#databricks-academy">Databricks Academy</a> (31) · <a href="#hp-life">HP LIFE</a> (26) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#the-linux-foundation">The Linux Foundation</a> (13) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (45) · <a href="#databricks-academy">Databricks Academy</a> (31) · <a href="#hp-life">HP LIFE</a> (27) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#analytics-vidhya">Analytics Vidhya</a> (15) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#the-linux-foundation">The Linux Foundation</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
@@ -745,7 +745,7 @@ Independent AI Consultant
 
 ## Neo4j GraphAcademy
 
-<sub>42 credentials</sub>
+<sub>45 credentials</sub>
 
 <table>
 <tr>
@@ -776,6 +776,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://graphacademy.neo4j.com/c/5e3a8490-b014-4ad3-9984-cf26ea7ac2a3">Aura In Production</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/1fab5749-af5d-496a-8fc1-3def56655a55"><img src="badges/neo4j/aura-fundamentals.png" height="80" alt="AuraDB Fundamentals, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/1fab5749-af5d-496a-8fc1-3def56655a55">AuraDB Fundamentals</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -820,6 +831,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://graphacademy.neo4j.com/c/b9b6ef92-5c07-4f39-9bb8-5a0e383ff7e4/">Hands-on GenAI Workshop</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/794724ba-415e-4405-987a-ced6f6feb0fe"><img src="badges/neo4j/load-csv.png" height="80" alt="LOAD CSV Data Import, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/794724ba-415e-4405-987a-ced6f6feb0fe">LOAD CSV Data Import</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -974,6 +996,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://graphacademy.neo4j.com/c/182898c6-e24b-4ca6-8af2-f7cb7e8793d1">Workshop de Gerenciamento, Otimização e Refatoração do Neo4j</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://graphacademy.neo4j.com/c/d9ebbb65-3478-49ed-ac36-63a5a688cc53"><img src="badges/neo4j/pt-workshop-modeling.png" height="80" alt="Workshop de Modelagem e Importação de Dados no Neo4j, Neo4j GraphAcademy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://graphacademy.neo4j.com/c/d9ebbb65-3478-49ed-ac36-63a5a688cc53">Workshop de Modelagem e Importação de Dados no Neo4j</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -1562,7 +1595,7 @@ Independent AI Consultant
 
 ## HP LIFE
 
-<sub>26 credentials</sub>
+<sub>27 credentials</sub>
 
 <table>
 <tr>
@@ -1791,6 +1824,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://www.life-global.org/certificate/b521c222-c140-4ecb-92b0-867e89acc134">Customer Experience (CX) for Business Success</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://www.life-global.org/certificate/31597d12-e5f0-460b-a652-0f1339cefda5"><img src="badges/hplife/data-science-and-analytics.png" height="80" alt="Data Science &amp; Analytics, HP LIFE certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://www.life-global.org/certificate/31597d12-e5f0-460b-a652-0f1339cefda5">Data Science &amp; Analytics</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -2609,7 +2653,7 @@ Independent AI Consultant
 
 ## The Linux Foundation
 
-<sub>13 credentials</sub>
+<sub>14 credentials</sub>
 
 <table>
 <tr>
@@ -2684,6 +2728,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-88c789a1-e325-4d6b-a5b1-6dfec3a72906-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261129T001617Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=2a06b9c1a24afee089dbd626cac2cda0f695b57403f4c94e14353e99820b3f1e&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject">Introduction to Fluxnova (LFS126)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3fb28f29-0646-4a7b-b995-18568dfb0705-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261129T023406Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=3b58e18b37d017839ebc60d62c81071ae5de4790b98acb83bdd7b23ced65853a&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject"><img src="badges/linuxfoundation/lfs114-certificate.png" height="80" alt="Introduction to free5GC (LFS114), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3fb28f29-0646-4a7b-b995-18568dfb0705-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261129T023406Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=3b58e18b37d017839ebc60d62c81071ae5de4790b98acb83bdd7b23ced65853a&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject">Introduction to free5GC (LFS114)</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
