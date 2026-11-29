@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="318 credentials" src="https://img.shields.io/badge/credentials-318-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="321 credentials" src="https://img.shields.io/badge/credentials-321-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (62) · <a href="#databricks-academy">Databricks Academy</a> (50) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#the-linux-foundation">The Linux Foundation</a> (20) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (62) · <a href="#databricks-academy">Databricks Academy</a> (52) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#the-linux-foundation">The Linux Foundation</a> (21) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
@@ -1434,7 +1434,7 @@ Independent AI Consultant
 
 ## Databricks Academy
 
-<sub>50 credentials</sub>
+<sub>52 credentials</sub>
 
 <table>
 <tr>
@@ -1736,10 +1736,32 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/ac0d9e8a-057b-40c7-b717-140b34cd2b02"><img src="badges/databricks/data-privacy.png" height="80" alt="Databricks Data Privacy, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/ac0d9e8a-057b-40c7-b717-140b34cd2b02">Databricks Data Privacy</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
 <a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018"><img src="badges/databricks/databricks-fundamentals-badge.png" height="80" alt="Databricks Fundamentals Accreditation, Databricks Academy certificate"></a>
 </td>
 <td valign="middle">
 <b><a href="https://credentials.databricks.com/f030412c-e97f-4b45-b2b2-b5dc28403018">Databricks Fundamentals Accreditation</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/e2463d05-526d-4d73-a3b1-0276cc6a9c85"><img src="badges/databricks/performance-optimization.png" height="80" alt="Databricks Performance Optimization, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/e2463d05-526d-4d73-a3b1-0276cc6a9c85">Databricks Performance Optimization</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -2643,7 +2665,7 @@ Independent AI Consultant
 
 ## The Linux Foundation
 
-<sub>20 credentials</sub>
+<sub>21 credentials</sub>
 
 <table>
 <tr>
@@ -2663,6 +2685,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-1235243b-1e7e-42c7-97c5-a693ad847718-certificate.pdf">A Beginner’s Guide to Open Source Software Development (LFD102)</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-8751103d-794a-4864-876a-703e3452e6c9-certificate.pdf"><img src="badges/linuxfoundation/lfel1004-certificate.png" height="80" alt="Authentication &amp; Authorization for Web/API (LFEL1004), The Linux Foundation certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-8751103d-794a-4864-876a-703e3452e6c9-certificate.pdf">Authentication &amp; Authorization for Web/API (LFEL1004)</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
