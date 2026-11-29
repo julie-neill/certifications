@@ -10,14 +10,14 @@
 Independent AI Consultant
 
 <p align="center">
-  <img alt="309 credentials" src="https://img.shields.io/badge/credentials-309-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="312 credentials" src="https://img.shields.io/badge/credentials-312-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
 <p align="center">Free AI course certificates and badges, with issuer verification links.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (60) · <a href="#databricks-academy">Databricks Academy</a> (46) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#the-linux-foundation">The Linux Foundation</a> (17) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (60) · <a href="#databricks-academy">Databricks Academy</a> (49) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#the-linux-foundation">The Linux Foundation</a> (17) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
 
 ---
 
@@ -1412,7 +1412,7 @@ Independent AI Consultant
 
 ## Databricks Academy
 
-<sub>46 credentials</sub>
+<sub>49 credentials</sub>
 
 <table>
 <tr>
@@ -1487,6 +1487,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://credentials.databricks.com/266fe4c4-ea26-46d1-a8b7-c3e98789152e">Catalog Management and Data Organization</a></b><br>
+<sub>Issued 29 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/bf7d6b1d-85f4-4b75-8e9a-2be60817644f"><img src="badges/databricks/governance-scale-badge.png" height="80" alt="Data Governance at Scale, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/bf7d6b1d-85f4-4b75-8e9a-2be60817644f">Data Governance at Scale</a></b><br>
 <sub>Issued 29 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -1648,6 +1659,17 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/096c1757-7df2-47ef-953e-3201a6e50536"><img src="badges/databricks/lakeflow-ingestion.png" height="80" alt="Data Ingestion with Lakeflow Connect, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/096c1757-7df2-47ef-953e-3201a6e50536">Data Ingestion with Lakeflow Connect</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
 <a href="https://credentials.databricks.com/726bec81-3120-419b-b9b7-2db082632ded"><img src="badges/databricks/data-modeling-strategies.png" height="80" alt="Data Modeling Strategies, Databricks Academy certificate"></a>
 </td>
 <td valign="middle">
@@ -1762,6 +1784,17 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://credentials.databricks.com/cf2f5bbc-843e-4e33-b88b-ae4ebbf4bd90">Get Started with Databricks for Machine Learning</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://credentials.databricks.com/b21a6069-de82-4142-96b6-0c783e1b5a85"><img src="badges/databricks/get-started-platform-admin.png" height="80" alt="Get Started with Databricks Platform Administration, Databricks Academy certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://credentials.databricks.com/b21a6069-de82-4142-96b6-0c783e1b5a85">Get Started with Databricks Platform Administration</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -2604,10 +2637,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-a121024f-d2cd-42ea-85b3-6e08706122ec-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261128T223720Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=7214642402d3e16803cfc51a81ed1784a1ccc2fdfc43513fbcbc0bc617d16033&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject"><img src="badges/linuxfoundation/lfs120-certificate.png" height="80" alt="Conversational AI: Ensuring Compliance and Mitigating Risks (LFS120), The Linux Foundation certificate"></a>
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-a121024f-d2cd-42ea-85b3-6e08706122ec-certificate.pdf"><img src="badges/linuxfoundation/lfs120-certificate.png" height="80" alt="Conversational AI: Ensuring Compliance and Mitigating Risks (LFS120), The Linux Foundation certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-a121024f-d2cd-42ea-85b3-6e08706122ec-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261128T223720Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=7214642402d3e16803cfc51a81ed1784a1ccc2fdfc43513fbcbc0bc617d16033&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject">Conversational AI: Ensuring Compliance and Mitigating Risks (LFS120)</a></b><br>
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-a121024f-d2cd-42ea-85b3-6e08706122ec-certificate.pdf">Conversational AI: Ensuring Compliance and Mitigating Risks (LFS120)</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -2615,10 +2648,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-1ce30ce9-1c1f-4d85-8984-3b8b23f81cab-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261128T224956Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=6adcd1a4bd6e7a36b2baac171ea615801057c4ae95cd4d48e470d4a16b632607&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject"><img src="badges/linuxfoundation/lfs118-certificate.png" height="80" alt="Ethical Principles for Conversational AI (LFS118), The Linux Foundation certificate"></a>
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-1ce30ce9-1c1f-4d85-8984-3b8b23f81cab-certificate.pdf"><img src="badges/linuxfoundation/lfs118-certificate.png" height="80" alt="Ethical Principles for Conversational AI (LFS118), The Linux Foundation certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-1ce30ce9-1c1f-4d85-8984-3b8b23f81cab-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261128T224956Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=6adcd1a4bd6e7a36b2baac171ea615801057c4ae95cd4d48e470d4a16b632607&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject">Ethical Principles for Conversational AI (LFS118)</a></b><br>
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-1ce30ce9-1c1f-4d85-8984-3b8b23f81cab-certificate.pdf">Ethical Principles for Conversational AI (LFS118)</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -2626,10 +2659,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-d292008d-8589-4d8e-a161-056e46425de4-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261128T235830Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=df29098e33afc7ed3478ddc53aeb0e0e53bc7b09a706b0374a7b53cea9b29684&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject"><img src="badges/linuxfoundation/lfd126-certificate.png" height="80" alt="Finding and Fixing Vulnerabilities Using AI (LFD126), The Linux Foundation certificate"></a>
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-d292008d-8589-4d8e-a161-056e46425de4-certificate.pdf"><img src="badges/linuxfoundation/lfd126-certificate.png" height="80" alt="Finding and Fixing Vulnerabilities Using AI (LFD126), The Linux Foundation certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-d292008d-8589-4d8e-a161-056e46425de4-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261128T235830Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=df29098e33afc7ed3478ddc53aeb0e0e53bc7b09a706b0374a7b53cea9b29684&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject">Finding and Fixing Vulnerabilities Using AI (LFD126)</a></b><br>
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-d292008d-8589-4d8e-a161-056e46425de4-certificate.pdf">Finding and Fixing Vulnerabilities Using AI (LFD126)</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -2648,10 +2681,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-f23a2332-fa96-4d92-9ca5-0ec140c6e501-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261128T233829Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=70d6c72425680a2adee9f503e9971f7d8465776515dac4ab28f0b4a0763d965f&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject"><img src="badges/linuxfoundation/lfs147-certificate.png" height="80" alt="Introduction to AI/ML Toolkits with Kubeflow (LFS147), The Linux Foundation certificate"></a>
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-f23a2332-fa96-4d92-9ca5-0ec140c6e501-certificate.pdf"><img src="badges/linuxfoundation/lfs147-certificate.png" height="80" alt="Introduction to AI/ML Toolkits with Kubeflow (LFS147), The Linux Foundation certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-f23a2332-fa96-4d92-9ca5-0ec140c6e501-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261128T233829Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=70d6c72425680a2adee9f503e9971f7d8465776515dac4ab28f0b4a0763d965f&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject">Introduction to AI/ML Toolkits with Kubeflow (LFS147)</a></b><br>
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-f23a2332-fa96-4d92-9ca5-0ec140c6e501-certificate.pdf">Introduction to AI/ML Toolkits with Kubeflow (LFS147)</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -2670,10 +2703,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-88c789a1-e325-4d6b-a5b1-6dfec3a72906-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261129T001617Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=2a06b9c1a24afee089dbd626cac2cda0f695b57403f4c94e14353e99820b3f1e&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject"><img src="badges/linuxfoundation/lfs126-certificate.png" height="80" alt="Introduction to Fluxnova (LFS126), The Linux Foundation certificate"></a>
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-88c789a1-e325-4d6b-a5b1-6dfec3a72906-certificate.pdf"><img src="badges/linuxfoundation/lfs126-certificate.png" height="80" alt="Introduction to Fluxnova (LFS126), The Linux Foundation certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-88c789a1-e325-4d6b-a5b1-6dfec3a72906-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261129T001617Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=2a06b9c1a24afee089dbd626cac2cda0f695b57403f4c94e14353e99820b3f1e&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject">Introduction to Fluxnova (LFS126)</a></b><br>
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-88c789a1-e325-4d6b-a5b1-6dfec3a72906-certificate.pdf">Introduction to Fluxnova (LFS126)</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -2681,10 +2714,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3fb28f29-0646-4a7b-b995-18568dfb0705-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261129T023406Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=3b58e18b37d017839ebc60d62c81071ae5de4790b98acb83bdd7b23ced65853a&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject"><img src="badges/linuxfoundation/lfs114-certificate.png" height="80" alt="Introduction to free5GC (LFS114), The Linux Foundation certificate"></a>
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3fb28f29-0646-4a7b-b995-18568dfb0705-certificate.pdf"><img src="badges/linuxfoundation/lfs114-certificate.png" height="80" alt="Introduction to free5GC (LFS114), The Linux Foundation certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3fb28f29-0646-4a7b-b995-18568dfb0705-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261129T023406Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=3b58e18b37d017839ebc60d62c81071ae5de4790b98acb83bdd7b23ced65853a&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject">Introduction to free5GC (LFS114)</a></b><br>
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-3fb28f29-0646-4a7b-b995-18568dfb0705-certificate.pdf">Introduction to free5GC (LFS114)</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -2703,10 +2736,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-ff788053-bac8-4b41-8fe1-e7171e3f67f1-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261129T030232Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=b18dd7eb156156c0eb794303fb9f786764e27b6ac3bd429b49d2f7958e9da6e6&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject"><img src="badges/linuxfoundation/lfd103-jp-certificate.png" height="80" alt="Linuxカーネル開発 初心者向けガイド(LFD103-JP), The Linux Foundation certificate"></a>
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-ff788053-bac8-4b41-8fe1-e7171e3f67f1-certificate.pdf"><img src="badges/linuxfoundation/lfd103-jp-certificate.png" height="80" alt="Linuxカーネル開発 初心者向けガイド(LFD103-JP), The Linux Foundation certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-ff788053-bac8-4b41-8fe1-e7171e3f67f1-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261129T030232Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=b18dd7eb156156c0eb794303fb9f786764e27b6ac3bd429b49d2f7958e9da6e6&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject">Linuxカーネル開発 初心者向けガイド(LFD103-JP)</a></b><br>
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-ff788053-bac8-4b41-8fe1-e7171e3f67f1-certificate.pdf">Linuxカーネル開発 初心者向けガイド(LFD103-JP)</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -2736,10 +2769,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-39045f43-588c-49ec-ad69-ecbe34c39deb-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261129T011526Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=37cc421c302e674853e573b9dd72c70d8997095e5339657bb74d88563f3e603d&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject"><img src="badges/linuxfoundation/lfd114-certificate.png" height="80" alt="Porting Software to RISC-V (LFD114), The Linux Foundation certificate"></a>
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-39045f43-588c-49ec-ad69-ecbe34c39deb-certificate.pdf"><img src="badges/linuxfoundation/lfd114-certificate.png" height="80" alt="Porting Software to RISC-V (LFD114), The Linux Foundation certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-39045f43-588c-49ec-ad69-ecbe34c39deb-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261129T011526Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=37cc421c302e674853e573b9dd72c70d8997095e5339657bb74d88563f3e603d&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject">Porting Software to RISC-V (LFD114)</a></b><br>
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-39045f43-588c-49ec-ad69-ecbe34c39deb-certificate.pdf">Porting Software to RISC-V (LFD114)</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -2747,10 +2780,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-62130240-cc7b-4606-9cbe-1f3072d26696-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261128T230854Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=a0fd73e12b799aa1c743b5e5c2e5a8296a3fd839a6958e303ee51688fb34777d&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject"><img src="badges/linuxfoundation/lfs116-certificate.png" height="80" alt="PyTorch and Deep Learning for Decision Makers (LFS116), The Linux Foundation certificate"></a>
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-62130240-cc7b-4606-9cbe-1f3072d26696-certificate.pdf"><img src="badges/linuxfoundation/lfs116-certificate.png" height="80" alt="PyTorch and Deep Learning for Decision Makers (LFS116), The Linux Foundation certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-62130240-cc7b-4606-9cbe-1f3072d26696-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261128T230854Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=a0fd73e12b799aa1c743b5e5c2e5a8296a3fd839a6958e303ee51688fb34777d&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject">PyTorch and Deep Learning for Decision Makers (LFS116)</a></b><br>
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-62130240-cc7b-4606-9cbe-1f3072d26696-certificate.pdf">PyTorch and Deep Learning for Decision Makers (LFS116)</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
@@ -2758,10 +2791,10 @@ Independent AI Consultant
 </tr>
 <tr>
 <td align="center" valign="middle" width="120">
-<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-7657e38e-84df-4841-af3b-101b8258b119-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261129T002543Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=5005d94a7952a6323adf1ce2a50ca91519841f8ac6ea8753ba25a0b7371f4c90&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject"><img src="badges/linuxfoundation/lfc191-jp-certificate.png" height="80" alt="ソフトウェア開発者向け オープンソースライセンス基礎 (LFC191-JP), The Linux Foundation certificate"></a>
+<a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-7657e38e-84df-4841-af3b-101b8258b119-certificate.pdf"><img src="badges/linuxfoundation/lfc191-jp-certificate.png" height="80" alt="ソフトウェア開発者向け オープンソースライセンス基礎 (LFC191-JP), The Linux Foundation certificate"></a>
 </td>
 <td valign="middle">
-<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-7657e38e-84df-4841-af3b-101b8258b119-certificate.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=AKIAQROKDG67PCJEK3QG%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261129T002543Z&amp;X-Amz-Expires=900&amp;X-Amz-Signature=5005d94a7952a6323adf1ce2a50ca91519841f8ac6ea8753ba25a0b7371f4c90&amp;X-Amz-SignedHeaders=host&amp;x-amz-checksum-mode=ENABLED&amp;x-id=GetObject">ソフトウェア開発者向け オープンソースライセンス基礎 (LFC191-JP)</a></b><br>
+<b><a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-7657e38e-84df-4841-af3b-101b8258b119-certificate.pdf">ソフトウェア開発者向け オープンソースライセンス基礎 (LFC191-JP)</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->
