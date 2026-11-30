@@ -11,22 +11,24 @@ Independent AI Consultant
 
 <p align="center">
   <img alt="350 credentials" src="https://img.shields.io/badge/credentials-350-0F8B8D?style=for-the-badge&labelColor=14213D">
-  <img alt="14 issuers" src="https://img.shields.io/badge/issuers-14-0F8B8D?style=for-the-badge&labelColor=14213D">
+  <img alt="13 issuers" src="https://img.shields.io/badge/issuers-13-0F8B8D?style=for-the-badge&labelColor=14213D">
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
-<p align="center"><b>350 public credentials from 14 issuers.</b><br>Free AI course certificates and badges. Every entry links to the issuer's own verification page.</p>
+<p align="center"><b>350 public credentials from 13 issuers.</b><br>Free AI course certificates and badges. Every entry links to the issuer's own verification page.</p>
 
 ## Browse by issuer
 
 <div align="center">
 
 <table>
-<tr><td align="center" valign="middle" width="33%"><a href="#sap-learning"><b>SAP Learning</b></a><br><sub>65 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#neo4j-graphacademy"><b>Neo4j GraphAcademy</b></a><br><sub>62 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#databricks-academy"><b>Databricks Academy</b></a><br><sub>60 credentials</sub></td></tr>
-<tr><td align="center" valign="middle" width="33%"><a href="#the-linux-foundation"><b>The Linux Foundation</b></a><br><sub>42 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#hp-life"><b>HP LIFE</b></a><br><sub>37 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#anthropic-education"><b>Anthropic Education</b></a><br><sub>21 credentials</sub></td></tr>
-<tr><td align="center" valign="middle" width="33%"><a href="#analytics-vidhya"><b>Analytics Vidhya</b></a><br><sub>16 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#langchain-academy"><b>LangChain Academy</b></a><br><sub>16 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#openai-academy"><b>OpenAI Academy</b></a><br><sub>14 credentials</sub></td></tr>
-<tr><td align="center" valign="middle" width="33%"><a href="#se-ranking"><b>SE Ranking</b></a><br><sub>6 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#ultralytics-academy"><b>Ultralytics Academy</b></a><br><sub>6 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#yoast-seo-academy"><b>Yoast SEO Academy</b></a><br><sub>3 credentials</sub></td></tr>
-<tr><td align="center" valign="middle" width="33%"><a href="#bluedot-impact"><b>BlueDot Impact</b></a><br><sub>1 credential</sub></td><td align="center" valign="middle" width="33%"><a href="#se-ranking-academy"><b>SE Ranking Academy</b></a><br><sub>1 credential</sub></td><td></td></tr>
+<tr><td align="center" valign="middle" width="50%"><a href="#sap-learning"><b>SAP Learning</b></a><br><sub>65 credentials</sub></td><td align="center" valign="middle" width="50%"><a href="#neo4j-graphacademy"><b>Neo4j GraphAcademy</b></a><br><sub>62 credentials</sub></td></tr>
+<tr><td align="center" valign="middle" width="50%"><a href="#databricks-academy"><b>Databricks Academy</b></a><br><sub>60 credentials</sub></td><td align="center" valign="middle" width="50%"><a href="#the-linux-foundation"><b>The Linux Foundation</b></a><br><sub>42 credentials</sub></td></tr>
+<tr><td align="center" valign="middle" width="50%"><a href="#hp-life"><b>HP LIFE</b></a><br><sub>37 credentials</sub></td><td align="center" valign="middle" width="50%"><a href="#anthropic-education"><b>Anthropic Education</b></a><br><sub>21 credentials</sub></td></tr>
+<tr><td align="center" valign="middle" width="50%"><a href="#analytics-vidhya"><b>Analytics Vidhya</b></a><br><sub>16 credentials</sub></td><td align="center" valign="middle" width="50%"><a href="#langchain-academy"><b>LangChain Academy</b></a><br><sub>16 credentials</sub></td></tr>
+<tr><td align="center" valign="middle" width="50%"><a href="#openai-academy"><b>OpenAI Academy</b></a><br><sub>14 credentials</sub></td><td align="center" valign="middle" width="50%"><a href="#se-ranking"><b>SE Ranking</b></a><br><sub>7 credentials</sub></td></tr>
+<tr><td align="center" valign="middle" width="50%"><a href="#ultralytics-academy"><b>Ultralytics Academy</b></a><br><sub>6 credentials</sub></td><td align="center" valign="middle" width="50%"><a href="#yoast-seo-academy"><b>Yoast SEO Academy</b></a><br><sub>3 credentials</sub></td></tr>
+<tr><td align="center" valign="middle" width="50%"><a href="#bluedot-impact"><b>BlueDot Impact</b></a><br><sub>1 credential</sub></td><td></td></tr>
 </table>
 
 </div>
@@ -35,7 +37,7 @@ Independent AI Consultant
 
 ## SAP Learning
 
-<sub>65 credentials</sub>
+<sub>65 credentials · <a href="#browse-by-issuer">Back to issuers</a></sub>
 
 <table>
 <tr>
@@ -258,6 +260,11 @@ Independent AI Consultant
 <!-- cert -->
 </td>
 </tr>
+</table>
+
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
+<table>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://badger.learning.sap.com/verify/xesab-gypis-movyk-cepis-tybaf"><img src="badges/sap/discovering-sap-business-ai-capabilities-for-sap-ewm.png" height="80" alt="Discovering SAP Business AI Capabilities for SAP EWM, SAP Learning certificate"></a>
@@ -478,6 +485,11 @@ Independent AI Consultant
 <!-- cert -->
 </td>
 </tr>
+</table>
+
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
+<table>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://badger.learning.sap.com/verify/xuruv-lagum-puvor-pinyv-bykef"><img src="badges/sap/mastering-customer-conversations-about-the-deal-qualification-assistant.png" height="80" alt="Mastering Customer Conversations about the Deal Qualification Assistant, SAP Learning certificate"></a>
@@ -698,6 +710,11 @@ Independent AI Consultant
 <!-- cert -->
 </td>
 </tr>
+</table>
+
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
+<table>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://badger.learning.sap.com/verify/xuron-bupal-suguh-gafyr-merob"><img src="badges/sap/getting-started-with-joule-studio-classic-edition.png" height="80" alt="Getting Started with Joule Studio, classic edition, SAP Learning certificate"></a>
@@ -759,7 +776,7 @@ Independent AI Consultant
 
 ## Neo4j GraphAcademy
 
-<sub>62 credentials</sub>
+<sub>62 credentials · <a href="#browse-by-issuer">Back to issuers</a></sub>
 
 <table>
 <tr>
@@ -982,6 +999,11 @@ Independent AI Consultant
 <!-- cert -->
 </td>
 </tr>
+</table>
+
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
+<table>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://graphacademy.neo4j.com/c/ae398fb6-00dc-40db-afba-10d5eaf94192"><img src="badges/neo4j/importing-fundamentals.png" height="80" alt="Importing Data Fundamentals, Neo4j GraphAcademy certificate"></a>
@@ -1202,6 +1224,11 @@ Independent AI Consultant
 <!-- cert -->
 </td>
 </tr>
+</table>
+
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
+<table>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://graphacademy.neo4j.com/c/d9ebbb65-3478-49ed-ac36-63a5a688cc53"><img src="badges/neo4j/pt-workshop-modeling.png" height="80" alt="Workshop de Modelagem e Importação de Dados no Neo4j, Neo4j GraphAcademy certificate"></a>
@@ -1422,6 +1449,11 @@ Independent AI Consultant
 <!-- cert -->
 </td>
 </tr>
+</table>
+
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
+<table>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://graphacademy.neo4j.com/c/274d3ff7-ffd0-4739-a275-d8e2983f04bd"><img src="badges/neo4j/pt-br-workshop-fundamentals.png" height="80" alt="Workshop de Introdução a Bancos de Dados de Grafos, Neo4j GraphAcademy certificate"></a>
@@ -1450,7 +1482,7 @@ Independent AI Consultant
 
 ## Databricks Academy
 
-<sub>60 credentials</sub>
+<sub>60 credentials · <a href="#browse-by-issuer">Back to issuers</a></sub>
 
 <table>
 <tr>
@@ -1673,6 +1705,11 @@ Independent AI Consultant
 <!-- cert -->
 </td>
 </tr>
+</table>
+
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
+<table>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://credentials.databricks.com/d456536b-8811-4e0a-b4bf-8cb146225471"><img src="badges/databricks/build-data-pipelines.png" height="80" alt="Build Data Pipelines with Apache Spark Declarative Pipelines, Databricks Academy certificate"></a>
@@ -1893,6 +1930,11 @@ Independent AI Consultant
 <!-- cert -->
 </td>
 </tr>
+</table>
+
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
+<table>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://credentials.databricks.com/6ea46006-8856-426c-9412-9884a72b9266"><img src="badges/databricks/get-started-databricks-apps-badge.png" height="80" alt="Get Started with Databricks Apps, Databricks Academy certificate"></a>
@@ -2119,7 +2161,7 @@ Independent AI Consultant
 
 ## The Linux Foundation
 
-<sub>42 credentials</sub>
+<sub>42 credentials · <a href="#browse-by-issuer">Back to issuers</a></sub>
 
 <table>
 <tr>
@@ -2342,6 +2384,11 @@ Independent AI Consultant
 <!-- cert -->
 </td>
 </tr>
+</table>
+
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
+<table>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-8751103d-794a-4864-876a-703e3452e6c9-certificate.pdf"><img src="badges/linuxfoundation/lfel1004-certificate.png" height="80" alt="Authentication &amp; Authorization for Web/API (LFEL1004), The Linux Foundation certificate"></a>
@@ -2562,6 +2609,11 @@ Independent AI Consultant
 <!-- cert -->
 </td>
 </tr>
+</table>
+
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
+<table>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://ti-user-certificates.s3.us-east-1.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/2f678553-1844-47ff-a2a1-539f0064858d-julie-neill-64edf61a-dede-45d3-82bc-38e181924d1c-certificate.pdf"><img src="badges/linuxfoundation/lfel1005-certificate.png" height="80" alt="Security Self-Assessments for Open Source Projects (LFEL1005), The Linux Foundation certificate"></a>
@@ -2590,7 +2642,7 @@ Independent AI Consultant
 
 ## HP LIFE
 
-<sub>37 credentials</sub>
+<sub>37 credentials · <a href="#browse-by-issuer">Back to issuers</a></sub>
 
 <table>
 <tr>
@@ -2813,6 +2865,11 @@ Independent AI Consultant
 <!-- cert -->
 </td>
 </tr>
+</table>
+
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
+<table>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://www.life-global.org/certificate/f4d680b2-fdb8-470f-a659-9d6d33c2d17a"><img src="badges/hplife/unique-value-proposition.png" height="80" alt="Unique Value Proposition, HP LIFE certificate"></a>
@@ -3006,7 +3063,7 @@ Independent AI Consultant
 
 ## Anthropic Education
 
-<sub>21 credentials</sub>
+<sub>21 credentials · <a href="#browse-by-issuer">Back to issuers</a></sub>
 
 <table>
 <tr>
@@ -3229,6 +3286,11 @@ Independent AI Consultant
 <!-- cert -->
 </td>
 </tr>
+</table>
+
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
+<table>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://verify.skilljar.com/c/7qxac325ucpn"><img src="badges/anthropic/teaching-ai-fluency.png" height="80" alt="Teaching AI Fluency, Anthropic Education certificate"></a>
@@ -3246,7 +3308,7 @@ Independent AI Consultant
 
 ## Analytics Vidhya
 
-<sub>16 credentials</sub>
+<sub>16 credentials · <a href="#browse-by-issuer">Back to issuers</a></sub>
 
 <table>
 <tr>
@@ -3431,7 +3493,7 @@ Independent AI Consultant
 
 ## LangChain Academy
 
-<sub>16 credentials</sub>
+<sub>16 credentials · <a href="#browse-by-issuer">Back to issuers</a></sub>
 
 <table>
 <tr>
@@ -3616,7 +3678,7 @@ Independent AI Consultant
 
 ## OpenAI Academy
 
-<sub>14 credentials</sub>
+<sub>14 credentials · <a href="#browse-by-issuer">Back to issuers</a></sub>
 
 <table>
 <tr>
@@ -3779,9 +3841,20 @@ Independent AI Consultant
 
 ## SE Ranking
 
-<sub>6 credentials</sub>
+<sub>7 credentials · <a href="#browse-by-issuer">Back to issuers</a></sub>
 
 <table>
+<tr>
+<td align="center" valign="middle" width="120">
+<a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=a811b18f-4e34-452a-b11f-11d98e260abd"><img src="badges/seo-geo-aeo/seranking-ai-search.png" height="80" alt="AI Search: Understanding and tracking visibility with SE Ranking’s toolkit, SE Ranking certificate"></a>
+</td>
+<td valign="middle">
+<b><a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=a811b18f-4e34-452a-b11f-11d98e260abd">AI Search: Understanding and tracking visibility with SE Ranking’s toolkit</a></b><br>
+<sub>Issued 28 Nov 2026</sub><br>
+<img src="assets/spacer.svg" width="760" height="1" alt="">
+<!-- cert -->
+</td>
+</tr>
 <tr>
 <td align="center" valign="middle" width="120">
 <a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=5d07a8df-69c5-4855-888e-24409af4fd8a"><img src="badges/seo-geo-aeo/seranking-content-seo.png" height="80" alt="Content SEO, SE Ranking certificate"></a>
@@ -3854,7 +3927,7 @@ Independent AI Consultant
 
 ## Ultralytics Academy
 
-<sub>6 credentials</sub>
+<sub>6 credentials · <a href="#browse-by-issuer">Back to issuers</a></sub>
 
 <table>
 <tr>
@@ -3929,7 +4002,7 @@ Independent AI Consultant
 
 ## Yoast SEO Academy
 
-<sub>3 credentials</sub>
+<sub>3 credentials · <a href="#browse-by-issuer">Back to issuers</a></sub>
 
 <table>
 <tr>
@@ -3971,7 +4044,7 @@ Independent AI Consultant
 
 ## BlueDot Impact
 
-<sub>1 credential</sub>
+<sub>1 credential · <a href="#browse-by-issuer">Back to issuers</a></sub>
 
 <table>
 <tr>
@@ -3980,26 +4053,6 @@ Independent AI Consultant
 </td>
 <td valign="middle">
 <b><a href="https://bluedot.org/certification?id=rec6HUrAMzd2KNDGL">The Future of AI</a></b><br>
-<sub>Issued 28 Nov 2026</sub><br>
-<img src="assets/spacer.svg" width="760" height="1" alt="">
-<!-- cert -->
-</td>
-</tr>
-</table>
-
-<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
-
-## SE Ranking Academy
-
-<sub>1 credential</sub>
-
-<table>
-<tr>
-<td align="center" valign="middle" width="120">
-<a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=a811b18f-4e34-452a-b11f-11d98e260abd"><img src="badges/seo-geo-aeo/seranking-ai-search.png" height="80" alt="AI Search: Understanding and tracking visibility with SE Ranking’s toolkit, SE Ranking Academy certificate"></a>
-</td>
-<td valign="middle">
-<b><a href="https://academy.seranking.com/en_gb/verifycertificate/?uuid=a811b18f-4e34-452a-b11f-11d98e260abd">AI Search: Understanding and tracking visibility with SE Ranking’s toolkit</a></b><br>
 <sub>Issued 28 Nov 2026</sub><br>
 <img src="assets/spacer.svg" width="760" height="1" alt="">
 <!-- cert -->

@@ -34,6 +34,8 @@ MARKER = "<!-- cert -->"
 THUMB_HEIGHT = 80
 THUMB_CELL = 120
 TEXT_CELL = 760  # spacer width: makes every issuer table fill the page the same way
+ISSUER_ALIASES = {"SE Ranking Academy": "SE Ranking"}
+CHUNK = 20  # rows per table before a back link repeats
 PLACEHOLDER = "assets/certificate.svg"
 SPACER = "assets/spacer.svg"
 RASTER = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
@@ -143,6 +145,7 @@ def load_public(root):
             if not str(row.get("course", "")).strip():
                 continue
             own = str(row.get("issuer") or "").strip()
+            own = ISSUER_ALIASES.get(own, own)
             key = own or slug
             found.setdefault(key, []).append(
                 dict(row, _src=folder, _slug=slug, _own_issuer=bool(own)))
@@ -314,7 +317,7 @@ def render_readme(found):
         '',
     ]
     if len(order) > 1:
-        cols = 3
+        cols = 2
         cells = [
             f'<td align="center" valign="middle" width="{100 // cols}%">'
             f'<a href="#{slugify(names[k])}"><b>{esc(names[k])}</b></a><br>'
@@ -332,8 +335,14 @@ def render_readme(found):
         meta = plural(len(entries), "credential")
         if site:
             meta += f' · <a href="{esc(site)}">{esc(re.sub(r"^https?://", "", site))}</a>'
-        out += [f"## {name}", '', f"<sub>{meta}</sub>", '', issuer_table(entries, name), '',
-                '<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>', '']
+        meta += ' · <a href="#browse-by-issuer">Back to issuers</a>'
+        back = '<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>'
+        out += [f"## {name}", '', f"<sub>{meta}</sub>", '']
+        for i in range(0, len(entries), CHUNK):
+            out += [issuer_table(entries[i:i + CHUNK], name), '']
+            if i + CHUNK < len(entries):
+                out += [back, '']
+        out += [back, '']
 
     return "\n".join(out).rstrip() + "\n"
 
@@ -382,7 +391,7 @@ def header_svg(mode):
 {chr(10).join(rosettes)}
 <circle cx="{cx}" cy="{cy}" r="7" fill="{p["seal"]}"/>
 <rect x="64" y="64" width="64" height="6" rx="3" fill="{p["rule"]}"/>
-<text x="62" y="140" font-family="{sans}" font-size="56" letter-spacing="14" fill="{p["ink"]}">CERTIFICATIONS</text>
+<text x="60" y="150" font-family="{sans}" font-size="84" textLength="900" lengthAdjust="spacing" fill="{p["ink"]}">CERTIFICATIONS</text>
 </g>
 </svg>
 '''
