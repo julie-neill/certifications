@@ -15,9 +15,17 @@ Independent AI Consultant
   <img alt="Latest earned Nov 2026" src="https://img.shields.io/badge/latest%20earned-Nov%202026-0F8B8D?style=for-the-badge&labelColor=14213D">
 </p>
 
-<p align="center">Free AI course certificates and badges, with issuer verification links.</p>
+<p align="center"><b>350 public credentials from 14 issuers.</b><br>Free AI course certificates and badges. Every entry links to the issuer's own verification page.</p>
 
-<p align="center"><a href="#sap-learning">SAP Learning</a> (65) · <a href="#neo4j-graphacademy">Neo4j GraphAcademy</a> (62) · <a href="#databricks-academy">Databricks Academy</a> (60) · <a href="#the-linux-foundation">The Linux Foundation</a> (42) · <a href="#hp-life">HP LIFE</a> (37) · <a href="#anthropic-education">Anthropic Education</a> (21) · <a href="#analytics-vidhya">Analytics Vidhya</a> (16) · <a href="#langchain-academy">LangChain Academy</a> (16) · <a href="#openai-academy">OpenAI Academy</a> (14) · <a href="#se-ranking">SE Ranking</a> (6) · <a href="#ultralytics-academy">Ultralytics Academy</a> (6) · <a href="#yoast-seo-academy">Yoast SEO Academy</a> (3) · <a href="#bluedot-impact">BlueDot Impact</a> (1) · <a href="#se-ranking-academy">SE Ranking Academy</a> (1)</p>
+## Browse by issuer
+
+<table width="100%">
+<tr><td align="center" valign="middle" width="33%"><a href="#sap-learning"><b>SAP Learning</b></a><br><sub>65 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#neo4j-graphacademy"><b>Neo4j GraphAcademy</b></a><br><sub>62 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#databricks-academy"><b>Databricks Academy</b></a><br><sub>60 credentials</sub></td></tr>
+<tr><td align="center" valign="middle" width="33%"><a href="#the-linux-foundation"><b>The Linux Foundation</b></a><br><sub>42 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#hp-life"><b>HP LIFE</b></a><br><sub>37 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#anthropic-education"><b>Anthropic Education</b></a><br><sub>21 credentials</sub></td></tr>
+<tr><td align="center" valign="middle" width="33%"><a href="#analytics-vidhya"><b>Analytics Vidhya</b></a><br><sub>16 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#langchain-academy"><b>LangChain Academy</b></a><br><sub>16 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#openai-academy"><b>OpenAI Academy</b></a><br><sub>14 credentials</sub></td></tr>
+<tr><td align="center" valign="middle" width="33%"><a href="#se-ranking"><b>SE Ranking</b></a><br><sub>6 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#ultralytics-academy"><b>Ultralytics Academy</b></a><br><sub>6 credentials</sub></td><td align="center" valign="middle" width="33%"><a href="#yoast-seo-academy"><b>Yoast SEO Academy</b></a><br><sub>3 credentials</sub></td></tr>
+<tr><td align="center" valign="middle" width="33%"><a href="#bluedot-impact"><b>BlueDot Impact</b></a><br><sub>1 credential</sub></td><td align="center" valign="middle" width="33%"><a href="#se-ranking-academy"><b>SE Ranking Academy</b></a><br><sub>1 credential</sub></td><td></td></tr>
+</table>
 
 ---
 
@@ -743,6 +751,8 @@ Independent AI Consultant
 </tr>
 </table>
 
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
 ## Neo4j GraphAcademy
 
 <sub>62 credentials</sub>
@@ -1432,6 +1442,8 @@ Independent AI Consultant
 </tr>
 </table>
 
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
 ## Databricks Academy
 
 <sub>60 credentials</sub>
@@ -2099,6 +2111,8 @@ Independent AI Consultant
 </tr>
 </table>
 
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
 ## The Linux Foundation
 
 <sub>42 credentials</sub>
@@ -2568,6 +2582,8 @@ Independent AI Consultant
 </tr>
 </table>
 
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
 ## HP LIFE
 
 <sub>37 credentials</sub>
@@ -2982,6 +2998,8 @@ Independent AI Consultant
 </tr>
 </table>
 
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
 ## Anthropic Education
 
 <sub>21 credentials</sub>
@@ -3220,6 +3238,8 @@ Independent AI Consultant
 </tr>
 </table>
 
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
 ## Analytics Vidhya
 
 <sub>16 credentials</sub>
@@ -3402,6 +3422,8 @@ Independent AI Consultant
 </td>
 </tr>
 </table>
+
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
 
 ## LangChain Academy
 
@@ -3586,6 +3608,8 @@ Independent AI Consultant
 </tr>
 </table>
 
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
 ## OpenAI Academy
 
 <sub>14 credentials</sub>
@@ -3747,6 +3771,8 @@ Independent AI Consultant
 </tr>
 </table>
 
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
 ## SE Ranking
 
 <sub>6 credentials</sub>
@@ -3819,6 +3845,8 @@ Independent AI Consultant
 </td>
 </tr>
 </table>
+
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
 
 ## Ultralytics Academy
 
@@ -3893,6 +3921,8 @@ Independent AI Consultant
 </tr>
 </table>
 
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
 ## Yoast SEO Academy
 
 <sub>3 credentials</sub>
@@ -3933,6 +3963,8 @@ Independent AI Consultant
 </tr>
 </table>
 
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
 ## BlueDot Impact
 
 <sub>1 credential</sub>
@@ -3951,6 +3983,8 @@ Independent AI Consultant
 </tr>
 </table>
 
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>
+
 ## SE Ranking Academy
 
 <sub>1 credential</sub>
@@ -3968,3 +4002,5 @@ Independent AI Consultant
 </td>
 </tr>
 </table>
+
+<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>

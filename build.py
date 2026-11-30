@@ -307,11 +307,22 @@ def render_readme(found):
         '',
     ]
     names = {k: group_name(k, found[k]) for k in order}
-    out += ['<p align="center">Free AI course certificates and badges, with issuer verification links.</p>', '']
+    out += [
+        '<p align="center"><b>'
+        f'{plural(total, "public credential")} from {plural(len(order), "issuer")}.</b><br>'
+        'Free AI course certificates and badges. Every entry links to the issuer\'s own verification page.</p>',
+        '',
+    ]
     if len(order) > 1:
-        nav = " · ".join(
-            f'<a href="#{slugify(names[k])}">{esc(names[k])}</a> ({len(found[k])})' for k in order)
-        out += [f'<p align="center">{nav}</p>', '']
+        cols = 3
+        cells = [
+            f'<td align="center" valign="middle" width="{100 // cols}%">'
+            f'<a href="#{slugify(names[k])}"><b>{esc(names[k])}</b></a><br>'
+            f'<sub>{plural(len(found[k]), "credential")}</sub></td>' for k in order]
+        cells += ['<td></td>'] * (-len(cells) % cols)
+        rows = ["<tr>" + "".join(cells[i:i + cols]) + "</tr>" for i in range(0, len(cells), cols)]
+        out += ['## Browse by issuer', '',
+                '<table width="100%">', *rows, '</table>', '']
     out += ['---', '']
 
     for key in order:
@@ -321,7 +332,8 @@ def render_readme(found):
         meta = plural(len(entries), "credential")
         if site:
             meta += f' · <a href="{esc(site)}">{esc(re.sub(r"^https?://", "", site))}</a>'
-        out += [f"## {name}", '', f"<sub>{meta}</sub>", '', issuer_table(entries, name), '']
+        out += [f"## {name}", '', f"<sub>{meta}</sub>", '', issuer_table(entries, name), '',
+                '<p align="right"><sub><a href="#browse-by-issuer">Back to issuers</a></sub></p>', '']
 
     return "\n".join(out).rstrip() + "\n"
 
