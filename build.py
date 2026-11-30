@@ -31,8 +31,8 @@ SKIP_DIRS = {"work", "tasks"}
 OWNER = "Julie Neill"
 ROLE = "Independent AI Consultant"
 MARKER = "<!-- cert -->"
-THUMB_HEIGHT = 80
-THUMB_CELL = 120
+THUMB_HEIGHT = 60
+THUMB_CELL = 88
 TEXT_CELL = 760  # spacer width: makes every issuer table fill the page the same way
 ISSUER_ALIASES = {"SE Ranking Academy": "SE Ranking"}
 CHUNK = 20  # rows per table before a back link repeats
@@ -273,8 +273,8 @@ def render_readme(found):
     out = [
         '<p align="center">',
         '  <picture>',
-        '    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark-v2.svg">',
-        f'    <img src="assets/header-light-v2.svg" alt="" width="100%">',
+        f'    <source media="(prefers-color-scheme: dark)" srcset="assets/{header_name("dark")}">',
+        f'    <img src="assets/{header_name("light")}" alt="" width="100%">',
         '  </picture>',
         '</p>',
         '',
@@ -325,7 +325,7 @@ def render_readme(found):
         cells += ['<td></td>'] * (-len(cells) % cols)
         rows = ["<tr>" + "".join(cells[i:i + cols]) + "</tr>" for i in range(0, len(cells), cols)]
         out += ['## Browse by issuer', '',
-                '<div align="center">', '', '<table>', *rows, '</table>', '', '</div>', '']
+                '<div align="center">', '', '<table width="100%">', *rows, '</table>', '', '</div>', '']
     out += ['---', '']
 
     for key in order:
@@ -361,6 +361,12 @@ def _rosette(cx, cy, scale, R, r, d, turns, rot):
         yr = x * math.sin(rot) + y * math.cos(rot)
         pts.append(f"{cx + xr * scale:.1f},{cy + yr * scale:.1f}")
     return "M" + " L".join(pts)
+
+
+def header_name(mode):
+    """Content-hashed filename so GitHub's image proxy never serves a stale banner."""
+    digest = hashlib.sha256(header_svg(mode).encode("utf-8")).hexdigest()[:8]
+    return f"header-{mode}-{digest}.svg"
 
 
 def header_svg(mode):
@@ -431,11 +437,12 @@ def build(root=DEFAULT_ROOT, out=None, write=True):
 
     assets = out / "assets"
     assets.mkdir(parents=True, exist_ok=True)
+    keep = {header_name(mode) for mode in PALETTES}
     for old in assets.glob("header-*.svg"):
-        if not old.name.endswith("-v2.svg"):
-            old.unlink()  # v2 filenames dodge GitHub's image proxy cache
+        if old.name not in keep:
+            old.unlink()
     for mode in PALETTES:
-        (assets / f"header-{mode}-v2.svg").write_text(header_svg(mode), encoding="utf-8")
+        (assets / header_name(mode)).write_text(header_svg(mode), encoding="utf-8")
     (assets / "certificate.svg").write_text(PLACEHOLDER_SVG, encoding="utf-8")
     (assets / "spacer.svg").write_text(SPACER_SVG, encoding="utf-8")
     (out / "README.md").write_text(readme, encoding="utf-8", newline="\n")
