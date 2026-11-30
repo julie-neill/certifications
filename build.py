@@ -321,7 +321,8 @@ def render_readme(found):
         cells = [
             f'<td align="center" valign="middle" width="{100 // cols}%">'
             f'<a href="#{slugify(names[k])}"><b>{esc(names[k])}</b></a><br>'
-            f'<sub>{plural(len(found[k]), "credential")}</sub></td>' for k in order]
+            f'<sub>{plural(len(found[k]), "credential")}</sub><br>'
+            f'<img src="{SPACER}" width="380" height="1" alt=""></td>' for k in order]
         cells += ['<td></td>'] * (-len(cells) % cols)
         rows = ["<tr>" + "".join(cells[i:i + cols]) + "</tr>" for i in range(0, len(cells), cols)]
         out += ['## Browse by issuer', '',
