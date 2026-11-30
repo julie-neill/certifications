@@ -322,7 +322,7 @@ def render_readme(found):
         cells += ['<td></td>'] * (-len(cells) % cols)
         rows = ["<tr>" + "".join(cells[i:i + cols]) + "</tr>" for i in range(0, len(cells), cols)]
         out += ['## Browse by issuer', '',
-                '<table width="100%">', *rows, '</table>', '']
+                '<div align="center">', '', '<table>', *rows, '</table>', '', '</div>', '']
     out += ['---', '']
 
     for key in order:
